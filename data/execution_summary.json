@@ -1,23 +1,20 @@
 {
-  "timestamp": "2026-12-01T04:06:35Z",
-  "mode": "market_open",
-  "orders_placed": [
+  "timestamp": "2026-12-01T08:39:07Z",
+  "mode": "post_close",
+  "orders_placed": [],
+  "orders_skipped": [
     {
-      "action": "SELL",
-      "symbol": "EXPD",
-      "qty": 0.097801,
-      "status": "submitted"
+      "symbol": "LMT",
+      "reason": "sentinel rule triggered but order blocked by risk gate"
     }
   ],
-  "orders_skipped": [],
   "errors": [],
   "cash_pct_after": 2.38,
   "long_only_breach": false,
   "invariant_breaches": [
-    "LMT: position $2,677.60 exceeds 2x the 10% cap (28.8% of book)",
-    "sector Industrials at 30.2% exceeds the 30% cap"
+    "LMT: position $2,677.60 exceeds 2x the 10% cap (28.8% of book)"
   ],
-  "breach_streak": 5,
+  "breach_streak": 6,
   "trading_halted": true,
   "dry_run": false
 }
