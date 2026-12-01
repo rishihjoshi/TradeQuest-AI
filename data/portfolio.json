@@ -8,45 +8,45 @@
     "initial_capital": 10000.0,
     "mode": "alpaca",
     "universe": "S&P 500",
-    "last_rebalance": "2026-11-28",
+    "last_rebalance": "2026-12-01",
     "next_rebalance": "2027-01-01",
-    "market_regime": "bear",
+    "market_regime": "sideways",
     "regime_confidence": 0.61,
     "regime_indicators": {
       "vix": 27.0,
-      "ma200_trend": "negative",
-      "breadth_pct": 0.38,
-      "description": "Downtrend or elevated vol (~27). Reducing to 50% equity."
+      "ma200_trend": "positive",
+      "breadth_pct": 0.62,
+      "description": "Range-bound market. Neutral allocation, vol ~27."
     },
-    "equity_exposure": 0.5,
-    "cash_target": 0.5
+    "equity_exposure": 0.75,
+    "cash_target": 0.25
   },
   "summary": {
     "initial_capital": 10000.0,
-    "portfolio_value": 9277.2,
-    "cash": -2300.24,
-    "cash_pct": -24.79,
-    "deployable_cash": 0.0,
-    "deployable_cash_pct": 0.0,
+    "portfolio_value": 9297.2,
+    "cash": 220.98,
+    "cash_pct": 2.38,
+    "deployable_cash": 220.98,
+    "deployable_cash_pct": 2.38,
     "short_proceeds": 0,
-    "long_exposure_pct": 124.79,
-    "net_exposure_pct": 124.79,
+    "long_exposure_pct": 97.62,
+    "net_exposure_pct": 97.62,
     "long_only_breach": false,
-    "invested": 11577.44,
-    "total_pnl": -727.1,
-    "total_pnl_pct": -7.27,
-    "realized_pnl": -667.59,
-    "unrealized_pnl": -59.51,
-    "win_rate": 0.348,
-    "total_trades": 198,
-    "attributed_trades": 89,
-    "winning_trades": 31,
+    "invested": 9076.22,
+    "total_pnl": -707.11,
+    "total_pnl_pct": -7.07,
+    "realized_pnl": -663.03,
+    "unrealized_pnl": -44.08,
+    "win_rate": 0.356,
+    "total_trades": 199,
+    "attributed_trades": 90,
+    "winning_trades": 32,
     "losing_trades": 54,
-    "avg_win_pct": 5.6,
+    "avg_win_pct": 5.5,
     "avg_loss_pct": -4.7,
-    "sharpe_ratio": -1.42,
+    "sharpe_ratio": -1.36,
     "max_drawdown_pct": 12.82,
-    "last_updated": "2026-11-28T03:26:50Z"
+    "last_updated": "2026-12-01T04:06:35Z"
   },
   "filter_status": {
     "momentum": {
@@ -406,6 +406,10 @@
     {
       "date": "Nov 28",
       "value": 9277
+    },
+    {
+      "date": "Dec 1",
+      "value": 9297
     }
   ],
   "spy_curve": [
@@ -622,10 +626,6 @@
       "value": 9872
     },
     {
-      "date": "Oct 31",
-      "value": 8814
-    },
-    {
       "date": "Nov 2",
       "value": 9824
     },
@@ -716,6 +716,10 @@
     {
       "date": "Nov 28",
       "value": 8832
+    },
+    {
+      "date": "Dec 1",
+      "value": 8791
     }
   ],
   "benchmark": [
@@ -932,10 +936,6 @@
       "value": 9872
     },
     {
-      "date": "Oct 31",
-      "value": 8814
-    },
-    {
       "date": "Nov 2",
       "value": 9824
     },
@@ -1026,6 +1026,10 @@
     {
       "date": "Nov 28",
       "value": 8832
+    },
+    {
+      "date": "Dec 1",
+      "value": 8791
     }
   ],
   "holdings": [
@@ -1035,21 +1039,21 @@
       "sector": "Healthcare",
       "shares": 2.545317,
       "avg_cost": 299.43,
-      "current_price": 291.88,
-      "market_value": 742.93,
-      "weight": 0.0801,
-      "pnl": -19.22,
-      "pnl_pct": -2.52,
+      "current_price": 291.1,
+      "market_value": 740.94,
+      "weight": 0.0797,
+      "pnl": -21.21,
+      "pnl_pct": -2.78,
       "eps_growth": 2282.1,
       "revenue_growth": 10.3,
-      "forward_pe": 18.0,
-      "volatility_30d": 0.2364,
+      "forward_pe": 17.9,
+      "volatility_30d": 0.236,
       "entry_date": "2026-11-04",
-      "ma_50d": 280.92,
+      "ma_50d": 281.48,
       "status": "above_ma",
-      "momentum_rank": 8,
-      "momentum_6m": 0.3534,
-      "momentum_12m": 0.292
+      "momentum_rank": 7,
+      "momentum_6m": 0.4033,
+      "momentum_12m": 0.3341
     },
     {
       "symbol": "ABNB",
@@ -1057,21 +1061,21 @@
       "sector": "Consumer Cyclical",
       "shares": 5.506492,
       "avg_cost": 188.61,
-      "current_price": 179.16,
-      "market_value": 986.54,
-      "weight": 0.1063,
-      "pnl": -52.02,
-      "pnl_pct": -5.01,
+      "current_price": 178.0,
+      "market_value": 980.16,
+      "weight": 0.1054,
+      "pnl": -58.41,
+      "pnl_pct": -5.62,
       "eps_growth": 42.7,
       "revenue_growth": 18.9,
-      "forward_pe": 28.2,
-      "volatility_30d": 0.5031,
+      "forward_pe": 28.0,
+      "volatility_30d": 0.5034,
       "entry_date": "2026-11-06",
-      "ma_50d": 169.91,
+      "ma_50d": 170.18,
       "status": "above_ma",
-      "momentum_rank": 4,
-      "momentum_6m": 0.2486,
-      "momentum_12m": 0.4039
+      "momentum_rank": 13,
+      "momentum_6m": 0.1924,
+      "momentum_12m": 0.4082
     },
     {
       "symbol": "AMGN",
@@ -1079,43 +1083,43 @@
       "sector": "Healthcare",
       "shares": 3.926075,
       "avg_cost": 466.07,
-      "current_price": 474.08,
-      "market_value": 1861.27,
-      "weight": 0.2006,
-      "pnl": 31.46,
-      "pnl_pct": 1.72,
+      "current_price": 466.57,
+      "market_value": 1831.79,
+      "weight": 0.197,
+      "pnl": 1.97,
+      "pnl_pct": 0.11,
       "eps_growth": 19.4,
       "revenue_growth": 8.5,
-      "forward_pe": 18.9,
-      "volatility_30d": 0.3111,
+      "forward_pe": 18.6,
+      "volatility_30d": 0.3155,
       "entry_date": "2026-10-26",
-      "ma_50d": 435.62,
+      "ma_50d": 439.13,
       "status": "above_ma",
-      "momentum_rank": 2,
-      "momentum_6m": 0.376,
-      "momentum_12m": 0.3783
+      "momentum_rank": 4,
+      "momentum_6m": 0.4242,
+      "momentum_12m": 0.3801
     },
     {
       "symbol": "EXPD",
       "name": "Expeditors International of Washington, Inc.",
       "sector": "Industrials",
-      "shares": 13.257846,
+      "shares": 0.657961,
       "avg_cost": 199.74,
-      "current_price": 199.46,
-      "market_value": 2644.41,
-      "weight": 0.285,
-      "pnl": -3.68,
-      "pnl_pct": -0.14,
+      "current_price": 199.15,
+      "market_value": 131.03,
+      "weight": 0.0141,
+      "pnl": -0.39,
+      "pnl_pct": -0.29,
       "eps_growth": 61.6,
       "revenue_growth": 41.9,
       "forward_pe": 21.7,
-      "volatility_30d": 0.2632,
+      "volatility_30d": 0.2599,
       "entry_date": "2026-11-27",
-      "ma_50d": 193.42,
+      "ma_50d": 193.79,
       "status": "above_ma",
-      "momentum_rank": 7,
-      "momentum_6m": 0.2622,
-      "momentum_12m": 0.3583
+      "momentum_rank": 10,
+      "momentum_6m": 0.2426,
+      "momentum_12m": 0.3635
     },
     {
       "symbol": "HAS",
@@ -1123,21 +1127,21 @@
       "sector": "Consumer Cyclical",
       "shares": 15.024212,
       "avg_cost": 118.04,
-      "current_price": 109.09,
-      "market_value": 1638.99,
-      "weight": 0.1767,
-      "pnl": -134.51,
-      "pnl_pct": -7.58,
+      "current_price": 112.06,
+      "market_value": 1683.61,
+      "weight": 0.1811,
+      "pnl": -89.89,
+      "pnl_pct": -5.07,
       "eps_growth": 68.9,
       "revenue_growth": 15.0,
-      "forward_pe": 15.6,
-      "volatility_30d": 0.415,
+      "forward_pe": 16.0,
+      "volatility_30d": 0.4205,
       "entry_date": "2026-11-19",
-      "ma_50d": 105.55,
+      "ma_50d": 106.45,
       "status": "above_ma",
-      "momentum_rank": 1,
-      "momentum_6m": 0.4095,
-      "momentum_12m": 0.4992
+      "momentum_rank": 3,
+      "momentum_6m": 0.4104,
+      "momentum_12m": 0.4733
     },
     {
       "symbol": "LMT",
@@ -1145,21 +1149,21 @@
       "sector": "Industrials",
       "shares": 4.384841,
       "avg_cost": 604.7,
-      "current_price": 605.88,
-      "market_value": 2656.69,
-      "weight": 0.2864,
-      "pnl": 5.17,
-      "pnl_pct": 0.19,
+      "current_price": 610.65,
+      "market_value": 2677.6,
+      "weight": 0.288,
+      "pnl": 26.08,
+      "pnl_pct": 0.98,
       "eps_growth": 14.7,
       "revenue_growth": 11.3,
-      "forward_pe": 18.2,
-      "volatility_30d": 0.4264,
+      "forward_pe": 18.3,
+      "volatility_30d": 0.4158,
       "entry_date": "2026-11-27",
-      "ma_50d": 561.71,
+      "ma_50d": 564.61,
       "status": "above_ma",
-      "momentum_rank": 3,
-      "momentum_6m": 0.2288,
-      "momentum_12m": 0.4593
+      "momentum_rank": 9,
+      "momentum_6m": 0.2408,
+      "momentum_12m": 0.4387
     },
     {
       "symbol": "LUV",
@@ -1167,15 +1171,15 @@
       "sector": "Unknown",
       "shares": 22.169278,
       "avg_cost": 42.1,
-      "current_price": 47.21,
-      "market_value": 1046.61,
-      "weight": 0.1128,
-      "pnl": 113.29,
-      "pnl_pct": 12.14,
+      "current_price": 46.51,
+      "market_value": 1031.09,
+      "weight": 0.1109,
+      "pnl": 97.77,
+      "pnl_pct": 10.47,
       "eps_growth": null,
       "revenue_growth": null,
       "forward_pe": null,
-      "volatility_30d": 0.443,
+      "volatility_30d": 0.4327,
       "entry_date": "2026-10-30",
       "ma_50d": null,
       "status": "unknown_ma",
@@ -1185,6 +1189,20 @@
     }
   ],
   "trades": [
+    {
+      "id": "ALP-9A71605E",
+      "date": "2026-11-30",
+      "action": "SELL",
+      "symbol": "EXPD",
+      "name": "EXPD",
+      "shares": 12.599885,
+      "price": 200.1,
+      "value": 2521.24,
+      "pnl": 4.56,
+      "pnl_pct": 0.18,
+      "reason": "Alpaca paper trade \u2014 momentum rebalance",
+      "type": "market"
+    },
     {
       "id": "ALP-E44A42F8",
       "date": "2026-11-27",
@@ -1866,20 +1884,6 @@
       "shares": 1.485363,
       "price": 412.81,
       "value": 613.17,
-      "pnl": null,
-      "pnl_pct": null,
-      "reason": "Alpaca paper trade \u2014 momentum rebalance",
-      "type": "market"
-    },
-    {
-      "id": "ALP-BBED922D",
-      "date": "2026-11-10",
-      "action": "BUY",
-      "symbol": "WST",
-      "name": "WST",
-      "shares": 1.486273,
-      "price": 412.81,
-      "value": 613.55,
       "pnl": null,
       "pnl_pct": null,
       "reason": "Alpaca paper trade \u2014 momentum rebalance",

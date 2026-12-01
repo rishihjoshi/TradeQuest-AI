@@ -1,18 +1,23 @@
 {
-  "timestamp": "2026-11-28T03:26:50Z",
-  "mode": "post_close",
-  "orders_placed": [],
+  "timestamp": "2026-12-01T04:06:35Z",
+  "mode": "market_open",
+  "orders_placed": [
+    {
+      "action": "SELL",
+      "symbol": "EXPD",
+      "qty": 0.097801,
+      "status": "submitted"
+    }
+  ],
   "orders_skipped": [],
   "errors": [],
-  "cash_pct_after": -24.79,
+  "cash_pct_after": 2.38,
   "long_only_breach": false,
   "invariant_breaches": [
-    "AMGN: position $1,861.27 exceeds 2x the 10% cap (20.1% of book)",
-    "EXPD: position $2,644.41 exceeds 2x the 10% cap (28.5% of book)",
-    "LMT: position $2,656.69 exceeds 2x the 10% cap (28.6% of book)",
-    "sector Industrials at 57.1% exceeds the 30% cap"
+    "LMT: position $2,677.60 exceeds 2x the 10% cap (28.8% of book)",
+    "sector Industrials at 30.2% exceeds the 30% cap"
   ],
-  "breach_streak": 4,
+  "breach_streak": 5,
   "trading_halted": true,
   "dry_run": false
 }
