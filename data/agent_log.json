@@ -1,7 +1,96 @@
 {
-  "last_run": "2026-12-01T04:05:35Z",
-  "last_type": "day_start",
+  "last_run": "2026-12-01T10:05:39Z",
+  "last_type": "monthly",
   "runs": [
+    {
+      "id": "RUN-20261201-1005",
+      "timestamp": "2026-12-01T10:05:39Z",
+      "type": "monthly",
+      "model": "claude-sonnet-4-6",
+      "assessment": "December 2026 is a non-quarterly month (flag-only mode). The portfolio holds 7 positions worth $9,292 against $10,000 initial capital, down 7.12% total. The regime reads sideways (61% confidence) with VIX at 27 and breadth at 62%, though prior runs flagged bear \u2014 the sideways classification is marginal. Two positions (EXPD, LMT) breach the 20% hard cap Rule C and are marked for January trim; LUV persists with null sector/MA/rank data but is profitable and cannot be sold on data-integrity grounds alone.",
+      "regime": "sideways",
+      "regime_confidence": 0.61,
+      "flags": [
+        "LMT: weight 28.76% \u2014 breaches 20% hard cap (Rule C). Profitable (+$21.35, +0.80%, entered 2026-11-27). Mark for TRIM at Jan 2027 quarterly rebalance.",
+        "EXPD: weight 1.41% \u2014 below SLOT_MATERIAL_PCT threshold (10% of target). At a loss (-$0.24, -0.18%, entered 2026-11-27). Momentum rank 10 is within top 30% \u2014 no Rule E trigger. Undersized slot; monitor for top-up at January quarterly.",
+        "AMGN: weight 19.71% \u2014 approaching 20% hard cap. Profitable (+$1.70, +0.09%, entered 2026-10-26). Momentum rank 4, well within top 30%. WATCH for cap breach if price appreciates further.",
+        "HAS: weight 18.12%, at a loss (-$89.89, -5.07%, entered 2026-11-19). Price $112.06 above MA50 $106.45 \u2014 no Rule A trigger. Momentum rank 3 (top 30%) \u2014 no Rule E trigger. High volatility (42%). Monitor MA50 closely; a close below $106.45 for 3 consecutive days would trigger Rule A Tier 1 SELL.",
+        "ABBV: weight 7.98%, at a loss (-$21.08, -2.77%, entered 2026-11-04). Momentum rank 7 (top 30%) \u2014 no Rule E trigger. Price $291.15 above MA50 $281.48 \u2014 no Rule A trigger. HOLD; loss position but no structural rule fires.",
+        "ABNB: weight 10.55%, at a loss (-$58.41, -5.62%, entered 2026-11-06). Momentum rank 13 \u2014 outside top 30% (threshold ~rank 10 for top 30% of universe), confirmed flag persistent since 2026-11-26. Rule E applies: loss position with rank outside top 30% confirmed >=5 days \u2014 Tier 1 SELL eligible. Urgency next_open.",
+        "LUV: sector=Unknown, momentum_rank=0, MA50=null \u2014 persistent data integrity failure (5+ runs). Profitable (+$97.77, +10.47%, entered 2026-10-30). Per Directive 10, missing data is NOT a sell signal. Per \u00a75.2 Hold Gate, cannot sell a profitable position on momentum decay alone. WATCH only; flag for data resolution. No structural Rule A/B/C/D fires without valid data."
+      ],
+      "decisions": [
+        {
+          "action": "SELL",
+          "symbol": "ABNB",
+          "reason": "Rule E \u2014 momentum decay confirmed: momentum_rank=13, outside top 30% threshold, flagged persistently since 2026-11-26 (5+ days confirmed). Position at a LOSS: unrealized PnL -$58.41 (-5.62%), entered 2026-11-06. Loss position hitting Rule E = Tier 1 SELL at next_open per \u00a75.2 decision tree.",
+          "rule_triggered": "momentum_decay",
+          "sell_tier": "tier1",
+          "urgency": "next_open"
+        },
+        {
+          "action": "HOLD",
+          "symbol": "LMT",
+          "reason": "Profitable (+$21.35, +0.80%, entered 2026-11-27). Breaches 20% hard cap (Rule C) at 28.76% weight \u2014 flagged for TRIM at Jan 2027 quarterly rebalance. No Tier 2 SELL in non-quarterly month. Momentum rank 9, above MA50 $564.61. HOLD with Rule C trim queued for January.",
+          "rule_triggered": "null",
+          "sell_tier": "null",
+          "urgency": "next_rebalance"
+        },
+        {
+          "action": "HOLD",
+          "symbol": "EXPD",
+          "reason": "At a small loss (-$0.24, -0.18%, entered 2026-11-27). Momentum rank 10 within top 30%. Price $199.15 above MA50 $193.79. No structural rule fires. Weight 1.41% is below SLOT_MATERIAL_PCT \u2014 slot effectively unfilled, top-up eligible at January quarterly.",
+          "rule_triggered": "null",
+          "sell_tier": "null",
+          "urgency": "next_rebalance"
+        },
+        {
+          "action": "HOLD",
+          "symbol": "AMGN",
+          "reason": "Profitable (+$1.70, +0.09%, entered 2026-10-26). Weight 19.71%, approaching 20% hard cap but not breached. Momentum rank 4, above MA50 $439.13. All four filters pass. HOLD; monitor cap proximity.",
+          "rule_triggered": "null",
+          "sell_tier": "null",
+          "urgency": "next_rebalance"
+        },
+        {
+          "action": "HOLD",
+          "symbol": "HAS",
+          "reason": "At a loss (-$89.89, -5.07%, entered 2026-11-19). Momentum rank 3 (top 30%) \u2014 Rule E not triggered. Price $112.06 above MA50 $106.45 \u2014 Rule A not triggered (3-day consecutive close below MA not confirmed). No structural rule fires. HOLD; watch MA50 closely.",
+          "rule_triggered": "null",
+          "sell_tier": "null",
+          "urgency": "next_rebalance"
+        },
+        {
+          "action": "HOLD",
+          "symbol": "ABBV",
+          "reason": "At a loss (-$21.08, -2.77%, entered 2026-11-04). Momentum rank 7 within top 30% \u2014 Rule E not triggered. Price $291.15 above MA50 $281.48 \u2014 Rule A not triggered. Quality passes (EPS growth 2282.1%, revenue growth 10.3%). HOLD.",
+          "rule_triggered": "null",
+          "sell_tier": "null",
+          "urgency": "next_rebalance"
+        },
+        {
+          "action": "WATCH",
+          "symbol": "LUV",
+          "reason": "Persistent data integrity failure: sector=Unknown, momentum_rank=0, MA50=null \u2014 flagged 5+ consecutive runs. Per Directive 10, missing data is NOT a sell signal. Position is PROFITABLE (+$97.77, +10.47%, entered 2026-10-30). Hold gate applies: cannot sell a profitable position on data issues or momentum decay alone. No structural Rule A/B/C/D can be evaluated without valid MA/quality data. WATCH pending data resolution; escalate to January quarterly for review. If data remains null at January rebalance, evaluate whether the position can be properly assessed.",
+          "rule_triggered": "null",
+          "sell_tier": "tier2",
+          "urgency": "next_rebalance"
+        }
+      ],
+      "cash_action": "increase",
+      "cash_rationale": "Current deployable cash is $220.91 (2.38%), well below the sideways regime target of 25%. The ABNB Tier 1 SELL at next_open will generate approximately $980 in proceeds, raising deployable cash toward ~$1,200 (~12.9% of portfolio). This remains below the 25% sideways target. However, December is non-quarterly \u2014 no new-entrant BUYs are permitted, and redeployment top-ups require deployable cash to exceed CASH_FLOOR_PCT + CASH_DEPLOY_BAND (8%). Post-ABNB sale, cash will exceed that threshold, so the pipeline may execute top-ups into existing top-N holdings (HAS, AMGN, ABBV, EXPD) to reduce the LMT concentration. Full cash target rebalancing deferred to January 2027 quarterly.",
+      "summary": "December 2026 non-quarterly review: ABNB Tier 1 SELL issued (momentum rank 13, confirmed loss -5.62%); LMT Rule C breach (28.76%) queued for January trim; LUV WATCH maintained on data integrity grounds with +10.47% gain protected by hold gate.",
+      "usage": {
+        "input_tokens": 13997,
+        "output_tokens": 2221,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 6683
+      },
+      "sell_tier_summary": {
+        "tier1_execute": 1,
+        "tier2_deferred": 1
+      }
+    },
     {
       "id": "RUN-20261201-0405",
       "timestamp": "2026-12-01T04:05:35Z",
@@ -11208,124 +11297,6 @@
         "output_tokens": 3258,
         "cache_read_tokens": 0,
         "cache_write_tokens": 5926
-      }
-    },
-    {
-      "id": "RUN-20260929-0110",
-      "timestamp": "2026-09-29T01:10:15Z",
-      "type": "day_end",
-      "model": "claude-sonnet-4-6",
-      "assessment": "Portfolio is in a bear regime (95% confidence) with breadth at 38% (below bear threshold). Today is September 29, a Monday \u2014 non-quarterly month, so new-entrant BUYs are blocked. The three top-ups placed at market open today (BNY, JBL, NTRS) are pending fill. Critical: BNY, NTRS, and NUE remain below their 50-day MAs with confirmed multi-day violations and are loss positions \u2014 these are urgent Tier 1 SELLs that have been unresolved for 5+ runs. CF has unknown sector/MA data but is a loss position with momentum_rank=0; it was originally blocked by data integrity but must exit on trend/quality grounds. The October quarterly rebalance begins Wednesday Oct 1, which will enable full rotation.",
-      "regime": "bear",
-      "regime_confidence": 0.95,
-      "flags": [
-        "BNY: URGENT Tier 1 SELL \u2014 price $148.44 vs MA50 $158.71, below MA 3+ consecutive days, loss position PnL=-$13.86 (-9.52%), entry 2026-08-18. Flagged 5+ runs unresolved. Shares 0.887086 remain after partial fills \u2014 sell all. Market-open BUY of 5.423623 shares submitted today is PENDING \u2014 if filled, total position grows; all shares must still be sold as Rule A applies.",
-        "NTRS: URGENT Tier 1 SELL \u2014 price $174.55 vs MA50 $183.43, below MA 3+ consecutive days, loss position PnL=-$1.69 (-2.14%), entry 2026-08-18. Flagged 5+ runs unresolved. Market-open BUY of 4.924392 shares submitted today is PENDING \u2014 same caveat as BNY.",
-        "NUE: URGENT Tier 1 SELL \u2014 price $244.49 vs MA50 $255.54, below MA 3+ consecutive days, loss position PnL=-$14.75 (-8.06%), entry 2026-08-18. Flagged 5+ runs unresolved.",
-        "CF: URGENT Tier 1 SELL \u2014 sector=Unknown, MA50=null, momentum_rank=0, EPS/revenue=null, volatility 40.78% (elevated). Loss position PnL=-$37.44 (-3.94%), entry 2026-08-18. Data-integrity gap plus loss; exit on quality failure and momentum decay in loss. Flagged 5+ runs.",
-        "BNY market-open BUY pending fill: 5.423623 shares submitted at open \u2014 this conflicts with the outstanding Tier 1 SELL flag. If filled, the SELL must cover the enlarged position. Investigate execution pipeline: buying into a Tier 1 SELL flag is a system error.",
-        "NTRS market-open BUY pending fill: 4.924392 shares submitted at open \u2014 same conflict as BNY. Execution pipeline approved a BUY on a symbol with active SELL flag.",
-        "JBL: market-open BUY of 2.702328 shares submitted today pending fill. JBL has sector=Unknown, MA50=null, momentum_rank=0 \u2014 data integrity gap. Position currently profitable PnL=+$2.70. No structural sell trigger confirmed (no MA data). WATCH maintained.",
-        "KEYS: sector=Unknown, MA50=null, momentum_rank=0 \u2014 data integrity gap. Position profitable PnL=+$91.38, weight=10.86%. Cannot confirm MA status. WATCH on data integrity; no sell trigger without MA data per Directive 10.",
-        "ROST: sector=Unknown, MA50=null, momentum_rank=0 \u2014 data integrity gap. Position profitable PnL=+$32.47. WATCH maintained.",
-        "ENERGY SECTOR CONCENTRATION: MPC (10.31%) + PSX (10.05%) + VLO (10.79%) = 31.15% energy \u2014 marginally above 30% sector cap. Flag for trimming at Oct 1 quarterly rebalance.",
-        "CASH DRAG: deployable_cash=34.07% vs bear target of 50%. Book is under-allocated to cash for bear regime. Oct 1 quarterly rebalance should bring equity down toward 50% target by selling losers and not fully redeploying.",
-        "EXECUTION PIPELINE: BNY/NTRS received BUY orders at market open despite active Tier 1 SELL flags \u2014 pipeline approved buys on flagged-SELL symbols. This is a v4.0 violation (\u00a77: 'Never BUY a symbol with an active SELL flag'). Requires investigation before Oct 1 rebalance."
-      ],
-      "decisions": [
-        {
-          "action": "SELL",
-          "symbol": "BNY",
-          "reason": "Rule A \u2014 trend break confirmed: price $148.44 vs MA50 $158.71, below 50-day MA for 3+ consecutive days. Loss position: unrealized PnL=-$13.86 (-9.52%), entry 2026-08-18. URGENT: Tier 1 SELL flagged and unresolved for 6+ consecutive runs. Note: market-open BUY of 5.423623 shares submitted today is pending \u2014 if filled, sell the enlarged total position (current 0.887086 + any filled shares). Pipeline must resolve the conflicting buy-into-sell-flag error.",
-          "rule_triggered": "trend_break",
-          "sell_tier": "tier1",
-          "urgency": "next_open"
-        },
-        {
-          "action": "SELL",
-          "symbol": "NTRS",
-          "reason": "Rule A \u2014 trend break confirmed: price $174.55 vs MA50 $183.43, below 50-day MA for 3+ consecutive days. Loss position: unrealized PnL=-$1.69 (-2.14%), entry 2026-08-18. URGENT: Tier 1 SELL flagged and unresolved for 6+ consecutive runs. Note: market-open BUY of 4.924392 shares submitted today is pending \u2014 if filled, sell the enlarged total position. Same pipeline conflict as BNY.",
-          "rule_triggered": "trend_break",
-          "sell_tier": "tier1",
-          "urgency": "next_open"
-        },
-        {
-          "action": "SELL",
-          "symbol": "NUE",
-          "reason": "Rule A \u2014 trend break confirmed: price $244.49 vs MA50 $255.54, below 50-day MA for 3+ consecutive days. Loss position: unrealized PnL=-$14.75 (-8.06%), entry 2026-08-18. URGENT: Tier 1 SELL flagged and unresolved for 6+ consecutive runs. Sell all 0.6878 shares.",
-          "rule_triggered": "trend_break",
-          "sell_tier": "tier1",
-          "urgency": "next_open"
-        },
-        {
-          "action": "SELL",
-          "symbol": "CF",
-          "reason": "Multiple failure triggers: sector=Unknown, MA50=null, EPS=null, revenue=null, momentum_rank=0, volatility=40.78% (elevated). Loss position: unrealized PnL=-$37.44 (-3.94%), entry 2026-08-18. Data-integrity gate failure (Directive 10) combined with momentum decay in a loss position. Cannot pass quality filter (null EPS/revenue fails Filter 2). Tier 1 on loss + quality failure. URGENT: flagged 6+ consecutive runs unresolved. Sell all 7.896819 shares.",
-          "rule_triggered": "quality_drop",
-          "sell_tier": "tier1",
-          "urgency": "next_open"
-        },
-        {
-          "action": "WATCH",
-          "symbol": "JBL",
-          "reason": "Sector=Unknown, MA50=null, momentum_rank=0 \u2014 data integrity gap prevents structural rule assessment. Missing MA data is NOT a sell signal (Directive 10). Position profitable: unrealized PnL=+$2.70 (+3.75%), entry 2026-08-18. Market-open BUY of 2.702328 shares pending today. Hold gate active \u2014 no structural sell trigger confirmed without MA data. Flag for data resolution at Oct 1 quarterly rebalance; if data remains absent, position should not have been added to (pipeline error).",
-          "rule_triggered": "null",
-          "sell_tier": "null",
-          "urgency": "next_rebalance"
-        },
-        {
-          "action": "WATCH",
-          "symbol": "KEYS",
-          "reason": "Sector=Unknown, MA50=null, momentum_rank=0 \u2014 data integrity gap. Missing MA data is NOT a sell signal (Directive 10). Position profitable: unrealized PnL=+$91.38 (+9.33%), entry 2026-08-19. Weight=10.86% \u2014 at MAX_POSITION_PCT boundary but not breaching 20% hard cap. Hold gate active. Flag for data resolution at Oct 1 quarterly; if momentum rank and sector remain null, KEYS cannot be confirmed as a top-N holding and should be evaluated for exit at rebalance.",
-          "rule_triggered": "null",
-          "sell_tier": "null",
-          "urgency": "next_rebalance"
-        },
-        {
-          "action": "WATCH",
-          "symbol": "ROST",
-          "reason": "Sector=Unknown, MA50=null, momentum_rank=0 \u2014 data integrity gap. Missing MA data is NOT a sell signal (Directive 10). Position profitable: unrealized PnL=+$32.47 (+3.37%), entry 2026-08-18. Hold gate active. Flag for data resolution at Oct 1 quarterly rebalance.",
-          "rule_triggered": "null",
-          "sell_tier": "null",
-          "urgency": "next_rebalance"
-        },
-        {
-          "action": "HOLD",
-          "symbol": "MPC",
-          "reason": "Rule A clear: price $389.55 vs MA50 $356.58 \u2014 above MA. Quality: EPS growth 348%, revenue 53.7% \u2014 passes Filter 2. Valuation: forward P/E 8.3 \u2014 well below 40. Momentum rank 3 \u2014 top 30% confirmed. Profitable: PnL=+$65.10 (+6.84%), entry 2026-08-18. Weight 10.31% \u2014 at cap but not breaching 20%. No structural sell trigger. Thesis holds: energy momentum leader with exceptional quality metrics.",
-          "rule_triggered": "null",
-          "sell_tier": "null",
-          "urgency": "next_rebalance"
-        },
-        {
-          "action": "HOLD",
-          "symbol": "PSX",
-          "reason": "Rule A clear: price $253.48 vs MA50 $235.77 \u2014 above MA. Quality: EPS growth 344.9%, revenue 53.1% \u2014 passes Filter 2. Valuation: forward P/E 10.2. Momentum rank 5 \u2014 top 30% confirmed. Profitable: PnL=+$44.15 (+4.66%), entry 2026-08-18. Weight 10.05%. Energy sector concentration note: MPC+PSX+VLO=31.15%, marginally above 30% cap \u2014 flag for trim at Oct 1 quarterly. No immediate structural sell trigger.",
-          "rule_triggered": "null",
-          "sell_tier": "null",
-          "urgency": "next_rebalance"
-        },
-        {
-          "action": "HOLD",
-          "symbol": "VLO",
-          "reason": "Rule A clear: price $389.21 vs MA50 $346.57 \u2014 above MA. Quality: EPS growth 453.5%, revenue 51.7% \u2014 exceptional. Valuation: forward P/E 10.2. Momentum rank 4 \u2014 top 30% confirmed. Profitable: PnL=+$109.49 (+11.47%), entry 2026-08-18. Weight 10.79% \u2014 approaching 12-month LTCG threshold in Feb 2027. Rule D check: up 11.47% since Aug 18 \u2014 not triggering 60% in 60 days threshold. Hold gate fully active. Strongest position in book.",
-          "rule_triggered": "null",
-          "sell_tier": "null",
-          "urgency": "next_rebalance"
-        }
-      ],
-      "cash_action": "increase",
-      "cash_rationale": "Bear regime targets 50% cash. Current deployable_cash is 34.07%. Executing the four Tier 1 SELLs (BNY ~$131.68 + pending fill value, NTRS ~$77.21 + pending fill value, NUE ~$168.16, CF ~$912.16) will raise cash materially toward the 50% target. After sells, the Oct 1 quarterly rebalance should size the remaining 6 quality holdings (MPC, PSX, VLO plus data-resolved KEYS/ROST/JBL) to equal weight within bear-regime equity allocation (~50% equity / 6-8 names). Do not redeploy sell proceeds until Oct 1 quarterly.",
-      "summary": "Day-end Sep 29 BEAR: re-issuing URGENT Tier 1 SELLs on BNY/NTRS/NUE/CF (6th+ consecutive flag \u2014 execution pipeline investigation critical before Oct 1 quarterly); energy trio MPC/PSX/VLO hold on structural strength; KEYS/ROST/JBL on WATCH pending data resolution; sector concentration and pipeline buy-into-sell-flag errors flagged for Oct 1 rebalance.",
-      "usage": {
-        "input_tokens": 14108,
-        "output_tokens": 3403,
-        "cache_read_tokens": 0,
-        "cache_write_tokens": 5926
-      },
-      "sell_tier_summary": {
-        "tier1_execute": 4,
-        "tier2_deferred": 0
       }
     }
   ]
