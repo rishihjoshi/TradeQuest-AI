@@ -1,21 +1,171 @@
 {
-  "generated_at": "2026-11-26T22:31:27Z",
+  "generated_at": "2026-12-01T04:00:07Z",
   "article_count": 30,
   "articles": [
     {
-      "id": "131336860",
-      "headline": "West Pharmaceutical Services Updates Full-Year 2026 Guidance and Increases Dividend",
-      "summary": "West Pharmaceutical Services raised its full-year 2026 organic sales and adjusted diluted EPS guidance while announcing an 18% increase in its quarterly dividend.",
-      "url": "https://www.barchart.com/story/news/9018550/west-pharmaceutical-services-stock-outlook-is-wall-street-bullish-or-bearish",
+      "id": "133598931",
+      "headline": "Lockheed Martin Secures $1.8 Billion Navy Contract and $47 Million Modification",
+      "summary": "Lockheed Martin's Sikorsky unit received a $1.8 billion contract for MH-60R aircraft, while its aeronautics division secured a $47 million modification for F-35 testing support.",
+      "url": "https://www.morningstar.com/news/dow-jones/202611308954/lockheed-martin-unit-wins-18-billion-navy-contract",
       "author": "",
       "source": "fiscal.ai",
       "symbols": [
-        "WST"
+        "LMT"
       ],
-      "created_at": "2026-11-26T14:32:22Z",
+      "created_at": "2026-12-01T01:01:45Z",
       "sentiment": "bull",
       "confidence": 0.95,
-      "reason": "Raised 2026 guidance and increased dividend 18%, signaling management confidence in strong future performance."
+      "reason": "Large contract wins totaling $1.85B demonstrate strong defense demand and revenue growth."
+    },
+    {
+      "id": "133598916",
+      "headline": "Allergan Aesthetics Announces 'Collagen Conversations' Research Findings",
+      "summary": "Allergan Aesthetics, an AbbVie company, released findings from its 'Collagen Conversations' research, which examines women's perspectives on collagen and its role in skin health.",
+      "url": "https://www.prnewswire.com/br/comunicados-para-a-imprensa/allergan-aesthetics---percepcoes-sobre-o-colageno-na-pesquisa-collagen-conversations-302953068.html",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "ABBV"
+      ],
+      "created_at": "2026-12-01T01:01:16Z",
+      "sentiment": "neutral",
+      "confidence": 0.85,
+      "reason": "Research announcement with no commercial impact or financial results disclosed."
+    },
+    {
+      "id": "133598148",
+      "headline": "Lockheed Martin Awarded $46.9 Million US Navy Contract Modification",
+      "summary": "Lockheed Martin has received a $46.9 million contract modification from the US Navy.",
+      "url": "https://www.marketscreener.com/news/lockheed-martin-receives-46-9-million-us-navy-contract-modification-ce7851dfd988f521",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "LMT"
+      ],
+      "created_at": "2026-12-01T00:02:39Z",
+      "sentiment": "bull",
+      "confidence": 0.95,
+      "reason": "Contract award increases revenue and demonstrates continued customer confidence in LMT capabilities."
+    },
+    {
+      "id": "133491590",
+      "headline": "Allergan Aesthetics Announces 'Collagen Conversations' Research Study",
+      "summary": "Allergan Aesthetics, an AbbVie company, has launched a new research initiative titled 'Collagen Conversations' to examine women's perceptions and discussions regarding collagen and its role in skin health.",
+      "url": "https://www.prnewswire.com/br/comunicados-para-a-imprensa/allergan-aesthetics---percepcoes-sobre-o-colageno-na-pesquisa-collagen-conversations-302953068.html",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "ABBV"
+      ],
+      "created_at": "2026-11-30T22:31:42Z",
+      "sentiment": "neutral",
+      "confidence": 0.85,
+      "reason": "Research initiative announcement lacks financial impact or concrete business results"
+    },
+    {
+      "id": "133280981",
+      "headline": "Expeditors Reports Operational Efficiency Gains from AI Agents and Growth in Import Declarations",
+      "summary": "Expeditors International of Washington disclosed that its top 150 AI agents are saving 128,000 hours of work annually, while its import declarations have doubled over the last decade.",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/expeditors-ai-agents-save-128000-hours-a-year/",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "EXPD"
+      ],
+      "created_at": "2026-11-30T19:01:53Z",
+      "sentiment": "bull",
+      "confidence": 0.95,
+      "reason": "AI efficiency gains and doubled import declarations signal strong operational improvements and business growth."
+    },
+    {
+      "id": "133014330",
+      "headline": "Morgan Stanley Removes AbbVie from List of Recommended Stocks",
+      "summary": "Morgan Stanley has removed AbbVie from its list of recommended stocks as part of a broader portfolio adjustment.",
+      "url": "https://www.moomoo.com/news/post/1006139199/global-research-highlights-morgan-stanley-us-equity-correction-has-ended",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "ABBV"
+      ],
+      "created_at": "2026-11-30T12:31:21Z",
+      "sentiment": "bear",
+      "confidence": 0.85,
+      "reason": "Removal from recommended list signals analyst downgrade confidence in stock performance."
+    },
+    {
+      "id": "133002167",
+      "headline": "Lockheed Martin Partners with EPFL for Semiconductor and Sustainable Fuel Projects",
+      "summary": "Lockheed Martin has entered into an agreement with the Swiss Federal Institute of Technology Lausanne (EPFL) to advance semiconductor manufacturing and solar-based sustainable aviation fuel production as part of its F-35A offset obligations.",
+      "url": "https://www.myscience.ch/de/news/wire/les_affaires_compensatoires_renforcent_la_haute_technologie_suisse-2026-epfl",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "LMT"
+      ],
+      "created_at": "2026-11-30T11:31:52Z",
+      "sentiment": "bull",
+      "confidence": 0.85,
+      "reason": "Strategic R&D partnerships in semiconductors and sustainable fuels strengthen LMT's tech capabilities and future growth."
+    },
+    {
+      "id": "132957932",
+      "headline": "Lockheed Martin Launches JOINS Robotic In-Space Welding Payload",
+      "summary": "Lockheed Martin successfully launched its JOINS (JOining demonstrations IN-Space) robotic welding payload to the International Space Station aboard NASA's CRS-25 mission.",
+      "url": "https://www.prnewswire.com/news-releases/lockheed-martin-developed-joins-to-test-robotic-in-space-welding-302952157.html",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "LMT"
+      ],
+      "created_at": "2026-11-30T02:01:21Z",
+      "sentiment": "bull",
+      "confidence": 0.85,
+      "reason": "Successful launch of innovative space technology demonstrates R&D capability and positions LMT for future in-space manufacturing contracts."
+    },
+    {
+      "id": "132786909",
+      "headline": "Lockheed Martin to Expand ExLS Launcher Production in Ottawa",
+      "summary": "Lockheed Martin is investing $2 million to establish new production capabilities for its Extensible Launching System (ExLS) in Ottawa, Canada.",
+      "url": "https://ground.news/interest/ottawa-ontario",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "LMT"
+      ],
+      "created_at": "2026-11-29T14:01:36Z",
+      "sentiment": "bull",
+      "confidence": 0.85,
+      "reason": "Capital investment in production expansion signals confidence in ExLS demand growth"
+    },
+    {
+      "id": "131930979",
+      "headline": "Southwest Airlines Announces Limited-Time Black Friday Companion Pass Promotion",
+      "summary": "Southwest Airlines is offering Rapid Rewards members the chance to earn a promotional Companion Pass for early 2027 by completing qualifying travel booked during the Black Friday period.",
+      "url": "https://www.prnewswire.com/news-releases/fly-one-roundtrip-with-southwest-airlines-over-the-holidays-and-earn-a-promotional-companion-pass-302951330.html",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "LUV"
+      ],
+      "created_at": "2026-11-27T14:31:42Z",
+      "sentiment": "bull",
+      "confidence": 0.75,
+      "reason": "Promotional offer drives customer acquisition and revenue during peak travel booking period."
+    },
+    {
+      "id": "131758179",
+      "headline": "NASA Takes Ownership of X-59 Supersonic Aircraft",
+      "summary": "NASA has officially taken ownership of the X-59 experimental supersonic aircraft from Lockheed Martin, marking a significant milestone in the development of quiet supersonic flight.",
+      "url": "https://www.newsnow.com/us/Business/Aerospace+and+Defense/Lockheed+Martin",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "LMT"
+      ],
+      "created_at": "2026-11-27T03:01:34Z",
+      "sentiment": "bull",
+      "confidence": 0.85,
+      "reason": "NASA's ownership milestone advances Lockheed Martin's X-59 program, validating technology and potentially enabling future contracts."
     },
     {
       "id": "131336291",
@@ -29,8 +179,8 @@
       ],
       "created_at": "2026-11-26T14:31:30Z",
       "sentiment": "neutral",
-      "confidence": 0.85,
-      "reason": "Counter-proposal suggests regulatory compromise, not direct impact on Airbnb operations yet."
+      "confidence": 0.95,
+      "reason": "Counter-proposal development is procedural; actual impact on Airbnb unclear."
     },
     {
       "id": "131277704",
@@ -45,22 +195,7 @@
       "created_at": "2026-11-26T11:31:42Z",
       "sentiment": "bull",
       "confidence": 0.85,
-      "reason": "Fresenius Kabi expands market presence with new biosimilar launches in Canada, creating revenue opportunities."
-    },
-    {
-      "id": "130804442",
-      "headline": "Corpay Officer Ronald Clarke Files Intent to Sell Shares",
-      "summary": "Corpay officer Ronald Clarke has disclosed an intent to sell 193,460 shares of the company's common stock.",
-      "url": "https://www.moomoo.com/stock/CPAY-US?chain_id=Name1K9-3FXPhg.1lge1g0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FCRL-US%22%7D",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "CPAY"
-      ],
-      "created_at": "2026-11-25T19:02:35Z",
-      "sentiment": "bear",
-      "confidence": 0.75,
-      "reason": "Officer share sales can signal lack of confidence in near-term stock performance."
+      "reason": "Fresenius Kabi's biosimilar launches expand market access and revenue opportunities in Canada's growing market."
     },
     {
       "id": "130804439",
@@ -75,7 +210,7 @@
       "created_at": "2026-11-25T19:02:26Z",
       "sentiment": "bear",
       "confidence": 0.85,
-      "reason": "Price target lowered by $10, indicating reduced analyst confidence in stock performance."
+      "reason": "Price target lowered by $10, indicating reduced analyst confidence in stock's near-term performance."
     },
     {
       "id": "130486651",
@@ -89,23 +224,23 @@
       ],
       "created_at": "2026-11-25T14:32:36Z",
       "sentiment": "bear",
-      "confidence": 0.6,
-      "reason": "Insider selling can signal lack of confidence in near-term stock performance."
+      "confidence": 0.65,
+      "reason": "Insider selling can signal reduced confidence in near-term stock performance."
     },
     {
-      "id": "130187826",
-      "headline": "Corpay Strategist Comments on Bank of Canada Inflation Outlook",
-      "summary": "Corpay's chief market strategist provided commentary on the Bank of Canada's recent inflation remarks and the potential for future interest rate adjustments.",
-      "url": "https://www.morningstar.com/news/dow-jones/202611246240/bank-of-canada-gov-macklem-expects-inflation-to-remain-persistent-2nd-update",
+      "id": "130277282",
+      "headline": "Lockheed Martin CEO and CFO to Participate in UBS Global Industrials & Transportation Conference",
+      "summary": "Lockheed Martin announced that Chairman, President and CEO Jim Taiclet and CFO Evan Scott will participate in a fireside chat at the 2026 UBS Global Industrials & Transportation Conference.",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261124ph05989/lockheed-martin-ceo-and-cfo-to-speak-at-2026-ubs-global-industrials-transportation-conference",
       "author": "",
       "source": "fiscal.ai",
       "symbols": [
-        "CPAY"
+        "LMT"
       ],
-      "created_at": "2026-11-24T23:01:57Z",
+      "created_at": "2026-11-25T01:01:42Z",
       "sentiment": "neutral",
       "confidence": 0.95,
-      "reason": "Commentary on inflation outlook is factual analysis without clear positive or negative implications."
+      "reason": "Conference participation announcement is routine corporate activity with no material business impact."
     },
     {
       "id": "130145947",
@@ -120,7 +255,22 @@
       "created_at": "2026-11-24T22:31:28Z",
       "sentiment": "neutral",
       "confidence": 0.85,
-      "reason": "Patent settlement resolves litigation but provides no financial impact or clinical outcome information."
+      "reason": "Patent settlement resolves litigation but provides no clarity on competitive or financial impact."
+    },
+    {
+      "id": "129601441",
+      "headline": "Mizuho Initiates Lockheed Martin at Outperform With $765 Price Target",
+      "summary": "Mizuho has initiated coverage on Lockheed Martin with an 'Outperform' rating and a price target of $765.",
+      "url": "https://www.marketscreener.com/news/mizuho-initiates-lockheed-martin-at-outperform-with-765-price-target-ce7851dbdb88ff24",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "LMT"
+      ],
+      "created_at": "2026-11-24T14:32:18Z",
+      "sentiment": "bull",
+      "confidence": 0.95,
+      "reason": "Outperform rating with $765 price target indicates analyst confidence in LMT's upside potential."
     },
     {
       "id": "129548563",
@@ -135,7 +285,22 @@
       "created_at": "2026-11-24T13:02:23Z",
       "sentiment": "bull",
       "confidence": 0.95,
-      "reason": "Outperform rating with $550 price target indicates positive outlook for Amgen stock."
+      "reason": "Outperform rating with $550 price target indicates positive outlook on Amgen stock."
+    },
+    {
+      "id": "129450171",
+      "headline": "Lockheed Martin Collaborates on Long-Term Sustainment Framework for AN/SPY-1 Radar",
+      "summary": "Lockheed Martin is partnering with the U.S. Navy and other defense industry stakeholders to establish a performance-driven lifecycle support framework for the AN/SPY-1 radar system.",
+      "url": "https://www.dvidshub.net/image/10109898/navsup-wss-and-defense-industry-partners-forge-future-sustainment-framework-for-anspy-1-radar-system",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "LMT"
+      ],
+      "created_at": "2026-11-24T03:01:32Z",
+      "sentiment": "bull",
+      "confidence": 0.85,
+      "reason": "Long-term sustainment partnership secures recurring revenue and strengthens Navy relationships."
     },
     {
       "id": "129445134",
@@ -150,7 +315,7 @@
       "created_at": "2026-11-24T00:01:39Z",
       "sentiment": "neutral",
       "confidence": 0.95,
-      "reason": "Conference presentation announcement provides no material business or financial updates."
+      "reason": "Conference presentation announcement provides no material information about business performance or outlook."
     },
     {
       "id": "129265584",
@@ -165,7 +330,7 @@
       "created_at": "2026-11-23T21:31:29Z",
       "sentiment": "neutral",
       "confidence": 0.95,
-      "reason": "Announcement of conference presentation is routine corporate activity with no material news."
+      "reason": "Conference presentation announcement provides no new product, financial, or strategic information."
     },
     {
       "id": "129265582",
@@ -180,7 +345,22 @@
       "created_at": "2026-11-23T21:31:28Z",
       "sentiment": "bull",
       "confidence": 0.95,
-      "reason": "FDA approval of first-in-class systemic therapy expands RINVOQ's market opportunity and revenue potential."
+      "reason": "FDA approval for first-only systemic therapy expands RINVOQ market and revenue potential for AbbVie."
+    },
+    {
+      "id": "128867726",
+      "headline": "Unite Union Announces Strike Action at ABL Alliance Facilities",
+      "summary": "The Unite trade union has scheduled strike action for workers at the ABL Alliance, a joint venture involving Lockheed Martin, following a pay dispute.",
+      "url": "https://westernmorning.news/2026/11/23/union-warns-strike-action-could-hit-nuclear-and-defence-response-capabilities/",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "LMT"
+      ],
+      "created_at": "2026-11-23T14:31:44Z",
+      "sentiment": "bear",
+      "confidence": 0.85,
+      "reason": "Strike action disrupts operations and increases labor costs for Lockheed Martin."
     },
     {
       "id": "128821740",
@@ -195,7 +375,7 @@
       "created_at": "2026-11-23T13:01:28Z",
       "sentiment": "bull",
       "confidence": 0.85,
-      "reason": "Eligibility for China's national procurement expands AbbVie's market access and revenue potential for adalimumab."
+      "reason": "Eligibility for China's centralized procurement expands market access for AbbVie's key drug adalimumab."
     },
     {
       "id": "128797901",
@@ -225,7 +405,22 @@
       "created_at": "2026-11-22T14:02:39Z",
       "sentiment": "bull",
       "confidence": 0.95,
-      "reason": "Upgrade to Strong Buy with raised price target signals analyst confidence in LUV's future performance."
+      "reason": "Upgrade to Strong Buy with increased price target signals positive outlook for Southwest Airlines stock performance."
+    },
+    {
+      "id": "128063750",
+      "headline": "Lockheed Martin Receives $1.53 Billion U.S. Navy Contract Modification",
+      "summary": "Lockheed Martin has been awarded a contract modification worth up to $1.53 billion by the U.S. Navy for the production and support of Trident II missile systems.",
+      "url": "https://www.morningstar.com/news/dow-jones/202611209269/lockheed-martin-gets-153-billion-modification-to-us-navy-missile-contract",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "LMT"
+      ],
+      "created_at": "2026-11-21T00:01:57Z",
+      "sentiment": "bull",
+      "confidence": 0.95,
+      "reason": "Large defense contract award increases revenue and demonstrates strong demand for core products."
     },
     {
       "id": "127951388",
@@ -243,214 +438,19 @@
       "reason": "Policy implementation is operational news with no clear positive or negative financial impact."
     },
     {
-      "id": "127541275",
-      "headline": "Mizuho Adjusts Amgen Price Target to $388",
-      "summary": "Mizuho has updated its price target for Amgen Inc., raising it from $352 to $388 while maintaining a Neutral rating.",
-      "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-amgen-to-388-from-352-maintains-neutral-rating-ce785ed3da8bf721",
+      "id": "127779966",
+      "headline": "Bernstein Maintains Hold Rating on Lockheed Martin and Raises Price Target",
+      "summary": "Bernstein has reaffirmed its 'Hold' rating on Lockheed Martin Corporation while increasing its price target for the company's stock.",
+      "url": "https://www.moomoo.com/stock/LMT-US?chain_id=Name1K9-3FXPhg.1lg0v4g&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2F4063-JP%22%7D",
       "author": "",
       "source": "fiscal.ai",
       "symbols": [
-        "AMGN"
+        "LMT"
       ],
-      "created_at": "2026-11-20T16:03:08Z",
-      "sentiment": "bull",
-      "confidence": 0.85,
-      "reason": "Price target raised 10.2% signals improved outlook despite neutral rating maintained."
-    },
-    {
-      "id": "127464885",
-      "headline": "Bernstein Adjusts Price Target on Airbnb to $234",
-      "summary": "Bernstein has updated its price target for Airbnb, raising it from $217 to $234.",
-      "url": "https://www.marketscreener.com/news/bernstein-adjusts-price-target-on-airbnb-to-234-from-217-ce785ed3d98ef52d",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "ABNB"
-      ],
-      "created_at": "2026-11-20T14:32:36Z",
-      "sentiment": "bull",
-      "confidence": 0.95,
-      "reason": "Analyst raised price target by $17, indicating increased confidence in stock appreciation."
-    },
-    {
-      "id": "127464844",
-      "headline": "AbbVie to Present at the Piper Sandler 38th Annual Healthcare Conference",
-      "summary": "AbbVie announced its scheduled participation in the Piper Sandler 38th Annual Healthcare Conference.",
-      "url": "https://www.prnewswire.com/news-releases/abbvie-to-present-at-the-piper-sandler-38th-annual-healthcare-conference-302944450.html",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "ABBV"
-      ],
-      "created_at": "2026-11-20T14:32:10Z",
-      "sentiment": "neutral",
-      "confidence": 0.95,
-      "reason": "Company conference participation is routine announcement with no material business impact."
-    },
-    {
-      "id": "127398822",
-      "headline": "Hasbro Raises Fiscal 2026 Financial Guidance and Doubles Share Repurchase Target",
-      "summary": "Hasbro has increased its full-year revenue, operating margin, and EBITDA outlook for fiscal 2026 while doubling its annual share repurchase target.",
-      "url": "https://www.barchart.com/story/news/8932140/hasbro-stock-is-wall-street-bullish-or-bearish",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "HAS"
-      ],
-      "created_at": "2026-11-20T12:31:46Z",
-      "sentiment": "bull",
-      "confidence": 0.95,
-      "reason": "Raised guidance across revenue, margins, and EBITDA with doubled buyback signals confidence."
-    },
-    {
-      "id": "127398819",
-      "headline": "Corpay to Acquire Minority Stake in BILL as Part of $6 Billion Take-Private Deal",
-      "summary": "Corpay, Inc. has entered into a definitive agreement to acquire a minority stake in BILL Holdings, Inc. as part of a $6 billion take-private transaction led by TPG.",
-      "url": "https://www.businesswire.com/newsroom/subject/merger-acquisition",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "CPAY"
-      ],
-      "created_at": "2026-11-20T12:31:43Z",
-      "sentiment": "bull",
-      "confidence": 0.85,
-      "reason": "Take-private deal at $6B valuation with strategic investor backing signals confidence in BILL's value."
-    },
-    {
-      "id": "127378521",
-      "headline": "Bernstein Adjusts Price Target on Airbnb to $234 From $217",
-      "summary": "Bernstein has updated its price target for Airbnb, Inc., raising it from $217 to $234.",
-      "url": "https://www.marketscreener.com/news/bernstein-adjusts-price-target-on-airbnb-to-234-from-217-ce785ed3d98ef52d",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "ABNB"
-      ],
-      "created_at": "2026-11-20T11:32:18Z",
-      "sentiment": "bull",
-      "confidence": 0.95,
-      "reason": "Price target increase of $17 (7.8%) signals analyst confidence in Airbnb's growth prospects."
-    },
-    {
-      "id": "127378171",
-      "headline": "Amgen Supports Pitch4RARE 2026 and SIAMG Indo US Bridging RARE Summit",
-      "summary": "Amgen is recognized as an industry supporter for the Pitch4RARE 2026 program and the SIAMG Indo US Bridging RARE Summit 2026.",
-      "url": "https://www.einpresswire.com/article/957675994/indousrare-gord-announce-pitch4rare-2026-inviting-global-innovators-to-advance-rare-disease-solutions",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "AMGN"
-      ],
-      "created_at": "2026-11-20T11:31:27Z",
+      "created_at": "2026-11-20T20:02:32Z",
       "sentiment": "neutral",
       "confidence": 0.85,
-      "reason": "Corporate sponsorship recognition is promotional activity with no material business impact."
-    },
-    {
-      "id": "127303781",
-      "headline": "AbbVie Announces $217 Million Investment in Puerto Rico Manufacturing Operations",
-      "summary": "AbbVie is investing $217 million to modernize and expand its manufacturing facilities in Barceloneta, Puerto Rico, creating approximately 100 new jobs.",
-      "url": "https://world.einnews.com/pr_news/957755195/governor-announces-217-million-investment-by-abbvie-to-expand-barceloneta-manufacturing-operations",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "ABBV"
-      ],
-      "created_at": "2026-11-20T03:01:43Z",
-      "sentiment": "bull",
-      "confidence": 0.92,
-      "reason": "Major capital investment signals growth, operational expansion, and job creation at key facility."
-    },
-    {
-      "id": "126781958",
-      "headline": "Southwest Airlines Pilots Association Calls for FAA Modernization",
-      "summary": "The Southwest Airlines Pilots Association (SWAPA) issued an op-ed urging immediate action on FAA modernization following recent national airspace disruptions.",
-      "url": "https://www.prnewswire.com/news-releases/southwest-airlines-pilots-association-the-time-for-politicizing-faa-modernization-is-over-302945918.html",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "LUV"
-      ],
-      "created_at": "2026-11-19T19:01:56Z",
-      "sentiment": "neutral",
-      "confidence": 0.85,
-      "reason": "Call for FAA modernization is industry-wide issue, not company-specific positive or negative development."
-    },
-    {
-      "id": "126781901",
-      "headline": "BofA Securities Identifies Viridian Therapeutics' Lumvoa as Competitor to Amgen's Tepezza",
-      "summary": "BofA Securities analysts characterized Viridian Therapeutics' drug Lumvoa as a credible competitor to Amgen's Tepezza in the treatment of thyroid eye disease.",
-      "url": "https://www.moomoo.com/news/post/1005207462/viridian-therapeutics-lumvoa-emerging-as-rival-to-amgen-s-tepezza",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "AMGN"
-      ],
-      "created_at": "2026-11-19T19:01:28Z",
-      "sentiment": "bear",
-      "confidence": 0.85,
-      "reason": "New credible competitor threatens Amgen's Tepezza market share and revenue potential."
-    },
-    {
-      "id": "126648042",
-      "headline": "Hays plc Annual General Meeting Results",
-      "summary": "Hays plc held its Annual General Meeting on November 18, 2026, where shareholders passed all 22 resolutions, though four resolutions regarding share allotments and plans received lower support levels.",
-      "url": "https://www.investegate.co.uk/announcement/rns/hays--has/result-of-agm/9882350",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "HAS"
-      ],
-      "created_at": "2026-11-19T17:31:46Z",
-      "sentiment": "neutral",
-      "confidence": 0.85,
-      "reason": "All resolutions passed but lower support on share allotment votes suggests mixed shareholder confidence."
-    },
-    {
-      "id": "126408849",
-      "headline": "Corpay Signs Multi-Year FX Partnership with Hull City",
-      "summary": "Corpay's Cross-Border unit has entered into a multi-year agreement to serve as the official foreign exchange partner for the English Premier League soccer team Hull City.",
-      "url": "https://www.moomoo.com/hans/news/post/1005192169/corpay-signs-deal-to-provide-fx-management-for-hull-city",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "CPAY"
-      ],
-      "created_at": "2026-11-19T14:31:59Z",
-      "sentiment": "bull",
-      "confidence": 0.75,
-      "reason": "Multi-year partnership expands Corpay's market reach and revenue streams in sports sponsorship."
-    },
-    {
-      "id": "126319920",
-      "headline": "Airbnb Announces 'At Home with the Raichands' Experience for K3G 25th Anniversary",
-      "summary": "Airbnb has launched a special promotional campaign featuring Bollywood stars Kareena Kapoor Khan and Hrithik Roshan to celebrate the 25th anniversary of the film 'Kabhi Khushi Kabhie Gham'.",
-      "url": "https://telugufeed.com/kareena-kapoor-hrithik-roshan-k3g-25-years-airbnb-raichands-campaign/",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "ABNB"
-      ],
-      "created_at": "2026-11-19T12:32:03Z",
-      "sentiment": "bull",
-      "confidence": 0.75,
-      "reason": "Strategic marketing campaign with Bollywood celebrities expands brand reach and engagement in high-growth Indian market."
-    },
-    {
-      "id": "126292747",
-      "headline": "AbbVie and DISCO Pharmaceuticals Announce Strategic Collaboration for Solid Tumor Therapeutics",
-      "summary": "AbbVie has entered into a strategic collaboration and option-to-license agreement with DISCO Pharmaceuticals to develop novel bispecific therapeutics for solid tumors.",
-      "url": "https://www.finanzen.ch/nachrichten/aktien/disco-pharmaceuticals-abbvie-announce-up-to-$2-5-bln-cancer-drug-collaboration-1036782736",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "ABBV"
-      ],
-      "created_at": "2026-11-19T11:31:18Z",
-      "sentiment": "bull",
-      "confidence": 0.85,
-      "reason": "Strategic collaboration expands AbbVie's oncology pipeline with innovative bispecific therapeutics for solid tumors."
+      "reason": "Hold rating maintained despite price target increase signals cautious optimism but no strong buy recommendation."
     }
   ]
 }
