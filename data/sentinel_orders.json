@@ -1,12 +1,18 @@
 {
-  "timestamp": "2026-12-01T08:39:06Z",
+  "timestamp": "2026-12-02T15:14:06Z",
   "sells": [
+    {
+      "symbol": "AMGN",
+      "shares": 3,
+      "rule": "concentration",
+      "reason": "Position weight 20.0% exceeds 2\u00d7 MAX_POSITION_PCT (20%). Forced exit \u2014 sentinel Rule 1."
+    },
     {
       "symbol": "LMT",
       "shares": 4,
       "rule": "concentration",
-      "reason": "Position weight 28.8% exceeds 2\u00d7 MAX_POSITION_PCT (20%). Forced exit \u2014 sentinel Rule 1."
+      "reason": "Position weight 28.4% exceeds 2\u00d7 MAX_POSITION_PCT (20%). Forced exit \u2014 sentinel Rule 1."
     }
   ],
-  "count": 1
+  "count": 2
 }
