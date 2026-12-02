@@ -1,16 +1,16 @@
 {
-  "timestamp": "2026-12-01T10:04:54Z",
-  "mode": "post_close",
+  "timestamp": "2026-12-02T11:58:02Z",
+  "mode": "market_open",
   "orders_placed": [],
   "orders_skipped": [],
   "errors": [],
-  "cash_pct_after": 2.38,
+  "cash_pct_after": 2.59,
   "long_only_breach": false,
   "invariant_breaches": [
-    "LMT: position $2,672.87 exceeds 2x the 10% cap (28.8% of book)",
-    "sector Industrials at 30.2% exceeds the 30% cap"
+    "AMGN: position $1,862.92 exceeds 2x the 10% cap (20.0% of book)",
+    "LMT: position $2,640.86 exceeds 2x the 10% cap (28.4% of book)"
   ],
-  "breach_streak": 7,
+  "breach_streak": 8,
   "trading_halted": true,
   "dry_run": false
 }
