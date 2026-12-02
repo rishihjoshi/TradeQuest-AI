@@ -1,25 +1,16 @@
 {
-  "timestamp": "2026-12-02T15:14:07Z",
+  "timestamp": "2026-12-02T16:56:17Z",
   "mode": "post_close",
   "orders_placed": [],
-  "orders_skipped": [
-    {
-      "symbol": "AMGN",
-      "reason": "sentinel rule triggered but order blocked by risk gate"
-    },
-    {
-      "symbol": "LMT",
-      "reason": "sentinel rule triggered but order blocked by risk gate"
-    }
-  ],
+  "orders_skipped": [],
   "errors": [],
   "cash_pct_after": 2.56,
   "long_only_breach": false,
   "invariant_breaches": [
-    "AMGN: position $1,902.09 exceeds 2x the 10% cap (20.2% of book)",
-    "LMT: position $2,665.76 exceeds 2x the 10% cap (28.4% of book)"
+    "AMGN: position $1,902.77 exceeds 2x the 10% cap (20.3% of book)",
+    "LMT: position $2,659.80 exceeds 2x the 10% cap (28.4% of book)"
   ],
-  "breach_streak": 9,
+  "breach_streak": 10,
   "trading_halted": true,
   "dry_run": false
 }
