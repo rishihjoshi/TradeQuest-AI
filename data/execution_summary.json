@@ -1,20 +1,28 @@
 {
-  "timestamp": "2026-12-03T19:47:58Z",
+  "timestamp": "2026-12-03T21:05:19Z",
   "mode": "post_close",
   "orders_placed": [
     {
       "action": "SELL",
-      "symbol": "AMGN",
-      "qty": 3.0,
+      "symbol": "LMT",
+      "qty": 0.027515,
+      "status": "submitted"
+    },
+    {
+      "action": "BUY",
+      "symbol": "DGX",
+      "qty": 2.749641,
       "status": "submitted"
     }
   ],
   "orders_skipped": [],
   "errors": [],
-  "cash_pct_after": 12.29,
+  "cash_pct_after": 27.56,
   "long_only_breach": false,
-  "invariant_breaches": [],
-  "breach_streak": 0,
+  "invariant_breaches": [
+    "sector Unknown at 30.2% exceeds the 30% cap"
+  ],
+  "breach_streak": 1,
   "trading_halted": false,
   "dry_run": false
 }
