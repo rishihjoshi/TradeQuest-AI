@@ -1,24 +1,20 @@
 {
-  "timestamp": "2026-12-03T16:01:46Z",
-  "mode": "market_open",
+  "timestamp": "2026-12-03T19:47:58Z",
+  "mode": "post_close",
   "orders_placed": [
     {
       "action": "SELL",
-      "symbol": "LMT",
-      "qty": 1.489925,
+      "symbol": "AMGN",
+      "qty": 3.0,
       "status": "submitted"
     }
   ],
   "orders_skipped": [],
   "errors": [],
-  "cash_pct_after": 12.34,
+  "cash_pct_after": 12.29,
   "long_only_breach": false,
-  "invariant_breaches": [
-    "AMGN: position $1,876.17 exceeds 2x the 10% cap (20.1% of book)",
-    "LMT: position $2,692.18 exceeds 2x the 10% cap (28.8% of book)",
-    "sector Unknown at 39.8% exceeds the 30% cap"
-  ],
-  "breach_streak": 11,
-  "trading_halted": true,
+  "invariant_breaches": [],
+  "breach_streak": 0,
+  "trading_halted": false,
   "dry_run": false
 }
