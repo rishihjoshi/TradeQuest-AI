@@ -1,12 +1,5 @@
 {
-  "timestamp": "2026-12-03T19:47:57Z",
-  "sells": [
-    {
-      "symbol": "AMGN",
-      "shares": 3,
-      "rule": "concentration",
-      "reason": "Position weight 20.1% exceeds 2\u00d7 MAX_POSITION_PCT (20%). Forced exit \u2014 sentinel Rule 1."
-    }
-  ],
-  "count": 1
+  "timestamp": "2026-12-05T01:11:32Z",
+  "sells": [],
+  "count": 0
 }
