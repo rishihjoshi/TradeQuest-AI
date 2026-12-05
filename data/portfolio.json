@@ -8,7 +8,7 @@
     "initial_capital": 10000.0,
     "mode": "alpaca",
     "universe": "S&P 500",
-    "last_rebalance": "2026-12-04",
+    "last_rebalance": "2026-12-05",
     "next_rebalance": "2027-01-01",
     "market_regime": "bear",
     "regime_confidence": 0.62,
@@ -23,7 +23,7 @@
   },
   "summary": {
     "initial_capital": 10000.0,
-    "portfolio_value": 9426.19,
+    "portfolio_value": 9425.43,
     "cash": 1112.02,
     "cash_pct": 11.8,
     "deployable_cash": 1112.02,
@@ -32,13 +32,13 @@
     "long_exposure_pct": 88.2,
     "net_exposure_pct": 88.2,
     "long_only_breach": false,
-    "invested": 8314.17,
-    "total_pnl": -575.38,
-    "total_pnl_pct": -5.75,
+    "invested": 8313.41,
+    "total_pnl": -576.14,
+    "total_pnl_pct": -5.76,
     "realized_pnl": -613.49,
-    "unrealized_pnl": 38.11,
+    "unrealized_pnl": 37.35,
     "win_rate": 0.379,
-    "total_trades": 206,
+    "total_trades": 207,
     "attributed_trades": 95,
     "winning_trades": 36,
     "losing_trades": 55,
@@ -46,7 +46,7 @@
     "avg_loss_pct": -4.7,
     "sharpe_ratio": -1.05,
     "max_drawdown_pct": 12.82,
-    "last_updated": "2026-12-04T21:35:34Z"
+    "last_updated": "2026-12-05T02:59:23Z"
   },
   "filter_status": {
     "momentum": {
@@ -422,6 +422,10 @@
     {
       "date": "Dec 4",
       "value": 9426
+    },
+    {
+      "date": "Dec 5",
+      "value": 9425
     }
   ],
   "spy_curve": [
@@ -744,6 +748,10 @@
     {
       "date": "Dec 4",
       "value": 9511
+    },
+    {
+      "date": "Dec 5",
+      "value": 8861
     }
   ],
   "benchmark": [
@@ -1066,6 +1074,10 @@
     {
       "date": "Dec 4",
       "value": 9511
+    },
+    {
+      "date": "Dec 5",
+      "value": 8861
     }
   ],
   "holdings": [
@@ -1075,11 +1087,11 @@
       "sector": "Healthcare",
       "shares": 2.545317,
       "avg_cost": 299.43,
-      "current_price": 290.0,
-      "market_value": 738.14,
-      "weight": 0.0783,
-      "pnl": -24.01,
-      "pnl_pct": -3.15,
+      "current_price": 288.0,
+      "market_value": 733.05,
+      "weight": 0.0778,
+      "pnl": -29.1,
+      "pnl_pct": -3.82,
       "eps_growth": 2282.1,
       "revenue_growth": 10.3,
       "forward_pe": 17.9,
@@ -1097,11 +1109,11 @@
       "sector": "Consumer Cyclical",
       "shares": 5.506492,
       "avg_cost": 188.61,
-      "current_price": 180.46,
-      "market_value": 993.7,
-      "weight": 0.1054,
-      "pnl": -44.86,
-      "pnl_pct": -4.32,
+      "current_price": 180.96,
+      "market_value": 996.47,
+      "weight": 0.1057,
+      "pnl": -42.1,
+      "pnl_pct": -4.05,
       "eps_growth": 42.7,
       "revenue_growth": 18.9,
       "forward_pe": 28.5,
@@ -1119,11 +1131,11 @@
       "sector": "Healthcare",
       "shares": 0.926075,
       "avg_cost": 467.95,
-      "current_price": 485.35,
-      "market_value": 449.47,
+      "current_price": 485.47,
+      "market_value": 449.58,
       "weight": 0.0477,
-      "pnl": 16.11,
-      "pnl_pct": 3.72,
+      "pnl": 16.22,
+      "pnl_pct": 3.74,
       "eps_growth": 19.4,
       "revenue_growth": 8.5,
       "forward_pe": 19.3,
@@ -1143,7 +1155,7 @@
       "avg_cost": 271.39,
       "current_price": 270.37,
       "market_value": 1497.27,
-      "weight": 0.1588,
+      "weight": 0.1589,
       "pnl": -5.65,
       "pnl_pct": -0.38,
       "eps_growth": 28.7,
@@ -1207,11 +1219,11 @@
       "sector": "Unknown",
       "shares": 2.852134,
       "avg_cost": 603.22,
-      "current_price": 626.0,
-      "market_value": 1785.44,
-      "weight": 0.1894,
-      "pnl": 64.97,
-      "pnl_pct": 3.78,
+      "current_price": 626.2,
+      "market_value": 1786.01,
+      "weight": 0.1895,
+      "pnl": 65.54,
+      "pnl_pct": 3.81,
       "eps_growth": null,
       "revenue_growth": null,
       "forward_pe": null,
@@ -1229,11 +1241,11 @@
       "sector": "Unknown",
       "shares": 22.169278,
       "avg_cost": 42.1,
-      "current_price": 47.01,
-      "market_value": 1042.18,
-      "weight": 0.1106,
-      "pnl": 108.85,
-      "pnl_pct": 11.66,
+      "current_price": 47.05,
+      "market_value": 1043.06,
+      "weight": 0.1107,
+      "pnl": 109.74,
+      "pnl_pct": 11.76,
       "eps_growth": null,
       "revenue_growth": null,
       "forward_pe": null,
