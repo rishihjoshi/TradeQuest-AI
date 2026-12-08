@@ -1,7 +1,217 @@
 {
-  "generated_at": "2026-12-04T08:21:17Z",
+  "generated_at": "2026-12-08T03:04:11Z",
   "article_count": 30,
   "articles": [
+    {
+      "id": "138844410",
+      "headline": "Southwest Airlines Adds Boeing 737 MAX 7 to Published Flight Schedule",
+      "summary": "Southwest Airlines has officially incorporated the Boeing 737 MAX 7 into its published flight schedules, marking a significant step toward the aircraft's entry into service.",
+      "url": "https://viewfromthewing.com/leaked-southwest-airlines-memo-reveals-how-737-max-7-rolls-out-to-its-schedule/",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "LUV"
+      ],
+      "created_at": "2026-12-07T23:01:52Z",
+      "sentiment": "bull",
+      "confidence": 0.85,
+      "reason": "Southwest's integration of 737 MAX 7 into schedules signals operational readiness and fleet expansion."
+    },
+    {
+      "id": "138369327",
+      "headline": "Citigroup Maintains Buy Rating on Airbnb",
+      "summary": "Citigroup has reaffirmed its buy recommendation for Airbnb, Inc.",
+      "url": "https://de.marketscreener.com/boerse-nachrichten/airbnb-inc-citigroup-bleibt-bei-seiner-kaufempfehlung-ce7851d3da8cf525",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "ABNB"
+      ],
+      "created_at": "2026-12-07T16:03:27Z",
+      "sentiment": "bull",
+      "confidence": 0.95,
+      "reason": "Citigroup's reaffirmed buy rating indicates positive outlook on Airbnb's prospects."
+    },
+    {
+      "id": "138291300",
+      "headline": "Citic Securities Adjusts Price Target on Airbnb",
+      "summary": "Citic Securities has revised its price target for Airbnb, Inc. from $195 to $187.",
+      "url": "https://www.marketscreener.com/news/citic-securities-adjusts-price-target-on-airbnb-to-187-from-195-ce7851d3da8afe25",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "ABNB"
+      ],
+      "created_at": "2026-12-07T14:32:28Z",
+      "sentiment": "bear",
+      "confidence": 0.85,
+      "reason": "Price target lowered by $8, indicating reduced confidence in near-term stock performance."
+    },
+    {
+      "id": "138290429",
+      "headline": "Halozyme Therapeutics and AbbVie Sign Global Collaboration Agreement",
+      "summary": "AbbVie has entered into a global collaboration and license agreement to utilize Halozyme's ENHANZE drug delivery technology for subcutaneous immunology therapies.",
+      "url": "https://www.prnewswire.com/news-releases/halozyme-announces-global-collaboration-and-license-agreement-with-abbvie-to-develop-subcutaneous-formulations-for-multiple-immunology-targets-using-its-enhanze-technology-302958429.html",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "ABBV"
+      ],
+      "created_at": "2026-12-07T14:31:37Z",
+      "sentiment": "bull",
+      "confidence": 0.95,
+      "reason": "Global collaboration with major pharma AbbVie validates Halozyme's technology and provides licensing revenue."
+    },
+    {
+      "id": "138167788",
+      "headline": "Hasbro Reveals Product Lineup at CCXP Brazil 2026",
+      "summary": "Hasbro showcased a new lineup of products and brand updates during the CCXP Brazil 2026 convention.",
+      "url": "https://www.sknr.net/tag/iron-man-game/",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "HAS"
+      ],
+      "created_at": "2026-12-07T02:01:56Z",
+      "sentiment": "neutral",
+      "confidence": 0.85,
+      "reason": "Product showcase announcement lacks financial impact or forward guidance details."
+    },
+    {
+      "id": "137886741",
+      "headline": "Hays Interim Company Secretary and General Counsel Purchases Shares",
+      "summary": "Nick Cooper, Interim Company Secretary & General Counsel at Hays, acquired 98,191 ordinary shares in an on-market transaction.",
+      "url": "https://www.investegate.co.uk/announcement/rns/hays--has/director-pdmr-shareholding/9910695",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "HAS"
+      ],
+      "created_at": "2026-12-05T21:01:38Z",
+      "sentiment": "bull",
+      "confidence": 0.75,
+      "reason": "Insider purchase signals management confidence in company value and future prospects."
+    },
+    {
+      "id": "137554414",
+      "headline": "Hays APAC Chief Reports Surge in Job Applications Impacting AI Hiring Efficiency",
+      "summary": "Hays' APAC leadership reports that a significant increase in AI-generated job applications is offsetting the efficiency gains expected from AI-assisted recruiting tools.",
+      "url": "https://www.dhrmap.com/news/nordic-ats-consolidation-india-esop-cash-outs-and-ai-s-application-flood-problem-2026-12-04",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "HAS"
+      ],
+      "created_at": "2026-12-05T09:02:05Z",
+      "sentiment": "bear",
+      "confidence": 0.75,
+      "reason": "AI efficiency gains offset by surge in applications, reducing net productivity benefits"
+    },
+    {
+      "id": "137554413",
+      "headline": "Hays Partners with Sparkhound to Lead AI Strategy Practice",
+      "summary": "Hays has entered into a partnership with Sparkhound to spearhead an AI strategy practice, aiming to integrate advanced technology solutions into its recruitment services.",
+      "url": "https://www.streetinsider.com/Press+Releases?before_id=26518043",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "HAS"
+      ],
+      "created_at": "2026-12-05T09:02:05Z",
+      "sentiment": "bull",
+      "confidence": 0.75,
+      "reason": "Strategic AI partnership positions Hays to enhance service offerings and maintain competitive advantage in recruitment."
+    },
+    {
+      "id": "137419980",
+      "headline": "Southwest Airlines Brings Broadway Performance Onboard",
+      "summary": "Southwest Airlines hosted a live performance by cast members from the musical WICKED on a flight from Nashville to New York LaGuardia as part of its Live at 35 program.",
+      "url": "https://www.prnewswire.com/news-releases/southwest-defied-gravity-with-wicked-cast-bringing-broadway-to-35-000-feet-for-live-at-35-302958221.html",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "LUV"
+      ],
+      "created_at": "2026-12-04T23:01:36Z",
+      "sentiment": "bull",
+      "confidence": 0.75,
+      "reason": "Unique marketing initiative enhances brand differentiation and customer experience, generating positive PR."
+    },
+    {
+      "id": "137300299",
+      "headline": "U.S. FDA Approves Alvotech's Biosimilars to Amgen's Prolia and Xgeva",
+      "summary": "The U.S. Food and Drug Administration has approved Alvotech's AVT03 as biosimilars to Amgen's Prolia and Xgeva, introducing new competition for the products.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415839/0/en/u-s-fda-approves-alvotech-s-avt03-biosimilars-to-prolia-and-xgeva.html",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "AMGN"
+      ],
+      "created_at": "2026-12-04T21:31:39Z",
+      "sentiment": "bear",
+      "confidence": 0.85,
+      "reason": "FDA approval of biosimilar competitors threatens Amgen's market share and pricing power for Prolia and Xgeva."
+    },
+    {
+      "id": "137113214",
+      "headline": "Boeing Expected to Deliver First 737 Max 7 to Southwest Airlines",
+      "summary": "Southwest Airlines is reportedly nearing the receipt of its first Boeing 737 Max 7 aircraft, with delivery anticipated as early as December 14, 2026.",
+      "url": "https://theaircurrent.com/aircraft-production/boeing-southwest-737-max-7-nearing-delivery/",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "LUV"
+      ],
+      "created_at": "2026-12-04T19:02:01Z",
+      "sentiment": "bull",
+      "confidence": 0.85,
+      "reason": "Confirmed aircraft delivery demonstrates production recovery and revenue generation for Boeing."
+    },
+    {
+      "id": "137112017",
+      "headline": "Galaxy Gaming Launches MONOPOLY Blackjack Progressive at Three Rivers Casino Resort",
+      "summary": "Three Rivers Casino Resort has become the first in Oregon to feature the MONOPOLY Blackjack Progressive, a licensed table game developed by Galaxy Gaming under an agreement with Hasbro, Inc.",
+      "url": "https://easternherald.com/press-release/galaxy-gamings-monopoly-progressive-lands-in-oregon-at-three-rivers-casino-resort/",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "HAS"
+      ],
+      "created_at": "2026-12-04T19:01:47Z",
+      "sentiment": "bull",
+      "confidence": 0.85,
+      "reason": "New product launch expands Galaxy Gaming's licensed game portfolio at major casino."
+    },
+    {
+      "id": "137111988",
+      "headline": "AbbVie and Genmab Delay U.S. Regulatory Submission for Epcoritamab",
+      "summary": "Following FDA feedback, AbbVie and Genmab will conduct an additional independent assessment of existing Phase 3 data before proceeding with a U.S. regulatory submission for epcoritamab.",
+      "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "ABBV"
+      ],
+      "created_at": "2026-12-04T19:01:22Z",
+      "sentiment": "bear",
+      "confidence": 0.85,
+      "reason": "Regulatory submission delay signals additional scrutiny and extends timeline to market approval."
+    },
+    {
+      "id": "136919784",
+      "headline": "4C Strategies Signs Letter of Intent with Lockheed Martin",
+      "summary": "4C Strategies has entered into a letter of intent with Lockheed Martin to collaborate on defense and security solutions.",
+      "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fdollarn-faller-kraftigt-efter-amerikansk-jobbrapport-2026-12-04",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "LMT"
+      ],
+      "created_at": "2026-12-04T16:02:42Z",
+      "sentiment": "bull",
+      "confidence": 0.85,
+      "reason": "Partnership with major defense contractor Lockheed Martin indicates growth opportunity and market validation."
+    },
     {
       "id": "136181791",
       "headline": "Wizards of the Coast to Acquire Hero Forge",
@@ -15,7 +225,7 @@
       "created_at": "2026-12-03T19:01:45Z",
       "sentiment": "bull",
       "confidence": 0.75,
-      "reason": "Strategic acquisition expands Hasbro's tabletop gaming portfolio and digital capabilities."
+      "reason": "Strategic acquisition expands Hasbro's tabletop gaming portfolio and customer base."
     },
     {
       "id": "135748053",
@@ -30,7 +240,7 @@
       "created_at": "2026-12-03T12:31:50Z",
       "sentiment": "bull",
       "confidence": 0.85,
-      "reason": "New cost-effective missile product expands Lockheed Martin's defense portfolio and market opportunities."
+      "reason": "New product launch expands Lockheed Martin's defense portfolio with cost-effective offering."
     },
     {
       "id": "135724347",
@@ -45,7 +255,7 @@
       "created_at": "2026-12-03T11:31:55Z",
       "sentiment": "bull",
       "confidence": 0.85,
-      "reason": "Simplified reimbursement process removes barriers to patient access and revenue realization for VYALEV."
+      "reason": "Simplified reimbursement process reduces patient access barriers and enables faster VYALEV adoption in Quebec market."
     },
     {
       "id": "135632283",
@@ -60,7 +270,7 @@
       "created_at": "2026-12-03T00:01:46Z",
       "sentiment": "bull",
       "confidence": 0.95,
-      "reason": "Significant military contract award demonstrates strong demand and revenue growth potential for LMT."
+      "reason": "Large defense contract award signals strong revenue growth and customer confidence in LMT."
     },
     {
       "id": "135120892",
@@ -75,7 +285,7 @@
       "created_at": "2026-12-02T17:31:57Z",
       "sentiment": "bull",
       "confidence": 0.85,
-      "reason": "Acquisition adds 94 employees, 11 branches, and online operations, expanding market presence."
+      "reason": "Acquisition expands Hays Travel's branch network and workforce, strengthening market position."
     },
     {
       "id": "134936030",
@@ -90,7 +300,7 @@
       "created_at": "2026-12-02T14:32:04Z",
       "sentiment": "bull",
       "confidence": 0.95,
-      "reason": "Price target raised by 15.7%, indicating analyst confidence in Hasbro's growth prospects."
+      "reason": "Price target raised 15.7% from $127 to $147, indicating positive outlook"
     },
     {
       "id": "134861923",
@@ -104,8 +314,8 @@
       ],
       "created_at": "2026-12-02T12:31:47Z",
       "sentiment": "bull",
-      "confidence": 0.75,
-      "reason": "Strategic brand collaboration expands Play-Doh market reach and leverages Dunkin's strong brand recognition."
+      "confidence": 0.85,
+      "reason": "Strategic brand collaboration expands Play-Doh market reach and revenue through popular Dunkin' partnership."
     },
     {
       "id": "134861901",
@@ -120,7 +330,7 @@
       "created_at": "2026-12-02T12:31:25Z",
       "sentiment": "bull",
       "confidence": 0.85,
-      "reason": "Strategic research partnership demonstrates commitment to neurodegenerative disease innovation and market expansion."
+      "reason": "Strategic research consortium participation positions AbbVie for neurodegenerative disease innovation opportunities."
     },
     {
       "id": "134839934",
@@ -135,7 +345,7 @@
       "created_at": "2026-12-02T11:32:09Z",
       "sentiment": "bull",
       "confidence": 0.95,
-      "reason": "Upgrade to Overweight with raised $550 price target signals positive outlook"
+      "reason": "Upgrade to Overweight with raised $550 price target signals analyst optimism"
     },
     {
       "id": "133937610",
@@ -149,8 +359,23 @@
       ],
       "created_at": "2026-12-01T16:01:21Z",
       "sentiment": "bull",
+      "confidence": 0.92,
+      "reason": "Positive Phase 2 results advance pipeline and validate therapeutic approach for depression treatment."
+    },
+    {
+      "id": "133816409",
+      "headline": "Cleveland Diagnostics and Quest Diagnostics Expand Collaboration to Bring FDA-Approved IsoPSA\u00ae Assay to More Patients Nationwide",
+      "summary": "Quest Diagnostics and Cleveland Diagnostics have expanded their existing partnership to increase nationwide access to the FDA-approved IsoPSA prostate cancer test.",
+      "url": "https://ceo.ca/newsroom?id=b0d53375cfb2",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "DGX"
+      ],
+      "created_at": "2026-12-01T14:32:13Z",
+      "sentiment": "bull",
       "confidence": 0.85,
-      "reason": "Positive Phase 2 results advance pipeline and represent de-risking for potential blockbuster depression treatment."
+      "reason": "Partnership expansion increases market access for FDA-approved diagnostic test, driving potential revenue growth."
     },
     {
       "id": "133815067",
@@ -165,7 +390,7 @@
       "created_at": "2026-12-01T14:31:37Z",
       "sentiment": "bull",
       "confidence": 0.85,
-      "reason": "Positive Phase 2 results advancing promising depression therapy to Phase 3 strengthens pipeline."
+      "reason": "Positive Phase 2 results and Phase 3 advancement expand pipeline for major market opportunity."
     },
     {
       "id": "133815066",
@@ -179,8 +404,8 @@
       ],
       "created_at": "2026-12-01T14:31:37Z",
       "sentiment": "bull",
-      "confidence": 0.92,
-      "reason": "Positive Phase 3 results expand UBRELVY's market potential in menstrual migraine treatment."
+      "confidence": 0.95,
+      "reason": "Positive Phase 3 results expand UBRELVY's market potential and support regulatory approval for menstrual migraine indication."
     },
     {
       "id": "133719790",
@@ -210,7 +435,7 @@
       "created_at": "2026-12-01T12:32:14Z",
       "sentiment": "bull",
       "confidence": 0.75,
-      "reason": "Price target increase signals positive outlook despite neutral Hold rating."
+      "reason": "Price target increase signals analyst confidence in Airbnb's upside potential despite Hold rating."
     },
     {
       "id": "133719739",
@@ -225,232 +450,7 @@
       "created_at": "2026-12-01T12:32:08Z",
       "sentiment": "bull",
       "confidence": 0.95,
-      "reason": "Analyst upgrade to bullish rating with $140 price target signals positive outlook."
-    },
-    {
-      "id": "133719229",
-      "headline": "AbbVie's ELAHERE\u00ae Receives Public Listing in Qu\u00e9bec and Saskatchewan",
-      "summary": "AbbVie Canada announced that ELAHERE\u00ae is now publicly listed in Qu\u00e9bec and Saskatchewan for the treatment of eligible patients with platinum-resistant ovarian cancer.",
-      "url": "https://www.newswire.ca/news-releases/elahere-r-now-publicly-listed-in-quebec-and-saskatchewan-for-eligible-patients-with-platinum-resistant-ovarian-cancer-808123807.html",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "ABBV"
-      ],
-      "created_at": "2026-12-01T12:31:46Z",
-      "sentiment": "bull",
-      "confidence": 0.85,
-      "reason": "Drug approval expansion into new provinces increases market access and revenue potential for AbbVie."
-    },
-    {
-      "id": "133598931",
-      "headline": "Lockheed Martin Secures $1.8 Billion Navy Contract and $47 Million Modification",
-      "summary": "Lockheed Martin's Sikorsky unit received a $1.8 billion contract for MH-60R aircraft, while its aeronautics division secured a $47 million modification for F-35 testing support.",
-      "url": "https://www.morningstar.com/news/dow-jones/202611308954/lockheed-martin-unit-wins-18-billion-navy-contract",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "LMT"
-      ],
-      "created_at": "2026-12-01T01:01:45Z",
-      "sentiment": "bull",
-      "confidence": 0.95,
-      "reason": "Major $1.8B contract award plus additional $47M modification demonstrates strong defense demand."
-    },
-    {
-      "id": "133598916",
-      "headline": "Allergan Aesthetics Announces 'Collagen Conversations' Research Findings",
-      "summary": "Allergan Aesthetics, an AbbVie company, released findings from its 'Collagen Conversations' research, which examines women's perspectives on collagen and its role in skin health.",
-      "url": "https://www.prnewswire.com/br/comunicados-para-a-imprensa/allergan-aesthetics---percepcoes-sobre-o-colageno-na-pesquisa-collagen-conversations-302953068.html",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "ABBV"
-      ],
-      "created_at": "2026-12-01T01:01:16Z",
-      "sentiment": "neutral",
-      "confidence": 0.85,
-      "reason": "Research announcement lacks financial impact or product performance data."
-    },
-    {
-      "id": "133598148",
-      "headline": "Lockheed Martin Awarded $46.9 Million US Navy Contract Modification",
-      "summary": "Lockheed Martin has received a $46.9 million contract modification from the US Navy.",
-      "url": "https://www.marketscreener.com/news/lockheed-martin-receives-46-9-million-us-navy-contract-modification-ce7851dfd988f521",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "LMT"
-      ],
-      "created_at": "2026-12-01T00:02:39Z",
-      "sentiment": "bull",
-      "confidence": 0.92,
-      "reason": "Contract award demonstrates continued business momentum and revenue growth for LMT."
-    },
-    {
-      "id": "133491590",
-      "headline": "Allergan Aesthetics Announces 'Collagen Conversations' Research Study",
-      "summary": "Allergan Aesthetics, an AbbVie company, has launched a new research initiative titled 'Collagen Conversations' to examine women's perceptions and discussions regarding collagen and its role in skin health.",
-      "url": "https://www.prnewswire.com/br/comunicados-para-a-imprensa/allergan-aesthetics---percepcoes-sobre-o-colageno-na-pesquisa-collagen-conversations-302953068.html",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "ABBV"
-      ],
-      "created_at": "2026-11-30T22:31:42Z",
-      "sentiment": "neutral",
-      "confidence": 0.85,
-      "reason": "Research study announcement lacks financial impact or concrete business results."
-    },
-    {
-      "id": "133280981",
-      "headline": "Expeditors Reports Operational Efficiency Gains from AI Agents and Growth in Import Declarations",
-      "summary": "Expeditors International of Washington disclosed that its top 150 AI agents are saving 128,000 hours of work annually, while its import declarations have doubled over the last decade.",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/expeditors-ai-agents-save-128000-hours-a-year/",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "EXPD"
-      ],
-      "created_at": "2026-11-30T19:01:53Z",
-      "sentiment": "bull",
-      "confidence": 0.85,
-      "reason": "AI efficiency gains and doubled import volume growth demonstrate operational improvements and business expansion."
-    },
-    {
-      "id": "133014330",
-      "headline": "Morgan Stanley Removes AbbVie from List of Recommended Stocks",
-      "summary": "Morgan Stanley has removed AbbVie from its list of recommended stocks as part of a broader portfolio adjustment.",
-      "url": "https://www.moomoo.com/news/post/1006139199/global-research-highlights-morgan-stanley-us-equity-correction-has-ended",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "ABBV"
-      ],
-      "created_at": "2026-11-30T12:31:21Z",
-      "sentiment": "bear",
-      "confidence": 0.85,
-      "reason": "Removal from recommended list signals analyst downgrade in confidence for AbbVie's near-term prospects."
-    },
-    {
-      "id": "133002167",
-      "headline": "Lockheed Martin Partners with EPFL for Semiconductor and Sustainable Fuel Projects",
-      "summary": "Lockheed Martin has entered into an agreement with the Swiss Federal Institute of Technology Lausanne (EPFL) to advance semiconductor manufacturing and solar-based sustainable aviation fuel production as part of its F-35A offset obligations.",
-      "url": "https://www.myscience.ch/de/news/wire/les_affaires_compensatoires_renforcent_la_haute_technologie_suisse-2026-epfl",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "LMT"
-      ],
-      "created_at": "2026-11-30T11:31:52Z",
-      "sentiment": "bull",
-      "confidence": 0.85,
-      "reason": "Partnership demonstrates LMT's commitment to advanced tech and sustainable innovation, strengthening strategic positioning."
-    },
-    {
-      "id": "132957932",
-      "headline": "Lockheed Martin Launches JOINS Robotic In-Space Welding Payload",
-      "summary": "Lockheed Martin successfully launched its JOINS (JOining demonstrations IN-Space) robotic welding payload to the International Space Station aboard NASA's CRS-25 mission.",
-      "url": "https://www.prnewswire.com/news-releases/lockheed-martin-developed-joins-to-test-robotic-in-space-welding-302952157.html",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "LMT"
-      ],
-      "created_at": "2026-11-30T02:01:21Z",
-      "sentiment": "bull",
-      "confidence": 0.85,
-      "reason": "Successful deployment of innovative space technology demonstrates capabilities and potential revenue from future in-space manufacturing contracts."
-    },
-    {
-      "id": "132786909",
-      "headline": "Lockheed Martin to Expand ExLS Launcher Production in Ottawa",
-      "summary": "Lockheed Martin is investing $2 million to establish new production capabilities for its Extensible Launching System (ExLS) in Ottawa, Canada.",
-      "url": "https://ground.news/interest/ottawa-ontario",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "LMT"
-      ],
-      "created_at": "2026-11-29T14:01:36Z",
-      "sentiment": "bull",
-      "confidence": 0.85,
-      "reason": "Capital investment in production expansion signals confidence in ExLS demand and revenue growth."
-    },
-    {
-      "id": "131930979",
-      "headline": "Southwest Airlines Announces Limited-Time Black Friday Companion Pass Promotion",
-      "summary": "Southwest Airlines is offering Rapid Rewards members the chance to earn a promotional Companion Pass for early 2027 by completing qualifying travel booked during the Black Friday period.",
-      "url": "https://www.prnewswire.com/news-releases/fly-one-roundtrip-with-southwest-airlines-over-the-holidays-and-earn-a-promotional-companion-pass-302951330.html",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "LUV"
-      ],
-      "created_at": "2026-11-27T14:31:42Z",
-      "sentiment": "bull",
-      "confidence": 0.75,
-      "reason": "Promotional offer drives customer engagement and revenue during peak shopping period."
-    },
-    {
-      "id": "131758179",
-      "headline": "NASA Takes Ownership of X-59 Supersonic Aircraft",
-      "summary": "NASA has officially taken ownership of the X-59 experimental supersonic aircraft from Lockheed Martin, marking a significant milestone in the development of quiet supersonic flight.",
-      "url": "https://www.newsnow.com/us/Business/Aerospace+and+Defense/Lockheed+Martin",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "LMT"
-      ],
-      "created_at": "2026-11-27T03:01:34Z",
-      "sentiment": "bull",
-      "confidence": 0.85,
-      "reason": "NASA's ownership milestone advances Lockheed Martin's X-59 program, validating technology and potentially driving future contracts."
-    },
-    {
-      "id": "131336291",
-      "headline": "Zurich City Council Prepares Counter-Proposal to Airbnb Regulation Initiative",
-      "summary": "The Zurich city council is developing a counter-proposal to a local initiative that seeks to cap short-term rental stays at 90 days per year.",
-      "url": "https://www.finanzen.ch/nachrichten/aktien/stadt-zuerich-zahlt-immer-mehr-business-apartments-1036802778",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "ABNB"
-      ],
-      "created_at": "2026-11-26T14:31:30Z",
-      "sentiment": "neutral",
-      "confidence": 0.85,
-      "reason": "Counter-proposal development is regulatory process without clear positive or negative impact."
-    },
-    {
-      "id": "131277704",
-      "headline": "Fresenius Kabi Launches Denosumab Biosimilars in Canada",
-      "summary": "Fresenius Kabi Canada has launched its denosumab biosimilars, Conexxence and Bomyntra, which serve as alternatives to Amgen's reference products Prolia and Xgeva.",
-      "url": "https://www.biosimilardevelopment.com/doc/fresenius-kabi-launches-its-denosumab-biosimilars-in-canada-including-the-first-and-only-ready-to-use-0001",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "AMGN"
-      ],
-      "created_at": "2026-11-26T11:31:42Z",
-      "sentiment": "bull",
-      "confidence": 0.85,
-      "reason": "Fresenius Kabi expands biosimilar portfolio with new market entry, increasing revenue opportunities and market share."
-    },
-    {
-      "id": "130804439",
-      "headline": "Seaport Global Securities Adjusts Hasbro Price Target to $120",
-      "summary": "Seaport Global Securities has lowered its price target for Hasbro, Inc. from $130 to $120.",
-      "url": "https://www.marketscreener.com/news/seaport-global-securities-adjusts-hasbro-price-target-to-120-from-130-ce7851d8d880f022",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "HAS"
-      ],
-      "created_at": "2026-11-25T19:02:26Z",
-      "sentiment": "bear",
-      "confidence": 0.85,
-      "reason": "Price target lowered by $10, indicating reduced analyst confidence in stock performance."
+      "reason": "Analyst upgrade to bullish with $140 price target signals positive outlook"
     }
   ]
 }
