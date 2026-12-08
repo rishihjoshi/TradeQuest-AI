@@ -1,23 +1,10 @@
 {
-  "timestamp": "2026-12-08T03:08:25Z",
-  "mode": "market_open",
-  "orders_placed": [
-    {
-      "action": "BUY",
-      "symbol": "ABBV",
-      "qty": 0.533571,
-      "status": "submitted"
-    },
-    {
-      "action": "BUY",
-      "symbol": "CPAY",
-      "qty": 0.334119,
-      "status": "submitted"
-    }
-  ],
+  "timestamp": "2026-12-08T07:13:06Z",
+  "mode": "post_close",
+  "orders_placed": [],
   "orders_skipped": [],
   "errors": [],
-  "cash_pct_after": 13.09,
+  "cash_pct_after": 13.06,
   "long_only_breach": false,
   "invariant_breaches": [],
   "breach_streak": 0,
