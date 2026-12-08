@@ -1,31 +1,26 @@
 {
-  "timestamp": "2026-12-05T02:59:23Z",
-  "mode": "post_close",
+  "timestamp": "2026-12-08T03:08:25Z",
+  "mode": "market_open",
   "orders_placed": [
     {
-      "action": "SELL",
-      "symbol": "LMT",
-      "qty": 0.002328,
+      "action": "BUY",
+      "symbol": "ABBV",
+      "qty": 0.533571,
+      "status": "submitted"
+    },
+    {
+      "action": "BUY",
+      "symbol": "CPAY",
+      "qty": 0.334119,
       "status": "submitted"
     }
   ],
-  "orders_skipped": [
-    {
-      "symbol": "ABBV",
-      "reason": "trading halted \u2014 unresolved invariant breach"
-    },
-    {
-      "symbol": "CBOE",
-      "reason": "trading halted \u2014 unresolved invariant breach"
-    }
-  ],
+  "orders_skipped": [],
   "errors": [],
-  "cash_pct_after": 11.8,
+  "cash_pct_after": 13.09,
   "long_only_breach": false,
-  "invariant_breaches": [
-    "sector Unknown at 31.2% exceeds the 30% cap"
-  ],
-  "breach_streak": 4,
-  "trading_halted": true,
+  "invariant_breaches": [],
+  "breach_streak": 0,
+  "trading_halted": false,
   "dry_run": false
 }
