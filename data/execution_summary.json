@@ -1,13 +1,28 @@
 {
-  "timestamp": "2026-12-08T07:13:06Z",
-  "mode": "post_close",
-  "orders_placed": [],
+  "timestamp": "2026-12-09T00:16:32Z",
+  "mode": "market_open",
+  "orders_placed": [
+    {
+      "action": "SELL",
+      "symbol": "ABBV",
+      "qty": 0.030205,
+      "status": "submitted"
+    },
+    {
+      "action": "BUY",
+      "symbol": "GRMN",
+      "qty": 0.006286,
+      "status": "submitted"
+    }
+  ],
   "orders_skipped": [],
   "errors": [],
-  "cash_pct_after": 13.06,
+  "cash_pct_after": 9.72,
   "long_only_breach": false,
-  "invariant_breaches": [],
-  "breach_streak": 0,
+  "invariant_breaches": [
+    "sector Healthcare at 30.1% exceeds the 30% cap"
+  ],
+  "breach_streak": 1,
   "trading_halted": false,
   "dry_run": false
 }
