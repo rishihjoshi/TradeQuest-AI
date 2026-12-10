@@ -1,7 +1,27 @@
 {
-  "last_run": "2026-12-09T05:59:51Z",
-  "last_type": "day_end",
+  "last_run": "2026-12-10T04:26:29Z",
+  "last_type": "day_start",
   "runs": [
+    {
+      "id": "RUN-20261210-0426",
+      "timestamp": "2026-12-10T04:26:29Z",
+      "type": "day_start",
+      "model": "claude-sonnet-4-6",
+      "assessment": "agent unavailable \u2014 BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChsQpqU2j5xYSVn9zMoFz, path: /v1/messages, type: invalid_request_error)",
+      "regime": "",
+      "regime_confidence": 0,
+      "flags": [],
+      "decisions": [],
+      "cash_action": "maintain",
+      "cash_rationale": "",
+      "summary": "Agent run skipped: model API unavailable. Execution continued using the previous valid run's approvals.",
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      "parse_failed": true,
+      "agent_unavailable": true
+    },
     {
       "id": "RUN-20261209-0559",
       "timestamp": "2026-12-09T05:59:51Z",
@@ -10740,154 +10760,6 @@
         "output_tokens": 3151,
         "cache_read_tokens": 0,
         "cache_write_tokens": 5926
-      }
-    },
-    {
-      "id": "RUN-20261007-0055",
-      "timestamp": "2026-10-07T00:55:27Z",
-      "type": "day_end",
-      "model": "claude-sonnet-4-6",
-      "assessment": "Portfolio is in a bull regime (VIX 9.8, SPY above 200-MA, breadth 62%) with +1.49% total PnL since inception. The October quarterly rebalance completed on 2026-10-05/06, establishing new positions in MU, NTAP, HUM, FLEX while stub positions from prior periods (BNY, CF, JBL, NTRS, NUE, ROST) remain with tiny share counts that execution has repeatedly failed to clear. These stubs are Tier 1 SELL candidates \u2014 all at losses, all failing structural rules (below MA, unknown sector/MA, rank=0) \u2014 and must be cleared at next_open. MU shows a minor invariant breach flag from a prior run but current shares are positive (1.727374), so no COVER is needed; the breach flag should be resolved.",
-      "regime": "bull",
-      "regime_confidence": 0.85,
-      "flags": [
-        "BNY: URGENT (5+ runs) \u2014 Tier 1 SELL stub, 0.310709 shares, price $143.73 BELOW MA50 $157.12, rank=0, unrealized PnL=-$1.62 (-3.5%). Execution has failed repeatedly. Re-issue next_open.",
-        "CF: URGENT (5+ runs) \u2014 Tier 1 SELL stub, 0.896819 shares, sector=Unknown, MA50=null, rank=0, unrealized PnL=-$3.87 (-3.59%). Execution has failed repeatedly. Re-issue next_open.",
-        "JBL: URGENT (5+ runs) \u2014 Tier 1 SELL stub, 0.936547 shares, sector=Unknown, MA50=null, rank=0, unrealized PnL=-$12.06 (-4.0%). Execution has failed repeatedly. Re-issue next_open.",
-        "NTRS: URGENT (5+ runs) \u2014 Tier 1 SELL stub, 0.366745 shares, price $169.46 BELOW MA50 $182.20, rank=0, unrealized PnL=-$2.11 (-3.28%). Execution has failed repeatedly. Re-issue next_open.",
-        "NUE: URGENT (5+ runs) \u2014 Tier 1 SELL stub, 0.6878 shares, price $251.07 BELOW MA50 $255.88, rank=0, unrealized PnL=-$10.22 (-5.59%). Execution has failed repeatedly. Re-issue next_open.",
-        "ROST: URGENT (5+ runs) \u2014 Tier 1 SELL stub, 0.197285 shares, sector=Unknown, MA50=null, rank=0, unrealized PnL=-$1.30 (-2.87%). Execution has failed repeatedly. Re-issue next_open.",
-        "KEYS: sector=Unknown, MA50=null, rank=0 \u2014 data-integrity gap blocks assessment of structural rules. Position is profitable (+$175.57, +17.93%, entry 2026-08-19). Hold gate active; cannot sell on data absence alone. WATCH pending data resolution.",
-        "MU: Prior invariant breach flag \u2014 current shares are positive (1.727374), no COVER needed. Weight 17.85% approaches hard cap (20%); monitor. Unrealized PnL=-$32.92 (-1.79%), but position entered 2026-10-05, only 2 days old; structural rules not yet triggered.",
-        "ENERGY SECTOR: MPC+PSX+VLO combined weight = 11.12%+10.40%+11.30% = 32.82% \u2014 EXCEEDS 30% sector cap. Flag for trim at next quarterly (Jan 2027). No immediate Tier 1 action as cap enforcement is at rebalance.",
-        "NTAP: weight 6.38% \u2014 under-weight vs target ~10%. Deployable cash $504.89 available for top-up in this quarterly month (October). BUY eligible."
-      ],
-      "decisions": [
-        {
-          "action": "SELL",
-          "symbol": "BNY",
-          "reason": "URGENT run 5+: Tier 1 stub sell \u2014 Rule A (price $143.73 below MA50 $157.12 for multiple consecutive days) AND Rule E (momentum rank=0, rank outside top 30% confirmed well beyond 5 days). Unrealized PnL=-$1.62 (-3.5%), entry 2026-08-18. Loss position. Sell all 0.310709 shares.",
-          "rule_triggered": "trend_break",
-          "sell_tier": "tier1",
-          "urgency": "next_open"
-        },
-        {
-          "action": "SELL",
-          "symbol": "CF",
-          "reason": "URGENT run 5+: Tier 1 stub sell \u2014 sector=Unknown, MA50=null, rank=0; data-integrity failure at entry (Directive 10); momentum rank=0 confirmed well beyond 5 days; unrealized PnL=-$3.87 (-3.59%), entry 2026-08-18. Loss position. Sell all 0.896819 shares.",
-          "rule_triggered": "momentum_decay",
-          "sell_tier": "tier1",
-          "urgency": "next_open"
-        },
-        {
-          "action": "SELL",
-          "symbol": "JBL",
-          "reason": "URGENT run 5+: Tier 1 stub sell \u2014 sector=Unknown, MA50=null, rank=0; data-integrity failure at entry (Directive 10); momentum rank=0 confirmed well beyond 5 days; unrealized PnL=-$12.06 (-4.0%), entry 2026-08-18. Loss position. Sell all 0.936547 shares.",
-          "rule_triggered": "momentum_decay",
-          "sell_tier": "tier1",
-          "urgency": "next_open"
-        },
-        {
-          "action": "SELL",
-          "symbol": "NTRS",
-          "reason": "URGENT run 5+: Tier 1 stub sell \u2014 Rule A (price $169.46 below MA50 $182.20 for multiple consecutive days) AND Rule E (momentum rank=0 confirmed well beyond 5 days). Unrealized PnL=-$2.11 (-3.28%), entry 2026-08-18. Loss position. Sell all 0.366745 shares.",
-          "rule_triggered": "trend_break",
-          "sell_tier": "tier1",
-          "urgency": "next_open"
-        },
-        {
-          "action": "SELL",
-          "symbol": "NUE",
-          "reason": "URGENT run 5+: Tier 1 stub sell \u2014 Rule A (price $251.07 below MA50 $255.88 for multiple consecutive days) AND Rule E (momentum rank=0 confirmed well beyond 5 days). Unrealized PnL=-$10.22 (-5.59%), entry 2026-08-18. Loss position. Sell all 0.6878 shares.",
-          "rule_triggered": "trend_break",
-          "sell_tier": "tier1",
-          "urgency": "next_open"
-        },
-        {
-          "action": "SELL",
-          "symbol": "ROST",
-          "reason": "URGENT run 5+: Tier 1 stub sell \u2014 sector=Unknown, MA50=null, rank=0; data-integrity failure at entry (Directive 10); momentum rank=0 confirmed well beyond 5 days; unrealized PnL=-$1.30 (-2.87%), entry 2026-08-18. Loss position. Sell all 0.197285 shares.",
-          "rule_triggered": "momentum_decay",
-          "sell_tier": "tier1",
-          "urgency": "next_open"
-        },
-        {
-          "action": "WATCH",
-          "symbol": "KEYS",
-          "reason": "sector=Unknown, MA50=null, rank=0 \u2014 missing data blocks structural rule assessment per Directive 10 (missing data is never itself a sell reason). Position is PROFITABLE: unrealized PnL=+$175.57 (+17.93%), entry 2026-08-19. Hold gate active \u2014 cannot sell a winner on data absence alone. WATCH pending sector/MA data restoration at next quarterly.",
-          "rule_triggered": "null",
-          "sell_tier": "tier2",
-          "urgency": "next_rebalance"
-        },
-        {
-          "action": "HOLD",
-          "symbol": "MU",
-          "reason": "Rank 1 (strongest momentum in universe), above MA50 ($1048 vs $958.91), quality excellent (EPS growth 1060.5%, revenue growth 379.3%), forward P/E 5.1. Entry 2026-10-05, only 2 days old \u2014 too early for any structural rule. Unrealized PnL=-$32.92 (-1.79%) but well within normal volatility for a high-momentum name. Weight 17.85% is elevated; monitor vs 20% hard cap. Prior invariant breach flag resolved \u2014 shares positive.",
-          "rule_triggered": "null",
-          "sell_tier": "null",
-          "urgency": "next_rebalance"
-        },
-        {
-          "action": "HOLD",
-          "symbol": "FLEX",
-          "reason": "Rank 3, above MA50 ($121.73 vs $114.06), EPS growth 52%, revenue growth 20.6%, forward P/E 17.2. Entry 2026-10-05, 2 days old. Unrealized PnL=+$29.26 (+3.04%). Thesis intact \u2014 strong momentum and quality.",
-          "rule_triggered": "null",
-          "sell_tier": "null",
-          "urgency": "next_rebalance"
-        },
-        {
-          "action": "HOLD",
-          "symbol": "HUM",
-          "reason": "Rank 7, above MA50 ($404.27 vs $385.66), EPS growth 27.1%, revenue growth 26.2%, forward P/E 24.4. Entry 2026-10-05, 2 days old. Unrealized PnL=+$35.11 (+3.68%). Thesis intact \u2014 quality healthcare momentum.",
-          "rule_triggered": "null",
-          "sell_tier": "null",
-          "urgency": "next_rebalance"
-        },
-        {
-          "action": "HOLD",
-          "symbol": "MPC",
-          "reason": "Rank 4, above MA50 ($432.36 vs $367.93), EPS growth 348%, revenue growth 53.7%, forward P/E 8.5. Entry 2026-08-18. Unrealized PnL=+$176.84 (+18.58%). Rule D check: up 18.58% since Aug 18 (roughly 50 days) \u2014 does not meet >60% in <60 days threshold. Energy sector cap concern (combined 32.82%) flagged for next quarterly trim. No structural exit triggered.",
-          "rule_triggered": "null",
-          "sell_tier": "null",
-          "urgency": "next_rebalance"
-        },
-        {
-          "action": "HOLD",
-          "symbol": "NTAP",
-          "reason": "Rank 6, above MA50 ($229.65 vs $193.45), EPS growth 63.5%, revenue growth 29.9%, forward P/E 20.5. Entry 2026-10-05, 2 days old. Unrealized PnL=+$2.22 (+0.34%). Weight 6.38% is under-weight vs ~10% target; deployable cash exists for top-up but October is a quarterly month \u2014 top-up BUY eligible at next_rebalance given this is a day_end run.",
-          "rule_triggered": "null",
-          "sell_tier": "null",
-          "urgency": "next_rebalance"
-        },
-        {
-          "action": "HOLD",
-          "symbol": "PSX",
-          "reason": "Rank 5, above MA50 ($269.79 vs $241.90), EPS growth 344.9%, revenue growth 53.1%, forward P/E 10.1. Entry 2026-08-18. Unrealized PnL=+$107.91 (+11.4%). Energy sector weight concern flagged for Jan quarterly trim. No structural exit triggered.",
-          "rule_triggered": "null",
-          "sell_tier": "null",
-          "urgency": "next_rebalance"
-        },
-        {
-          "action": "HOLD",
-          "symbol": "VLO",
-          "reason": "Rank 2, above MA50 ($419.22 vs $357.42), EPS growth 453.5%, revenue growth 51.7%, forward P/E 10.1. Entry 2026-08-18. Unrealized PnL=+$191.52 (+20.07%). Rule D check: up 20.07% since Aug 18 (roughly 50 days) \u2014 does not meet >60% in <60 days threshold. Energy sector weight concern flagged for Jan quarterly trim. No structural exit triggered.",
-          "rule_triggered": "null",
-          "sell_tier": "null",
-          "urgency": "next_rebalance"
-        }
-      ],
-      "cash_action": "increase",
-      "cash_rationale": "Current deployable cash is $504.89 (4.98%), just at the 5% floor. Executing the six Tier 1 stub sells (BNY+CF+JBL+NTRS+NUE+ROST) will free approximately $717 in combined market value (~7% of portfolio). Bull regime cash target is 5%, so proceeds should be redeployed into under-weight core positions (NTAP at 6.38% vs ~10% target) and potentially to top up other positions at next rebalance. Temporarily cash will increase post-sell then decrease on redeployment.",
-      "summary": "Day-end Oct 7: Re-issuing six urgent Tier 1 SELL stubs (BNY/CF/JBL/NTRS/NUE/ROST, all losses, run 5+) at next_open; seven core holdings (MU/FLEX/HUM/MPC/NTAP/PSX/VLO) held on intact momentum thesis; KEYS on WATCH (profitable, data gap \u2014 hold gate active); Energy sector at 32.82% flagged for Jan quarterly trim.",
-      "usage": {
-        "input_tokens": 15283,
-        "output_tokens": 3603,
-        "cache_read_tokens": 0,
-        "cache_write_tokens": 5926
-      },
-      "sell_tier_summary": {
-        "tier1_execute": 6,
-        "tier2_deferred": 1
       }
     }
   ]
