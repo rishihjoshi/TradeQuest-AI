@@ -1,7 +1,27 @@
 {
-  "last_run": "2026-12-10T09:52:16Z",
-  "last_type": "day_end",
+  "last_run": "2026-12-11T06:44:15Z",
+  "last_type": "day_start",
   "runs": [
+    {
+      "id": "RUN-20261211-0644",
+      "timestamp": "2026-12-11T06:44:15Z",
+      "type": "day_start",
+      "model": "claude-sonnet-4-6",
+      "assessment": "agent unavailable \u2014 BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChuV97G2TPNnRTFMzrg2Y, path: /v1/messages, type: invalid_request_error)",
+      "regime": "",
+      "regime_confidence": 0,
+      "flags": [],
+      "decisions": [],
+      "cash_action": "maintain",
+      "cash_rationale": "",
+      "summary": "Agent run skipped: model API unavailable. Execution continued using the previous valid run's approvals.",
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      "parse_failed": true,
+      "agent_unavailable": true
+    },
     {
       "id": "RUN-20261210-0952",
       "timestamp": "2026-12-10T09:52:16Z",
@@ -10482,154 +10502,6 @@
         "output_tokens": 3371,
         "cache_read_tokens": 0,
         "cache_write_tokens": 6683
-      }
-    },
-    {
-      "id": "RUN-20261008-0111",
-      "timestamp": "2026-10-08T01:11:46Z",
-      "type": "day_end",
-      "model": "claude-sonnet-4-6",
-      "assessment": "Portfolio sits at +2.33% total PnL ($10,228 vs $10,000 inception) while the regime has shifted to bear (95% confidence) driven by negative MA200 trend and breadth below 40%. The six persistently-flagged losers (BNY, CF, JBL, NTRS, NUE, ROST) appear to have had partial fills at market open today (NTAP and PSX sells executed; the six halted names did not), leaving small residual positions in all six that are still triggering Tier 1 sells. Core profitable holdings (MU, MPC, VLO, PSX, FLEX, HUM, NTAP, KEYS) remain structurally intact above their 50-day MAs.",
-      "regime": "bear",
-      "regime_confidence": 0.95,
-      "flags": [
-        "BNY: URGENT Tier 1 SELL \u2014 price $142.72 below MA50 $156.84 (Rule A, 5+ consecutive days), unrealized PnL -$1.93 (-4.18%), entry 2026-08-18. Residual 0.310709 shares remain after partial fills. Re-issuing run 7+.",
-        "CF: URGENT Tier 1 SELL \u2014 sector=Unknown, MA50=null, momentum_rank=0, unrealized PnL -$5.29 (-4.90%), entry 2026-08-18. Residual 0.896819 shares remain. Data-integrity failure + loss. Re-issuing run 7+.",
-        "JBL: URGENT Tier 1 SELL \u2014 sector=Unknown, MA50=null, momentum_rank=0, unrealized PnL -$21.10 (-7.00%), entry 2026-08-18. Residual 0.936547 shares remain. Data-integrity failure + loss. Re-issuing run 7+.",
-        "NTRS: URGENT Tier 1 SELL \u2014 price $168.18 below MA50 $181.94 (Rule A, 5+ consecutive days), unrealized PnL -$2.58 (-4.01%), entry 2026-08-18. Residual 0.366745 shares remain. Re-issuing run 7+.",
-        "NUE: URGENT Tier 1 SELL \u2014 price $246.44 below MA50 $255.95 (Rule A, 5+ consecutive days), unrealized PnL -$13.41 (-7.33%), entry 2026-08-18. Residual 0.6878 shares remain. Re-issuing run 7+.",
-        "ROST: URGENT Tier 1 SELL \u2014 sector=Unknown, MA50=null, momentum_rank=0, unrealized PnL -$1.01 (-2.21%), entry 2026-08-18. Residual 0.197285 shares remain. Data-integrity failure + loss. Re-issuing run 7+.",
-        "KEYS: WATCH \u2014 sector=Unknown, MA50=null, momentum_rank=0, but unrealized PnL +$155.90 (+15.92%), entry 2026-08-19. Hold gate active \u2014 profitable position, missing data alone does not trigger a sell. Monitor for structural rule breach.",
-        "MU: weight 18.44% approaching hard cap of 20% (Rule C). Monitor closely \u2014 if weight breaches 20% flag TRIM at next quarterly rebalance (Jan 2027).",
-        "ENERGY SECTOR: MPC (11.29%) + PSX (10.38%) + VLO (11.33%) = 33.0% of invested capital, breaching the 30% sector cap. Sector trim required \u2014 sell lowest-momentum name(s) in Energy to bring below 30%.",
-        "NTAP: SELL 1.94555 shares submitted at market open today per prior flag \u2014 confirm fill. Current holding 2.818548 shares suggests order may be pending. Do not re-issue until fill confirmed."
-      ],
-      "decisions": [
-        {
-          "action": "SELL",
-          "symbol": "BNY",
-          "reason": "Rule A: price $142.72 below MA50 $156.84 for 5+ consecutive days. Unrealized PnL -$1.93 (-4.18%), entry 2026-08-18. Loss position, Tier 1. Unresolved across 7+ runs \u2014 residual 0.310709 shares must be cleared. Urgency next_open.",
-          "rule_triggered": "trend_break",
-          "sell_tier": "tier1",
-          "urgency": "next_open"
-        },
-        {
-          "action": "SELL",
-          "symbol": "CF",
-          "reason": "Data integrity failure: sector=Unknown, MA50=null, momentum_rank=0. Loss position: unrealized PnL -$5.29 (-4.90%), entry 2026-08-18. Directive 10 + Rule E (loss). Unresolved across 7+ runs \u2014 residual 0.896819 shares must be cleared. Urgency next_open.",
-          "rule_triggered": "momentum_decay",
-          "sell_tier": "tier1",
-          "urgency": "next_open"
-        },
-        {
-          "action": "SELL",
-          "symbol": "JBL",
-          "reason": "Data integrity failure: sector=Unknown, MA50=null, momentum_rank=0. Loss position: unrealized PnL -$21.10 (-7.00%), entry 2026-08-18. Directive 10 + Rule E (loss). Unresolved across 7+ runs \u2014 residual 0.936547 shares must be cleared. Urgency next_open.",
-          "rule_triggered": "momentum_decay",
-          "sell_tier": "tier1",
-          "urgency": "next_open"
-        },
-        {
-          "action": "SELL",
-          "symbol": "NTRS",
-          "reason": "Rule A: price $168.18 below MA50 $181.94 for 5+ consecutive days. Unrealized PnL -$2.58 (-4.01%), entry 2026-08-18. Loss position, Tier 1. Unresolved across 7+ runs \u2014 residual 0.366745 shares must be cleared. Urgency next_open.",
-          "rule_triggered": "trend_break",
-          "sell_tier": "tier1",
-          "urgency": "next_open"
-        },
-        {
-          "action": "SELL",
-          "symbol": "NUE",
-          "reason": "Rule A: price $246.44 below MA50 $255.95 for 5+ consecutive days. Unrealized PnL -$13.41 (-7.33%), entry 2026-08-18. Loss position, Tier 1. Unresolved across 7+ runs \u2014 residual 0.6878 shares must be cleared. Urgency next_open.",
-          "rule_triggered": "trend_break",
-          "sell_tier": "tier1",
-          "urgency": "next_open"
-        },
-        {
-          "action": "SELL",
-          "symbol": "ROST",
-          "reason": "Data integrity failure: sector=Unknown, MA50=null, momentum_rank=0. Loss position: unrealized PnL -$1.01 (-2.21%), entry 2026-08-18. Directive 10 + Rule E (loss). Unresolved across 7+ runs \u2014 residual 0.197285 shares must be cleared. Urgency next_open.",
-          "rule_triggered": "momentum_decay",
-          "sell_tier": "tier1",
-          "urgency": "next_open"
-        },
-        {
-          "action": "SELL",
-          "symbol": "PSX",
-          "reason": "Energy sector cap breach: MPC+PSX+VLO = ~33% of invested capital vs 30% cap (\u00a75.1 sector trim). PSX is lowest-momentum of the three (rank 4 vs MPC rank 3 and VLO rank 2). Selling partial position to bring Energy sector below 30% cap. Unrealized PnL +$115.06 (+12.16%), entry 2026-08-18. Structural rule (sector cap), Tier 1. Note: PSX SELL 1.129162 shares was submitted at market open today \u2014 confirm fill status before sizing this order. Trim the portion needed to clear the sector cap from the remaining shares.",
-          "rule_triggered": "profit_take",
-          "sell_tier": "tier1",
-          "urgency": "next_open"
-        },
-        {
-          "action": "WATCH",
-          "symbol": "KEYS",
-          "reason": "Sector=Unknown, MA50=null, momentum_rank=0 \u2014 data integrity missing. However unrealized PnL is +$155.90 (+15.92%), entry 2026-08-19. Hold gate active: profitable position, missing data is NOT a sell signal per Directive 10. No structural rule (A/B/C/D) is triggered with available data. Watching for any structural breach. Weight 11.1% \u2014 above 10% target but below 20% hard cap.",
-          "rule_triggered": "momentum_decay",
-          "sell_tier": "tier2",
-          "urgency": "next_rebalance"
-        },
-        {
-          "action": "HOLD",
-          "symbol": "MU",
-          "reason": "Rank 1, price $1,092 above MA50 $961.81, EPS growth 1060%, revenue growth 379%, forward P/E 5.3. Strong momentum thesis intact. Weight 18.44% approaching 20% hard cap \u2014 monitor. Unrealized PnL +$43.09 (+2.34%), entry 2026-10-05.",
-          "rule_triggered": "null",
-          "sell_tier": "null",
-          "urgency": "next_rebalance"
-        },
-        {
-          "action": "HOLD",
-          "symbol": "VLO",
-          "reason": "Rank 2, price $424 above MA50 $359.71, EPS growth 453%, revenue growth 51.7%, forward P/E 10.0. Energy momentum thesis intact. Part of sector cap issue \u2014 lowest risk among top-2 Energy names so retained over PSX. Unrealized PnL +$204.59 (+21.44%), entry 2026-08-18.",
-          "rule_triggered": "null",
-          "sell_tier": "null",
-          "urgency": "next_rebalance"
-        },
-        {
-          "action": "HOLD",
-          "symbol": "MPC",
-          "reason": "Rank 3, price $442.26 above MA50 $370.33, EPS growth 348%, revenue growth 53.7%, forward P/E 8.7. Highest-rank Energy holding \u2014 retained over PSX in sector cap trim. Unrealized PnL +$202.68 (+21.3%), entry 2026-08-18.",
-          "rule_triggered": "null",
-          "sell_tier": "null",
-          "urgency": "next_rebalance"
-        },
-        {
-          "action": "HOLD",
-          "symbol": "FLEX",
-          "reason": "Rank 5, price $119.60 above MA50 $114.17, EPS growth 52%, revenue growth 20.6%, forward P/E 16.9. Momentum thesis intact, entered 2026-10-05. Unrealized PnL +$11.90 (+1.24%), entry 2026-10-05.",
-          "rule_triggered": "null",
-          "sell_tier": "null",
-          "urgency": "next_rebalance"
-        },
-        {
-          "action": "HOLD",
-          "symbol": "NTAP",
-          "reason": "Rank 6, price $237.96 above MA50 $194.62, EPS growth 63.5%, revenue growth 29.9%, forward P/E 21.1. Note: SELL 1.94555 shares was submitted at market open today \u2014 if that fill is confirmed, remaining shares ~0.87 should be reassessed. Current data shows 2.818548 shares at +$25.65 (+3.98%), entry 2026-10-05. Holding pending fill confirmation.",
-          "rule_triggered": "null",
-          "sell_tier": "null",
-          "urgency": "next_rebalance"
-        },
-        {
-          "action": "HOLD",
-          "symbol": "HUM",
-          "reason": "Rank 8, price $400 above MA50 $386.12, EPS growth 27.1%, revenue growth 26.2%, forward P/E 23.9. Healthcare momentum intact. Unrealized PnL +$24.66 (+2.58%), entry 2026-10-05.",
-          "rule_triggered": "null",
-          "sell_tier": "null",
-          "urgency": "next_rebalance"
-        }
-      ],
-      "cash_action": "increase",
-      "cash_rationale": "Bear regime (95% confidence) targets 50% cash per \u00a76. Current cash is 4.94% against a 50% target \u2014 a massive underallocation. The six residual loser positions (BNY, CF, JBL, NTRS, NUE, ROST) should clear next_open and raise cash modestly. The PSX sector-cap trim adds further cash. However, profitable core positions (MU, VLO, MPC, FLEX, HUM, KEYS, NTAP) should not be sold solely to hit the cash target \u2014 profitable positions may only exit on structural rules per \u00a75.2. The gap will need to be addressed at the January quarterly rebalance when selling winners becomes eligible under LTCG treatment. For now, clear the residual losers and the sector-cap breach, maintain profitable core holdings, and accept the regime cash gap as the lesser evil versus forced liquidation of winners.",
-      "summary": "Day-end Oct 8: Re-issuing 6 urgent Tier 1 SELLs for residual loser positions (BNY/CF/JBL/NTRS/NUE/ROST, run 7+, all losses); flagging PSX partial trim for Energy sector cap breach (33% vs 30% limit); KEYS held on hold gate (profitable, missing data not a sell signal); 5 core profitable holdings (MU/VLO/MPC/FLEX/HUM) confirmed HOLD; bear regime at 95% confidence but winner liquidation blocked by \u00a75.2 hold gate.",
-      "usage": {
-        "input_tokens": 15498,
-        "output_tokens": 3603,
-        "cache_read_tokens": 0,
-        "cache_write_tokens": 6683
-      },
-      "sell_tier_summary": {
-        "tier1_execute": 7,
-        "tier2_deferred": 1
       }
     }
   ]

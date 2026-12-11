@@ -1,15 +1,43 @@
 {
-  "timestamp": "2026-12-10T09:52:15Z",
-  "mode": "post_close",
-  "orders_placed": [],
-  "orders_skipped": [],
-  "errors": [],
-  "cash_pct_after": 9.78,
-  "long_only_breach": false,
-  "invariant_breaches": [
-    "sector Consumer Cyclical at 30.1% exceeds the 30% cap"
+  "timestamp": "2026-12-11T06:44:50Z",
+  "mode": "market_open",
+  "orders_placed": [
+    {
+      "action": "BUY",
+      "symbol": "SN",
+      "qty": 3.611878,
+      "status": "submitted"
+    },
+    {
+      "action": "BUY",
+      "symbol": "REGN",
+      "qty": 0.860872,
+      "status": "submitted"
+    },
+    {
+      "action": "BUY",
+      "symbol": "CBOE",
+      "qty": 2.386422,
+      "status": "submitted"
+    },
+    {
+      "action": "BUY",
+      "symbol": "LLY",
+      "qty": 0.649719,
+      "status": "submitted"
+    }
   ],
-  "breach_streak": 4,
-  "trading_halted": true,
+  "orders_skipped": [
+    {
+      "symbol": "LUV",
+      "reason": "blocked by agent approval or risk gate"
+    }
+  ],
+  "errors": [],
+  "cash_pct_after": 70.29,
+  "long_only_breach": false,
+  "invariant_breaches": [],
+  "breach_streak": 0,
+  "trading_halted": false,
   "dry_run": false
 }
