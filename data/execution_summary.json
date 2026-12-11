@@ -1,32 +1,7 @@
 {
-  "timestamp": "2026-12-11T06:44:50Z",
-  "mode": "market_open",
-  "orders_placed": [
-    {
-      "action": "BUY",
-      "symbol": "SN",
-      "qty": 3.611878,
-      "status": "submitted"
-    },
-    {
-      "action": "BUY",
-      "symbol": "REGN",
-      "qty": 0.860872,
-      "status": "submitted"
-    },
-    {
-      "action": "BUY",
-      "symbol": "CBOE",
-      "qty": 2.386422,
-      "status": "submitted"
-    },
-    {
-      "action": "BUY",
-      "symbol": "LLY",
-      "qty": 0.649719,
-      "status": "submitted"
-    }
-  ],
+  "timestamp": "2026-12-11T11:01:18Z",
+  "mode": "post_close",
+  "orders_placed": [],
   "orders_skipped": [
     {
       "symbol": "LUV",
@@ -34,7 +9,7 @@
     }
   ],
   "errors": [],
-  "cash_pct_after": 70.29,
+  "cash_pct_after": 70.18,
   "long_only_breach": false,
   "invariant_breaches": [],
   "breach_streak": 0,
