@@ -1,14 +1,7 @@
 {
-  "timestamp": "2026-12-12T06:42:25Z",
-  "mode": "market_open",
-  "orders_placed": [
-    {
-      "action": "BUY",
-      "symbol": "SN",
-      "qty": 0.095864,
-      "status": "submitted"
-    }
-  ],
+  "timestamp": "2026-12-12T11:19:53Z",
+  "mode": "post_close",
+  "orders_placed": [],
   "orders_skipped": [],
   "errors": [],
   "cash_pct_after": 32.19,
