@@ -1,15 +1,17 @@
 {
-  "timestamp": "2026-12-11T11:01:18Z",
-  "mode": "post_close",
-  "orders_placed": [],
-  "orders_skipped": [
+  "timestamp": "2026-12-12T06:42:25Z",
+  "mode": "market_open",
+  "orders_placed": [
     {
-      "symbol": "LUV",
-      "reason": "blocked by agent approval or risk gate"
+      "action": "BUY",
+      "symbol": "SN",
+      "qty": 0.095864,
+      "status": "submitted"
     }
   ],
+  "orders_skipped": [],
   "errors": [],
-  "cash_pct_after": 70.18,
+  "cash_pct_after": 32.19,
   "long_only_breach": false,
   "invariant_breaches": [],
   "breach_streak": 0,
