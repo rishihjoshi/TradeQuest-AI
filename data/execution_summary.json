@@ -1,10 +1,29 @@
 {
-  "timestamp": "2026-12-12T11:19:53Z",
-  "mode": "post_close",
-  "orders_placed": [],
+  "timestamp": "2026-12-15T10:58:05Z",
+  "mode": "market_open",
+  "orders_placed": [
+    {
+      "action": "BUY",
+      "symbol": "SN",
+      "qty": 0.005634,
+      "status": "submitted"
+    },
+    {
+      "action": "BUY",
+      "symbol": "CBOE",
+      "qty": 0.037132,
+      "status": "submitted"
+    },
+    {
+      "action": "BUY",
+      "symbol": "TRGP",
+      "qty": 0.01588,
+      "status": "submitted"
+    }
+  ],
   "orders_skipped": [],
   "errors": [],
-  "cash_pct_after": 32.19,
+  "cash_pct_after": 32.09,
   "long_only_breach": false,
   "invariant_breaches": [],
   "breach_streak": 0,
