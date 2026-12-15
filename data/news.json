@@ -1,7 +1,247 @@
 {
-  "generated_at": "2026-12-11T06:44:59Z",
+  "generated_at": "2026-12-15T10:54:47Z",
   "article_count": 30,
   "articles": [
+    {
+      "id": "144269221",
+      "headline": "Hays Appoints New Leadership for Switzerland and Austria",
+      "summary": "Christian Bulka has been appointed to lead Hays' operations in Switzerland and Austria, succeeding Marc Lutz.",
+      "url": "https://www.finanznachrichten.de/nachrichten-medien/news-aktuell-ch.htm",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "HAS"
+      ],
+      "created_at": "2026-12-15T09:01:50Z",
+      "sentiment": "neutral",
+      "confidence": 0.95,
+      "reason": "Leadership appointment is routine corporate news with no clear positive or negative financial impact."
+    },
+    {
+      "id": "143951647",
+      "headline": "Wells Fargo Adjusts Eli Lilly Price Target",
+      "summary": "Wells Fargo has increased its price target for Eli Lilly and Company from $1,500 to $1,700.",
+      "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-eli-lilly-price-target-to-1-700-from-1-500-ce7850dedb80f52c",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "LLY"
+      ],
+      "created_at": "2026-12-14T20:02:24Z",
+      "sentiment": "bull",
+      "confidence": 0.95,
+      "reason": "Price target increase of 13.3% signals analyst confidence in Eli Lilly's growth prospects."
+    },
+    {
+      "id": "143886843",
+      "headline": "Lockheed Martin to Begin Talks for Potential $24.3 Billion F-35 Contract with Saudi Arabia",
+      "summary": "Lockheed Martin is set to enter negotiations with Saudi Arabia regarding a potential contract for up to 48 F-35 fighter jets, valued at approximately $24.3 billion.",
+      "url": "https://www.marketscreener.com/news/lockheed-martin-set-to-begin-talks-with-saudi-arabia-over-24-3-billion-contract-for-f-35-fighter-je-ce7850deda89f22c",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "LMT"
+      ],
+      "created_at": "2026-12-14T19:02:17Z",
+      "sentiment": "bull",
+      "confidence": 0.95,
+      "reason": "Potential $24.3B contract for F-35 jets represents major revenue opportunity for Lockheed Martin."
+    },
+    {
+      "id": "143886831",
+      "headline": "Goldman Sachs Adjusts SharkNinja Price Target to $263 From $234",
+      "summary": "Goldman Sachs has revised its price target for SharkNinja, Inc. (NYSE: SN), increasing it from $234 to $263.",
+      "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-sharkninja-price-target-to-263-from-234-ce7850dedb80f525",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "SN"
+      ],
+      "created_at": "2026-12-14T19:02:12Z",
+      "sentiment": "bull",
+      "confidence": 0.95,
+      "reason": "Price target increase of 12.4% signals analyst confidence in SN's future performance."
+    },
+    {
+      "id": "143885812",
+      "headline": "Regeneron Announces Positive Phase 2 Results for Ordspono in Marginal Zone Lymphoma",
+      "summary": "Regeneron Pharmaceuticals reported positive primary analysis results from its Phase 2 ELM-2 clinical trial evaluating Ordspono (odronextamab) for the treatment of relapsed/refractory marginal zone lymphoma.",
+      "url": "https://investor.regeneron.com/news-releases/news-release-details/ordsponor-odronextamab-demonstrates-high-rates-deep-and-durable",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "REGN"
+      ],
+      "created_at": "2026-12-14T19:01:40Z",
+      "sentiment": "bull",
+      "confidence": 0.95,
+      "reason": "Positive Phase 2 trial results for a potential new cancer treatment typically support stock price appreciation."
+    },
+    {
+      "id": "143656874",
+      "headline": "Quest Diagnostics Collaborates With Delve Bio to Expand Access to Delve Detect Testing Platform",
+      "summary": "Quest Diagnostics has entered into a collaboration with Delve Bio to increase access to the Delve Detect testing platform.",
+      "url": "https://www.marketscreener.com/news/quest-diagnostics-collaborates-with-delve-bio-further-access-to-delve-detect-testing-platform-ce7850ded88ef423",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "DGX"
+      ],
+      "created_at": "2026-12-14T14:33:24Z",
+      "sentiment": "bull",
+      "confidence": 0.75,
+      "reason": "Strategic collaboration expands Quest's testing platform capabilities and market reach."
+    },
+    {
+      "id": "143600327",
+      "headline": "GigaHealth Integrates Quest Diagnostics Biomarker Panels into Health Programs",
+      "summary": "GigaHealth has incorporated Quest Diagnostics' 90+ biomarker panels into its health and weight-management programs to provide clinical data for personalized patient plans.",
+      "url": "https://www.prnewswire.com/news-releases/gigahealth-launches-data-driven-longevity-platform-starting-with-lab-guided-telehealth-care-302966059.html",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "DGX"
+      ],
+      "created_at": "2026-12-14T12:31:38Z",
+      "sentiment": "bull",
+      "confidence": 0.85,
+      "reason": "Strategic partnership expands GigaHealth's clinical capabilities and service offerings for personalized healthcare."
+    },
+    {
+      "id": "143600319",
+      "headline": "Wells Fargo Adjusts Regeneron Pharmaceuticals Price Target",
+      "summary": "Wells Fargo has increased its price target for Regeneron Pharmaceuticals, Inc. from $925 to $1140.",
+      "url": "https://www.moomoo.com/hans/news/flash/1007518129/regeneron-pharmaceuticals-inc-wells-fargo-raises-target-price-to-1140",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "REGN"
+      ],
+      "created_at": "2026-12-14T12:31:28Z",
+      "sentiment": "bull",
+      "confidence": 0.95,
+      "reason": "Price target increase of 23% signals analyst confidence in Regeneron's future growth prospects."
+    },
+    {
+      "id": "143279990",
+      "headline": "Google Highlights SharkNinja's Salesforce-Integrated Commerce Implementation",
+      "summary": "Google has showcased SharkNinja's use of Salesforce as part of its early implementations for commerce technology.",
+      "url": "https://www.varindia.com/news/google-brings-direct-shopping-to-youtube-ads-with-ai-powered-commerce-protocol",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "SN"
+      ],
+      "created_at": "2026-12-13T02:01:41Z",
+      "sentiment": "bull",
+      "confidence": 0.85,
+      "reason": "Google showcasing SharkNinja's Salesforce integration highlights successful commerce technology implementation."
+    },
+    {
+      "id": "143279984",
+      "headline": "Eli Lilly Announces Plans for Phase 3 Development of Myelofibrosis Drug LY5830966",
+      "summary": "Eli Lilly plans to initiate Phase 3 clinical development of its experimental myelofibrosis treatment, LY5830966, in 2027 following positive Phase 1 data.",
+      "url": "https://www.prnewswire.com/news-releases/lilly-to-present-phase-1-findings-for-its-investigational-first-in-class-type-ii-jak2-inhibitor-in-patients-with-previously-treated-myelofibrosis-at-the-2026-ash-annual-meeting-302964966.html",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "LLY"
+      ],
+      "created_at": "2026-12-13T02:01:33Z",
+      "sentiment": "bull",
+      "confidence": 0.85,
+      "reason": "Positive Phase 1 data supports progression to Phase 3, expanding pipeline for rare disease treatment."
+    },
+    {
+      "id": "143021668",
+      "headline": "Lockheed Martin Awarded $40.8 Million Navy Contract for Towed Sonar Array Systems",
+      "summary": "Lockheed Martin has secured a $40.8 million contract from the U.S. Navy to provide towed sonar array systems.",
+      "url": "https://www.finanznachrichten.de/nachrichten-aktien/lockheed-martin-corporation.htm",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "LMT"
+      ],
+      "created_at": "2026-12-12T00:01:49Z",
+      "sentiment": "bull",
+      "confidence": 0.85,
+      "reason": "Major defense contract award demonstrates strong demand for LMT's naval technology solutions."
+    },
+    {
+      "id": "142880985",
+      "headline": "Lockheed Martin Secures $4 Billion F-35 Contract Modification",
+      "summary": "Lockheed Martin has been awarded a $4 billion contract modification related to the F-35 program.",
+      "url": "https://www.finanznachrichten.de/nachrichten-aktien/lockheed-martin-corporation.htm",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "LMT"
+      ],
+      "created_at": "2026-12-11T22:31:43Z",
+      "sentiment": "bull",
+      "confidence": 0.95,
+      "reason": "Large contract award of $4B strengthens revenue outlook and validates F-35 program demand."
+    },
+    {
+      "id": "142793336",
+      "headline": "FDA Approves Lilly's Foundayo (orforglipron) for Type 2 Diabetes",
+      "summary": "The U.S. Food and Drug Administration has approved Eli Lilly and Company's Foundayo (orforglipron), a once-daily oral GLP-1 receptor agonist, for the treatment of adults with type 2 diabetes.",
+      "url": "https://www.prnewswire.com/news-releases/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes-302964861.html",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "LLY"
+      ],
+      "created_at": "2026-12-11T21:31:40Z",
+      "sentiment": "bull",
+      "confidence": 0.95,
+      "reason": "FDA approval of new GLP-1 diabetes drug expands Lilly's product portfolio and revenue potential."
+    },
+    {
+      "id": "142258936",
+      "headline": "Wells Fargo Adjusts Price Target on Cboe Global Markets to $401",
+      "summary": "Wells Fargo has updated its price target for Cboe Global Markets, Inc., increasing it from $357 to $401.",
+      "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-cboe-global-markets-to-401-from-357-ce7850d8d18df122",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "CBOE"
+      ],
+      "created_at": "2026-12-11T14:32:49Z",
+      "sentiment": "bull",
+      "confidence": 0.95,
+      "reason": "Price target increase of $44 (12.3%) signals analyst confidence in CBOE's future performance."
+    },
+    {
+      "id": "142175613",
+      "headline": "Quest Diagnostics Expands ChatGPT Integration to Lab Results and Blood Test Scheduling",
+      "summary": "Quest Diagnostics has expanded its integration with ChatGPT to allow patients to access lab results and schedule blood tests directly through the platform.",
+      "url": "https://www.marketscreener.com/news/quest-diagnostics-expands-chatgpt-integration-to-lab-results-blood-test-scheduling-ce7850d8de8af127",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "DGX"
+      ],
+      "created_at": "2026-12-11T12:32:35Z",
+      "sentiment": "bull",
+      "confidence": 0.85,
+      "reason": "ChatGPT integration enhances patient convenience and digital capabilities, improving operational efficiency and competitive positioning."
+    },
+    {
+      "id": "142148872",
+      "headline": "Regeneron's Pasatru\u00ae (garetosmab) Receives Positive CHMP Opinion for FOP Treatment",
+      "summary": "The European Medicines Agency's Committee for Medicinal Products for Human Use (CHMP) has recommended the approval of Pasatru\u00ae (garetosmab) for preventing heterotopic ossification in adults with fibrodysplasia ossificans progressiva.",
+      "url": "https://investor.regeneron.com/news-releases/news-release-details/pasatrur-garetosmab-recommended-eu-approval-chmp-prevent",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "REGN"
+      ],
+      "created_at": "2026-12-11T11:31:35Z",
+      "sentiment": "bull",
+      "confidence": 0.95,
+      "reason": "Positive CHMP opinion is a significant milestone toward EU approval for rare disease treatment."
+    },
     {
       "id": "142041412",
       "headline": "Lockheed Martin Demonstrates New Mission Operating System for Uncrewed Systems",
@@ -13,9 +253,9 @@
         "LMT"
       ],
       "created_at": "2026-12-11T01:01:31Z",
-      "sentiment": "neutral",
-      "confidence": 0.0,
-      "reason": "Analysis unavailable"
+      "sentiment": "bull",
+      "confidence": 0.85,
+      "reason": "New technology demonstration shows innovation and competitive advantage in growing uncrewed systems market."
     },
     {
       "id": "142040496",
@@ -28,9 +268,9 @@
         "LMT"
       ],
       "created_at": "2026-12-11T00:01:33Z",
-      "sentiment": "neutral",
-      "confidence": 0.0,
-      "reason": "Analysis unavailable"
+      "sentiment": "bull",
+      "confidence": 0.85,
+      "reason": "Successful completion of guided flight test demonstrates technical progress and validates NGSRI development."
     },
     {
       "id": "141942082",
@@ -44,8 +284,8 @@
       ],
       "created_at": "2026-12-10T23:02:44Z",
       "sentiment": "neutral",
-      "confidence": 0.0,
-      "reason": "Analysis unavailable"
+      "confidence": 0.75,
+      "reason": "Contract extension avoids labor disruption but lacks growth catalysts or financial impact details."
     },
     {
       "id": "141942036",
@@ -58,9 +298,9 @@
         "HAS"
       ],
       "created_at": "2026-12-10T23:02:02Z",
-      "sentiment": "neutral",
-      "confidence": 0.0,
-      "reason": "Analysis unavailable"
+      "sentiment": "bull",
+      "confidence": 0.75,
+      "reason": "AI partnership demonstrates innovation in content and monetization of Hasbro's IP portfolio."
     },
     {
       "id": "141940399",
@@ -73,9 +313,9 @@
         "DGX"
       ],
       "created_at": "2026-12-10T23:01:44Z",
-      "sentiment": "neutral",
-      "confidence": 0.0,
-      "reason": "Analysis unavailable"
+      "sentiment": "bull",
+      "confidence": 0.75,
+      "reason": "Integration with ChatGPT enhances user engagement and accessibility of lab results, positioning Quest as innovation leader."
     },
     {
       "id": "141808072",
@@ -88,24 +328,24 @@
         "LMT"
       ],
       "created_at": "2026-12-10T21:31:30Z",
-      "sentiment": "neutral",
-      "confidence": 0.0,
-      "reason": "Analysis unavailable"
+      "sentiment": "bull",
+      "confidence": 0.85,
+      "reason": "Successful demonstration of advanced defense technology showcases R&D capability and potential new revenue stream."
     },
     {
-      "id": "141601082",
-      "headline": "BofA Securities Raises Price Target on Corpay",
-      "summary": "BofA Securities has increased its price target for Corpay, Inc. (CPAY) from $462 to $528 while maintaining a Buy rating.",
-      "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-corpay-to-528-from-462-maintains-buy-rating-ce7850d8d88dff27",
+      "id": "141808069",
+      "headline": "HSBC Raises Eli Lilly Price Target to $1,100",
+      "summary": "HSBC has increased its price target for Eli Lilly and Company shares from $940.00 to $1,100.00.",
+      "url": "https://www.moomoo.com/news/post/1007277282/eli-lilly-price-target-raised-to-1100-00-share-from",
       "author": "",
       "source": "fiscal.ai",
       "symbols": [
-        "CPAY"
+        "LLY"
       ],
-      "created_at": "2026-12-10T19:02:44Z",
-      "sentiment": "neutral",
-      "confidence": 0.0,
-      "reason": "Analysis unavailable"
+      "created_at": "2026-12-10T21:31:27Z",
+      "sentiment": "bull",
+      "confidence": 0.95,
+      "reason": "Price target raised 17% indicating improved analyst outlook for Eli Lilly"
     },
     {
       "id": "141601061",
@@ -118,24 +358,9 @@
         "DGX"
       ],
       "created_at": "2026-12-10T19:02:20Z",
-      "sentiment": "neutral",
-      "confidence": 0.0,
-      "reason": "Analysis unavailable"
-    },
-    {
-      "id": "141601054",
-      "headline": "AbbVie Reports New Real-World Evidence for Ubrogepant in Migraine Treatment",
-      "summary": "New Canadian real-world evidence presented at EHC 2026 indicates that approximately half of patients achieved normal functioning four hours after acute migraine treatment with Ubrogepant.",
-      "url": "https://www.newswire.ca/news-releases/new-canadian-real-world-evidence-at-ehc-2026-finds-approximately-half-of-patients-reported-normal-functioning-four-hours-after-acute-migraine-treatment-with-ubrogepant-894671294.html",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "ABBV"
-      ],
-      "created_at": "2026-12-10T19:02:12Z",
-      "sentiment": "neutral",
-      "confidence": 0.0,
-      "reason": "Analysis unavailable"
+      "sentiment": "bull",
+      "confidence": 0.75,
+      "reason": "Strategic partnership expansion and new marketplace launch demonstrates growth and revenue diversification."
     },
     {
       "id": "141388212",
@@ -148,9 +373,39 @@
         "LMT"
       ],
       "created_at": "2026-12-10T16:01:30Z",
-      "sentiment": "neutral",
-      "confidence": 0.0,
-      "reason": "Analysis unavailable"
+      "sentiment": "bull",
+      "confidence": 0.85,
+      "reason": "Strategic AI partnership enhances operational efficiency and positions company for digital transformation gains."
+    },
+    {
+      "id": "141298963",
+      "headline": "Autonomous Research Adjusts Price Target on Cboe Global Markets to $352 From $327",
+      "summary": "Autonomous Research has updated its price target for Cboe Global Markets, Inc., increasing it to $352 from the previous $327.",
+      "url": "https://www.marketscreener.com/news/autonomous-research-adjusts-price-target-on-cboe-global-markets-to-352-from-327-ce7850d8d98df321",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "CBOE"
+      ],
+      "created_at": "2026-12-10T14:33:22Z",
+      "sentiment": "bull",
+      "confidence": 0.95,
+      "reason": "Price target raised by $25, indicating increased positive outlook on Cboe Global Markets."
+    },
+    {
+      "id": "141298950",
+      "headline": "HSBC Adjusts Price Target on Regeneron Pharmaceuticals to $1,100 From $920",
+      "summary": "HSBC has updated its price target for Regeneron Pharmaceuticals, raising it from $920 to $1,100.",
+      "url": "https://www.marketscreener.com/news/hsbc-adjusts-price-target-on-regeneron-pharmaceuticals-to-1-100-from-920-ce7850d8d988f127",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "REGN"
+      ],
+      "created_at": "2026-12-10T14:33:05Z",
+      "sentiment": "bull",
+      "confidence": 0.95,
+      "reason": "Price target raised 19.6% indicating improved analyst outlook on Regeneron's prospects"
     },
     {
       "id": "141297953",
@@ -163,24 +418,24 @@
         "AMGN"
       ],
       "created_at": "2026-12-10T14:32:34Z",
-      "sentiment": "neutral",
-      "confidence": 0.0,
-      "reason": "Analysis unavailable"
+      "sentiment": "bull",
+      "confidence": 0.95,
+      "reason": "Price target increase of $25 signals analyst confidence in Amgen's growth prospects"
     },
     {
-      "id": "141297904",
-      "headline": "Verifone and Comdata, a Corpay Company, Announce Multi-Year Partnership Extension",
-      "summary": "Verifone and Comdata, a subsidiary of Corpay, have extended their partnership to integrate Comdata fleet card acceptance directly into Verifone Commander point-of-sale terminals.",
-      "url": "https://www.prnewswire.com/news-releases/verifone-and-comdata-extend-strategic-partnership-to-expand-integrated-fleet-payments-for-commercial-drivers-302963451.html",
+      "id": "141297920",
+      "headline": "SharkNinja Named as User of Haus Causal AI Marketing Platform",
+      "summary": "SharkNinja is identified as a user of the Haus causal AI marketing platform in a recent announcement regarding the platform's leadership.",
+      "url": "https://www.prnewswire.com/news-releases/haus-names-frederick-stanichev-as-first-chief-revenue-officer-302962813.html",
       "author": "",
       "source": "fiscal.ai",
       "symbols": [
-        "CPAY"
+        "SN"
       ],
-      "created_at": "2026-12-10T14:32:07Z",
-      "sentiment": "neutral",
-      "confidence": 0.0,
-      "reason": "Analysis unavailable"
+      "created_at": "2026-12-10T14:32:18Z",
+      "sentiment": "bull",
+      "confidence": 0.75,
+      "reason": "SharkNinja's adoption of advanced AI marketing platform indicates modernization and competitive advantage."
     },
     {
       "id": "141297000",
@@ -193,264 +448,9 @@
         "DGX"
       ],
       "created_at": "2026-12-10T14:31:57Z",
-      "sentiment": "neutral",
-      "confidence": 0.0,
-      "reason": "Analysis unavailable"
-    },
-    {
-      "id": "141296980",
-      "headline": "AbbVie and Latent Labs Announce Strategic Partnership for AI-Driven Drug Discovery",
-      "summary": "AbbVie has entered into a strategic partnership with Latent Labs to utilize frontier artificial intelligence models and agents for the discovery of novel biologic therapeutics.",
-      "url": "https://www.prnewswire.com/news-releases/abbvie-and-latent-labs-announce-ai-partnership-to-advance-design-of-novel-therapeutics-302962201.html",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "ABBV"
-      ],
-      "created_at": "2026-12-10T14:31:30Z",
-      "sentiment": "neutral",
-      "confidence": 0.0,
-      "reason": "Analysis unavailable"
-    },
-    {
-      "id": "141229938",
-      "headline": "Quest Diagnostics Insider Reports Sale of Shares Worth Approximately $29.5 Million",
-      "summary": "A recent SEC filing indicates that an insider at Quest Diagnostics Incorporated has sold shares of the company's stock valued at $29,511,437.",
-      "url": "https://www.marketscreener.com/news/quest-diagnostics-insider-sold-shares-worth-29-511-437-according-to-a-recent-sec-filing-ce7850dbde8ef32c",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "DGX"
-      ],
-      "created_at": "2026-12-10T12:33:19Z",
-      "sentiment": "neutral",
-      "confidence": 0.0,
-      "reason": "Analysis unavailable"
-    },
-    {
-      "id": "141229161",
-      "headline": "Lockheed Martin Participates in Vietnam Defense Expo 2026",
-      "summary": "Lockheed Martin is among the international defense companies showcasing products at the Vietnam Defense Expo in Hanoi, as the country seeks to modernize its military capabilities.",
-      "url": "https://www.barchart.com/story/news/9217743/vietnam-defense-expo-showcases-domestic-weapons-as-hanoi-seeks-to-reduce-reliance-on-russia",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "LMT"
-      ],
-      "created_at": "2026-12-10T12:31:44Z",
-      "sentiment": "neutral",
-      "confidence": 0.0,
-      "reason": "Analysis unavailable"
-    },
-    {
-      "id": "141229160",
-      "headline": "Lockheed Martin, ONEX Shipyards, and Hanwha Ocean Sign Strategic Agreement for Greek Submarine Program",
-      "summary": "Lockheed Martin has entered into a tripartite strategic agreement with ONEX Shipyards & Technologies and Hanwha Ocean to explore collaboration on future submarine requirements for Greece.",
-      "url": "https://www.euro2day.gr/news/enterprises/article/2384167/strathgikh-symfonia-onex-shipyards-lockheed-martin.html",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "LMT"
-      ],
-      "created_at": "2026-12-10T12:31:44Z",
-      "sentiment": "neutral",
-      "confidence": 0.0,
-      "reason": "Analysis unavailable"
-    },
-    {
-      "id": "141211722",
-      "headline": "Airbnb-Supported Survey Reveals Travel Preferences of Young Thais",
-      "summary": "A survey supported by Airbnb indicates that 80% of young Thai travelers choose their destinations based on major events to support local economies.",
-      "url": "https://brickinfotv.com/news/343602",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "ABNB"
-      ],
-      "created_at": "2026-12-10T11:32:07Z",
-      "sentiment": "neutral",
-      "confidence": 0.0,
-      "reason": "Analysis unavailable"
-    },
-    {
-      "id": "141145960",
-      "headline": "Lockheed Martin Completes Initial Testing for IFPC 2nd Interceptor",
-      "summary": "Lockheed Martin has finished initial warhead, static, and seeker testing for the Indirect Fire Protection Capability 2nd Interceptor.",
-      "url": "https://news.lockheedmartin.com/news-releases",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "LMT"
-      ],
-      "created_at": "2026-12-10T03:01:33Z",
-      "sentiment": "neutral",
-      "confidence": 0.0,
-      "reason": "Analysis unavailable"
-    },
-    {
-      "id": "141142117",
-      "headline": "Lockheed Martin Completes End-of-Mission Operations for Mars Odyssey Spacecraft",
-      "summary": "Lockheed Martin, in coordination with NASA, has concluded operations for the 2001 Mars Odyssey spacecraft after a 25-year mission.",
-      "url": "https://investingnews.com/lockheed-martin-celebrates-record-breaking-25-year-mars-odyssey-mission/",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "LMT"
-      ],
-      "created_at": "2026-12-10T01:01:52Z",
-      "sentiment": "neutral",
-      "confidence": 0.0,
-      "reason": "Analysis unavailable"
-    },
-    {
-      "id": "141027841",
-      "headline": "Hasbro Partners for Forster Tuncurry Region Edition Monopoly Board",
-      "summary": "Hasbro has partnered with the Forster Tuncurry Business Chamber to release a limited-edition Monopoly board featuring local landmarks and businesses.",
-      "url": "https://newshub.medianet.com.au/2026/12/go-straight-to-forster-tuncurry-reflections-holiday-park-lands-on-the-monopoly-board/186175/",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "HAS"
-      ],
-      "created_at": "2026-12-09T23:01:47Z",
-      "sentiment": "neutral",
-      "confidence": 0.0,
-      "reason": "Analysis unavailable"
-    },
-    {
-      "id": "141027833",
-      "headline": "Quest Diagnostics Haystack MRD Test Identifies Residual Disease in Early Breast Cancer Study",
-      "summary": "A study presented at the San Antonio Breast Cancer Symposium demonstrates that Quest Diagnostics' Haystack MRD test can detect residual disease in low-risk early breast cancer patients before clinical relapse.",
-      "url": "https://www.prnewswire.com/news-releases/haystack-mrd-identifies-residual-disease-before-metastatic-recurrence-in-low-risk-early-breast-cancer-302961091.html",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "DGX"
-      ],
-      "created_at": "2026-12-09T23:01:41Z",
-      "sentiment": "neutral",
-      "confidence": 0.0,
-      "reason": "Analysis unavailable"
-    },
-    {
-      "id": "140975412",
-      "headline": "Lockheed Martin Faces Continued Delays in F-35 Software Upgrades",
-      "summary": "Reports indicate that Lockheed Martin has not yet completed key software upgrades for F-35 jets, a process that has been ongoing for at least three years.",
-      "url": "https://www.moomoo.com/stock/LMT-US?chain_id=Name1K9-3FXPhg.1lhj5p0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FVOYG-US%22%7D",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "LMT"
-      ],
-      "created_at": "2026-12-09T22:32:21Z",
-      "sentiment": "neutral",
-      "confidence": 0.0,
-      "reason": "Analysis unavailable"
-    },
-    {
-      "id": "140625476",
-      "headline": "Southwest Airlines Announces Plans for 70,000-Square-Foot Icon Lounge in Denver",
-      "summary": "Southwest Airlines plans to open a massive new lounge at Denver International Airport by 2029, marking a significant expansion of its premium amenity strategy.",
-      "url": "https://www.prnewswire.com/news-releases/southwest-icon-lounge-is-denver-bound-planned-as-the-largest-airline-lounge-in-the-americas-302962119.html",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "LUV"
-      ],
-      "created_at": "2026-12-09T19:02:25Z",
-      "sentiment": "neutral",
-      "confidence": 0.0,
-      "reason": "Analysis unavailable"
-    },
-    {
-      "id": "140623930",
-      "headline": "Garmin Releases 2026 Garmin Connect Data Report",
-      "summary": "Garmin has published its 2026 Garmin Connect Data Report, highlighting global activity trends and growth in specific fitness categories.",
-      "url": "https://endurance.biz/2026/featured-news/2026-garmin-connect-data-report-strength-training-grows-again/",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "GRMN"
-      ],
-      "created_at": "2026-12-09T19:01:57Z",
-      "sentiment": "neutral",
-      "confidence": 0.0,
-      "reason": "Analysis unavailable"
-    },
-    {
-      "id": "140623916",
-      "headline": "Allergan Aesthetics, an AbbVie Company, Earns 39 Beauty and Aesthetics Awards in 2026",
-      "summary": "Allergan Aesthetics, a subsidiary of AbbVie, received 39 industry awards across its portfolio of facial injectables, skin hydration, and professional-grade skincare products.",
-      "url": "https://www.prnewswire.com/news-releases/39-awards-one-science-driven-portfolio-allergan-aesthetics-wins-big-in-2026-302961227.html",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "ABBV"
-      ],
-      "created_at": "2026-12-09T19:01:18Z",
-      "sentiment": "neutral",
-      "confidence": 0.0,
-      "reason": "Analysis unavailable"
-    },
-    {
-      "id": "140367332",
-      "headline": "UK Ministry of Defence Postpones Satellite Contract Decision",
-      "summary": "The UK government has reportedly delayed the decision on a GBP 2 billion military satellite contract, affecting bidders including Lockheed Martin and Airbus.",
-      "url": "https://www.marketscreener.com/news/lockheed-martin-airbus-await-decision-as-uk-defense-ministry-satellite-contract-award-further-delay-ce7850dbd881f623",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "LMT"
-      ],
-      "created_at": "2026-12-09T16:02:47Z",
-      "sentiment": "neutral",
-      "confidence": 0.0,
-      "reason": "Analysis unavailable"
-    },
-    {
-      "id": "140251944",
-      "headline": "Hasbro Insider Sold Shares Worth $325,536",
-      "summary": "A Hasbro insider has sold company shares valued at $325,536, as disclosed in a recent SEC filing.",
-      "url": "https://www.marketscreener.com/news/hasbro-insider-sold-shares-worth-325-536-according-to-a-recent-sec-filing-ce7850dbd88af422",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "HAS"
-      ],
-      "created_at": "2026-12-09T14:33:10Z",
-      "sentiment": "neutral",
-      "confidence": 0.0,
-      "reason": "Analysis unavailable"
-    },
-    {
-      "id": "140250621",
-      "headline": "Quest Diagnostics to Provide Testing Support for ACES Diagnostics LymeSeek Trial",
-      "summary": "Quest Diagnostics will provide end-to-end testing and operational support for the upcoming LymeSeek clinical trial conducted by ACES Diagnostics.",
-      "url": "https://www.prnewswire.com/news-releases/aces-diagnostics-advances-lymeseek-clinical-study-to-improve-early-lyme-disease-detection-302961528.html",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "DGX"
-      ],
-      "created_at": "2026-12-09T14:32:09Z",
-      "sentiment": "neutral",
-      "confidence": 0.0,
-      "reason": "Analysis unavailable"
-    },
-    {
-      "id": "140156248",
-      "headline": "Southwest Airlines Launches Interline Partnership with French bee",
-      "summary": "Southwest Airlines and French bee have established an interline partnership, allowing travelers to book single-ticket journeys across both airlines' networks.",
-      "url": "https://newsroom.southwest.com/news-and-stories/news-releases",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "LUV"
-      ],
-      "created_at": "2026-12-09T12:31:51Z",
-      "sentiment": "neutral",
-      "confidence": 0.0,
-      "reason": "Analysis unavailable"
+      "sentiment": "bear",
+      "confidence": 0.72,
+      "reason": "Insider selling by senior executive may signal lack of confidence in near-term stock performance."
     }
   ]
 }
