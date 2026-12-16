@@ -1,17 +1,19 @@
 {
-  "timestamp": "2026-12-16T08:45:38Z",
+  "timestamp": "2026-12-16T09:34:41Z",
   "mode": "post_close",
-  "orders_placed": [
+  "orders_placed": [],
+  "orders_skipped": [
     {
-      "action": "SELL",
       "symbol": "LMT",
-      "qty": 2.0,
-      "status": "submitted"
+      "reason": "blocked by agent approval or risk gate"
+    },
+    {
+      "symbol": "TRGP",
+      "reason": "blocked by agent approval or risk gate"
     }
   ],
-  "orders_skipped": [],
   "errors": [],
-  "cash_pct_after": 32.18,
+  "cash_pct_after": 32.19,
   "long_only_breach": false,
   "invariant_breaches": [],
   "breach_streak": 0,
