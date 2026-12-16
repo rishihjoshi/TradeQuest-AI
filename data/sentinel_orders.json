@@ -1,5 +1,12 @@
 {
-  "timestamp": "2026-12-15T14:16:46Z",
-  "sells": [],
-  "count": 0
+  "timestamp": "2026-12-16T08:45:37Z",
+  "sells": [
+    {
+      "symbol": "LMT",
+      "shares": 2,
+      "rule": "persistent_flag",
+      "reason": "Symbol flagged SELL/WATCH in 5 consecutive agent runs without execution (\u2265 5 threshold). Position is at a loss \u2014 Tier 1 forced exit. Sentinel Rule 3."
+    }
+  ],
+  "count": 1
 }

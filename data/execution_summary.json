@@ -1,24 +1,15 @@
 {
-  "timestamp": "2026-12-16T06:46:00Z",
-  "mode": "market_open",
+  "timestamp": "2026-12-16T08:45:38Z",
+  "mode": "post_close",
   "orders_placed": [
     {
-      "action": "BUY",
-      "symbol": "SN",
-      "qty": 0.00717,
+      "action": "SELL",
+      "symbol": "LMT",
+      "qty": 2.0,
       "status": "submitted"
     }
   ],
-  "orders_skipped": [
-    {
-      "symbol": "TRGP",
-      "reason": "blocked by agent approval or risk gate"
-    },
-    {
-      "symbol": "LMT",
-      "reason": "blocked by agent approval or risk gate"
-    }
-  ],
+  "orders_skipped": [],
   "errors": [],
   "cash_pct_after": 32.18,
   "long_only_breach": false,
