@@ -1,48 +1,17 @@
 {
-  "timestamp": "2026-12-16T21:54:45Z",
-  "mode": "market_open",
+  "timestamp": "2026-12-17T00:29:01Z",
+  "mode": "post_close",
   "orders_placed": [
     {
       "action": "SELL",
-      "symbol": "TRGP",
-      "qty": 0.01588,
-      "status": "submitted"
-    },
-    {
-      "action": "BUY",
-      "symbol": "ALLE",
-      "qty": 4.865998,
-      "status": "submitted"
-    },
-    {
-      "action": "BUY",
-      "symbol": "SN",
-      "qty": 0.070846,
-      "status": "submitted"
-    },
-    {
-      "action": "BUY",
-      "symbol": "CBOE",
-      "qty": 0.107003,
-      "status": "submitted"
-    }
-  ],
-  "orders_skipped": [
-    {
-      "symbol": "LLY",
-      "reason": "blocked by agent approval or risk gate"
-    },
-    {
       "symbol": "LUV",
-      "reason": "blocked by agent approval or risk gate"
-    },
-    {
-      "symbol": "LMT",
-      "reason": "blocked by agent approval or risk gate"
+      "qty": 22.0,
+      "status": "submitted"
     }
   ],
+  "orders_skipped": [],
   "errors": [],
-  "cash_pct_after": 45.01,
+  "cash_pct_after": 45.0,
   "long_only_breach": false,
   "invariant_breaches": [],
   "breach_streak": 0,
