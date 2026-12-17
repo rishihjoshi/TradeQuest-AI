@@ -1,12 +1,5 @@
 {
-  "timestamp": "2026-12-17T00:28:59Z",
-  "sells": [
-    {
-      "symbol": "LUV",
-      "shares": 22,
-      "rule": "persistent_flag",
-      "reason": "Symbol flagged SELL/WATCH in 7 consecutive agent runs without execution (\u2265 5 threshold). Position is at a loss \u2014 Tier 1 forced exit. Sentinel Rule 3."
-    }
-  ],
-  "count": 1
+  "timestamp": "2026-12-17T22:22:18Z",
+  "sells": [],
+  "count": 0
 }
