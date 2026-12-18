@@ -1,29 +1,10 @@
 {
-  "timestamp": "2026-12-17T18:36:08Z",
-  "mode": "market_open",
-  "orders_placed": [
-    {
-      "action": "SELL",
-      "symbol": "LLY",
-      "qty": 0.649719,
-      "status": "submitted"
-    },
-    {
-      "action": "SELL",
-      "symbol": "LMT",
-      "qty": 0.849806,
-      "status": "submitted"
-    },
-    {
-      "action": "SELL",
-      "symbol": "LUV",
-      "qty": 0.169278,
-      "status": "submitted"
-    }
-  ],
+  "timestamp": "2026-12-18T00:54:19Z",
+  "mode": "post_close",
+  "orders_placed": [],
   "orders_skipped": [],
   "errors": [],
-  "cash_pct_after": 49.28,
+  "cash_pct_after": 49.13,
   "long_only_breach": false,
   "invariant_breaches": [],
   "breach_streak": 0,
