@@ -1,23 +1,28 @@
 {
-  "timestamp": "2026-12-18T18:18:47Z",
-  "mode": "market_open",
+  "timestamp": "2026-12-19T00:49:04Z",
+  "mode": "post_close",
   "orders_placed": [
     {
       "action": "BUY",
       "symbol": "CDW",
-      "qty": 4.664813,
+      "qty": 0.310064,
       "status": "submitted"
     },
     {
       "action": "BUY",
       "symbol": "NTAP",
-      "qty": 3.430711,
+      "qty": 1.234629,
       "status": "submitted"
     }
   ],
-  "orders_skipped": [],
+  "orders_skipped": [
+    {
+      "symbol": "HAS",
+      "reason": "blocked by agent approval or risk gate"
+    }
+  ],
   "errors": [],
-  "cash_pct_after": 32.24,
+  "cash_pct_after": 32.27,
   "long_only_breach": false,
   "invariant_breaches": [],
   "breach_streak": 0,
