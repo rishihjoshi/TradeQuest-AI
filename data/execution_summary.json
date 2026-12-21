@@ -1,28 +1,35 @@
 {
-  "timestamp": "2026-12-19T00:49:04Z",
-  "mode": "post_close",
+  "timestamp": "2026-12-21T21:48:50Z",
+  "mode": "market_open",
   "orders_placed": [
     {
-      "action": "BUY",
-      "symbol": "CDW",
-      "qty": 0.310064,
+      "action": "SELL",
+      "symbol": "HAS",
+      "qty": 1.016437,
       "status": "submitted"
     },
     {
       "action": "BUY",
-      "symbol": "NTAP",
-      "qty": 1.234629,
+      "symbol": "DGX",
+      "qty": 3.263402,
+      "status": "submitted"
+    },
+    {
+      "action": "BUY",
+      "symbol": "AMGN",
+      "qty": 1.859633,
+      "status": "submitted"
+    },
+    {
+      "action": "BUY",
+      "symbol": "CPAY",
+      "qty": 1.023535,
       "status": "submitted"
     }
   ],
-  "orders_skipped": [
-    {
-      "symbol": "HAS",
-      "reason": "blocked by agent approval or risk gate"
-    }
-  ],
+  "orders_skipped": [],
   "errors": [],
-  "cash_pct_after": 32.27,
+  "cash_pct_after": 29.08,
   "long_only_breach": false,
   "invariant_breaches": [],
   "breach_streak": 0,
