@@ -1,37 +1,28 @@
 {
-  "timestamp": "2026-12-22T02:48:30Z",
-  "mode": "post_close",
+  "timestamp": "2026-12-22T20:00:48Z",
+  "mode": "market_open",
   "orders_placed": [
     {
-      "action": "BUY",
-      "symbol": "DGX",
-      "qty": 3.263625,
+      "action": "SELL",
+      "symbol": "REGN",
+      "qty": 0.860872,
       "status": "submitted"
     },
     {
-      "action": "BUY",
+      "action": "SELL",
       "symbol": "AMGN",
-      "qty": 1.860709,
-      "status": "submitted"
-    },
-    {
-      "action": "BUY",
-      "symbol": "CPAY",
-      "qty": 1.022233,
+      "qty": 1.657158,
       "status": "submitted"
     }
   ],
-  "orders_skipped": [
-    {
-      "symbol": "HAS",
-      "reason": "blocked by agent approval or risk gate"
-    }
-  ],
+  "orders_skipped": [],
   "errors": [],
-  "cash_pct_after": 29.07,
+  "cash_pct_after": -0.67,
   "long_only_breach": false,
-  "invariant_breaches": [],
-  "breach_streak": 0,
+  "invariant_breaches": [
+    "sector Healthcare at 48.3% exceeds the 30% cap"
+  ],
+  "breach_streak": 1,
   "trading_halted": false,
   "dry_run": false
 }
