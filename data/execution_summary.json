@@ -1,22 +1,13 @@
 {
-  "timestamp": "2026-12-23T01:33:46Z",
-  "mode": "post_close",
-  "orders_placed": [
-    {
-      "action": "SELL",
-      "symbol": "AMGN",
-      "qty": 0.003651,
-      "status": "submitted"
-    }
-  ],
+  "timestamp": "2026-12-23T19:41:44Z",
+  "mode": "market_open",
+  "orders_placed": [],
   "orders_skipped": [],
   "errors": [],
-  "cash_pct_after": -0.67,
+  "cash_pct_after": -0.65,
   "long_only_breach": false,
-  "invariant_breaches": [
-    "sector Healthcare at 30.0% exceeds the 30% cap"
-  ],
-  "breach_streak": 2,
+  "invariant_breaches": [],
+  "breach_streak": 0,
   "trading_halted": false,
   "dry_run": false
 }
