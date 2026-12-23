@@ -1,17 +1,11 @@
 {
-  "timestamp": "2026-12-22T20:00:48Z",
-  "mode": "market_open",
+  "timestamp": "2026-12-23T01:33:46Z",
+  "mode": "post_close",
   "orders_placed": [
     {
       "action": "SELL",
-      "symbol": "REGN",
-      "qty": 0.860872,
-      "status": "submitted"
-    },
-    {
-      "action": "SELL",
       "symbol": "AMGN",
-      "qty": 1.657158,
+      "qty": 0.003651,
       "status": "submitted"
     }
   ],
@@ -20,9 +14,9 @@
   "cash_pct_after": -0.67,
   "long_only_breach": false,
   "invariant_breaches": [
-    "sector Healthcare at 48.3% exceeds the 30% cap"
+    "sector Healthcare at 30.0% exceeds the 30% cap"
   ],
-  "breach_streak": 1,
+  "breach_streak": 2,
   "trading_halted": false,
   "dry_run": false
 }
