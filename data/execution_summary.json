@@ -1,10 +1,17 @@
 {
-  "timestamp": "2026-12-23T19:41:44Z",
-  "mode": "market_open",
-  "orders_placed": [],
+  "timestamp": "2026-12-23T23:22:48Z",
+  "mode": "post_close",
+  "orders_placed": [
+    {
+      "action": "SELL",
+      "symbol": "ALLE",
+      "qty": 9.0,
+      "status": "submitted"
+    }
+  ],
   "orders_skipped": [],
   "errors": [],
-  "cash_pct_after": -0.65,
+  "cash_pct_after": -0.64,
   "long_only_breach": false,
   "invariant_breaches": [],
   "breach_streak": 0,
