@@ -1,7 +1,52 @@
 {
-  "generated_at": "2026-12-21T21:45:59Z",
+  "generated_at": "2026-12-24T19:38:41Z",
   "article_count": 30,
   "articles": [
+    {
+      "id": "150903205",
+      "headline": "Levi & Korsinsky Announces Investigation into SharkNinja, Inc.",
+      "summary": "The law firm Levi & Korsinsky, LLP has notified investors that it is conducting an investigation into SharkNinja, Inc. regarding potential violations of federal securities laws.",
+      "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F17_e2b4f642-f7fa-41c9-a6b0-cd5d4961fa1a",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "SN"
+      ],
+      "created_at": "2026-12-24T14:31:55Z",
+      "sentiment": "bear",
+      "confidence": 0.95,
+      "reason": "Securities law investigation signals potential legal liability and regulatory risks for SharkNinja."
+    },
+    {
+      "id": "150145436",
+      "headline": "Stifel Adjusts Price Target on SharkNinja to $265",
+      "summary": "Stifel Nicolaus has adjusted its price target for SharkNinja, Inc. from $290 to $265.",
+      "url": "https://www.marketscreener.com/news/stifel-adjusts-price-target-on-sharkninja-to-265-from-290-ce7959dadc88fe22",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "SN"
+      ],
+      "created_at": "2026-12-23T12:31:48Z",
+      "sentiment": "bear",
+      "confidence": 0.85,
+      "reason": "Price target reduced by $25, indicating analyst downgrade of near-term valuation expectations."
+    },
+    {
+      "id": "149948336",
+      "headline": "FDA Evaluating SharkNinja LED Face Masks Over Safety Concerns",
+      "summary": "The U.S. Food and Drug Administration is investigating SharkNinja's CryoGlow and CryoGlow Plus LED face masks following reports of serious safety issues including eye damage and burns.",
+      "url": "https://www.marketscreener.com/news/sharkninja-led-masks-face-fda-evaluation-over-safety-concerns-ce7959dad88df123",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "SN"
+      ],
+      "created_at": "2026-12-22T23:01:55Z",
+      "sentiment": "bear",
+      "confidence": 0.95,
+      "reason": "FDA safety investigation into SharkNinja products poses regulatory and reputational risks."
+    },
     {
       "id": "148845687",
       "headline": "Amgen and Souffl\u00e9 Therapeutics Announce Strategic Collaboration for siRNA Medicines",
@@ -18,6 +63,21 @@
       "reason": "Strategic collaboration expands Amgen's pipeline with promising siRNA technology platform."
     },
     {
+      "id": "148801429",
+      "headline": "Corpay Appoints Steve Greene as Chief Financial Officer",
+      "summary": "Corpay, Inc. has announced the appointment of Steve Greene as its new Chief Financial Officer, succeeding Peter Walker effective January 2027.",
+      "url": "https://www.marketscreener.com/news/corpay-names-steve-greene-as-cfo-ce7850d3d980ff22",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "CPAY"
+      ],
+      "created_at": "2026-12-21T12:32:54Z",
+      "sentiment": "neutral",
+      "confidence": 0.85,
+      "reason": "Executive appointment is routine corporate news with no clear positive or negative financial impact."
+    },
+    {
       "id": "147956963",
       "headline": "Oppenheimer Maintains Outperform Rating and $520 Price Target on Amgen",
       "summary": "Oppenheimer analysts reaffirmed their positive outlook on Amgen, citing the company's broad pipeline and the potential of its weight-loss drug candidate, MariTide.",
@@ -30,7 +90,7 @@
       "created_at": "2026-12-18T21:32:18Z",
       "sentiment": "bull",
       "confidence": 0.95,
-      "reason": "Outperform rating and $520 price target maintained; positive outlook on pipeline and MariTide candidate."
+      "reason": "Outperform rating and $520 price target maintained; positive pipeline and weight-loss drug potential cited."
     },
     {
       "id": "147574808",
@@ -45,7 +105,7 @@
       "created_at": "2026-12-18T16:02:08Z",
       "sentiment": "bull",
       "confidence": 0.95,
-      "reason": "UBS raised price target by $20 and maintained Buy rating, signaling positive outlook."
+      "reason": "Price target increase of $20 with maintained Buy rating signals positive outlook for Amgen."
     },
     {
       "id": "147490889",
@@ -60,52 +120,7 @@
       "created_at": "2026-12-18T14:32:16Z",
       "sentiment": "bull",
       "confidence": 0.95,
-      "reason": "Price target raised by $15, indicating analyst confidence in upside potential."
-    },
-    {
-      "id": "147423270",
-      "headline": "Seaport Global Securities Downgrades Hasbro to Neutral",
-      "summary": "Seaport Global Securities has downgraded its rating on Hasbro, Inc. from Buy to Neutral.",
-      "url": "https://www.marketscreener.com/news/seaport-downgrades-hasbro-to-neutral-from-buy-ce7850d2d98af423",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "HAS"
-      ],
-      "created_at": "2026-12-18T12:33:52Z",
-      "sentiment": "bear",
-      "confidence": 0.85,
-      "reason": "Downgrade from Buy to Neutral signals reduced confidence in Hasbro's near-term prospects."
-    },
-    {
-      "id": "147402887",
-      "headline": "Regeneron and Sanofi's Dupixent Approved in Japan for Chronic Spontaneous Urticaria in Children",
-      "summary": "Japan's Ministry of Health, Labour and Welfare has approved Dupixent for the treatment of children aged two to 11 years with chronic spontaneous urticaria (CSU).",
-      "url": "https://www.nasdaq.com/articles/sanofi-reports-approval-dupixent-japan-treat-young-children-csu",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "REGN"
-      ],
-      "created_at": "2026-12-18T11:32:17Z",
-      "sentiment": "bull",
-      "confidence": 0.85,
-      "reason": "Dupixent approval expands addressable market in Japan, adding pediatric CSU indication to existing portfolio."
-    },
-    {
-      "id": "147329247",
-      "headline": "Regeneron to Present at the 45th Annual J.P. Morgan Healthcare Conference",
-      "summary": "Regeneron Pharmaceuticals, Inc. announced it will webcast a presentation at the 45th Annual J.P. Morgan Healthcare Conference on January 11, 2027.",
-      "url": "https://www.morningstar.com/news/globe-newswire/9897359/regeneron-announces-presentation-at-the-45th-annual-jp-morgan-healthcare-conference",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "REGN"
-      ],
-      "created_at": "2026-12-18T00:01:42Z",
-      "sentiment": "neutral",
-      "confidence": 0.95,
-      "reason": "Conference presentation announcement provides no new clinical or financial information."
+      "reason": "Price target raised by $15, indicating analyst confidence in upside potential for CBOE stock."
     },
     {
       "id": "147215953",
@@ -120,22 +135,7 @@
       "created_at": "2026-12-17T23:01:47Z",
       "sentiment": "neutral",
       "confidence": 0.95,
-      "reason": "Announcement of earnings release date is routine corporate disclosure with no material information."
-    },
-    {
-      "id": "147063596",
-      "headline": "Regeneron Pharmaceuticals Announces Date for Fourth Quarter and Full Year 2026 Financial Results",
-      "summary": "Regeneron Pharmaceuticals, Inc. has scheduled the release of its financial and operating results for the fourth quarter and full year 2026 for January 29, 2027.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424061/0/en/regeneron-to-report-fourth-quarter-and-full-year-2026-financial-and-operating-results-and-host-conference-call-and-webcast-on-january-29-2027.html",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "REGN"
-      ],
-      "created_at": "2026-12-17T21:31:41Z",
-      "sentiment": "neutral",
-      "confidence": 0.95,
-      "reason": "Announcement of earnings date is routine corporate disclosure with no material news."
+      "reason": "Article only announces earnings release date with no financial or operational information."
     },
     {
       "id": "146823142",
@@ -150,37 +150,7 @@
       "created_at": "2026-12-17T19:02:11Z",
       "sentiment": "bull",
       "confidence": 0.85,
-      "reason": "Partnership enhances patient engagement and data accessibility, expanding Quest's digital health capabilities."
-    },
-    {
-      "id": "146823140",
-      "headline": "BofA Securities Adjusts Regeneron Pharmaceuticals Price Target and Names it a 2027 Large-Cap Pick",
-      "summary": "BofA Securities raised its price target for Regeneron Pharmaceuticals to $1,242 from $1,104 and identified the company as a top large-cap pick for 2027.",
-      "url": "https://www.marketscreener.com/news/bofa-adjusts-price-target-on-regeneron-pharmaceuticals-to-1-242-from-1-104-ce7850dddb80f723",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "REGN"
-      ],
-      "created_at": "2026-12-17T19:02:10Z",
-      "sentiment": "bull",
-      "confidence": 0.95,
-      "reason": "Price target raised 12.5% and named top 2027 pick signals strong analyst confidence."
-    },
-    {
-      "id": "146455989",
-      "headline": "BMO Capital Adjusts Regeneron Pharmaceuticals Price Target to $1,200 From $1,050",
-      "summary": "BMO Capital has increased its price target for Regeneron Pharmaceuticals, Inc. from $1,050 to $1,200.",
-      "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-regeneron-pharmaceuticals-price-target-to-1-200-from-1-050-ce7850ddd881f523",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "REGN"
-      ],
-      "created_at": "2026-12-17T14:32:08Z",
-      "sentiment": "bull",
-      "confidence": 0.95,
-      "reason": "Price target increased by 14.3%, signaling analyst confidence in REGN's future performance."
+      "reason": "Partnership enhances patient engagement and data accessibility, strengthening competitive positioning."
     },
     {
       "id": "146455984",
@@ -195,7 +165,7 @@
       "created_at": "2026-12-17T14:32:06Z",
       "sentiment": "bull",
       "confidence": 0.85,
-      "reason": "Integration with Apple Health expands Quest's digital reach and patient engagement capabilities nationwide."
+      "reason": "Integration with Apple Health app expands Quest's digital accessibility and customer convenience nationwide."
     },
     {
       "id": "146454824",
@@ -210,7 +180,7 @@
       "created_at": "2026-12-17T14:31:48Z",
       "sentiment": "neutral",
       "confidence": 0.85,
-      "reason": "Product launch is operational news without clear positive or negative financial impact."
+      "reason": "Product listing announcement with no material impact on financial performance or outlook."
     },
     {
       "id": "146454823",
@@ -225,37 +195,22 @@
       "created_at": "2026-12-17T14:31:48Z",
       "sentiment": "bull",
       "confidence": 0.85,
-      "reason": "New product launch expands WisdomTree's ETF offerings in hot AI infrastructure sector."
+      "reason": "New product launch expands WisdomTree's ETF offerings in high-growth AI infrastructure sector."
     },
     {
-      "id": "146285529",
-      "headline": "Hays shares decline amid broader economic growth concerns",
-      "summary": "Shares in recruitment firm Hays fell by 3.6% on December 16, 2026, as market sentiment was weighed down by broader concerns regarding slowing economic growth.",
-      "url": "https://westernmorning.news/2026/12/16/stocks-hit-by-growth-worry-ahead-of-bank-of-england-rate-call/",
+      "id": "146144893",
+      "headline": "Corpay Extends International Payments Partnership With WTA",
+      "summary": "Corpay has announced the extension of its international payments partnership with the Women's Tennis Association (WTA).",
+      "url": "https://www.marketscreener.com/news/corpay-extends-international-payments-partnership-with-wta-ce7850dcdc8af32d",
       "author": "",
       "source": "fiscal.ai",
       "symbols": [
-        "HAS"
+        "CPAY"
       ],
-      "created_at": "2026-12-17T09:01:17Z",
-      "sentiment": "bear",
-      "confidence": 0.95,
-      "reason": "Share price decline driven by economic growth concerns negatively impacts recruitment firm outlook."
-    },
-    {
-      "id": "146143316",
-      "headline": "Hasbro Reports 2026 Philanthropic Impact",
-      "summary": "Hasbro announced that its 2026 philanthropic initiatives provided approximately $18 million in support and positively impacted over 3.5 million people.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423083/0/en/hasbro-marks-2026-with-approximately-18-million-in-philanthropic-support-powered-by-employees-fans-and-community-partners.html",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "HAS"
-      ],
-      "created_at": "2026-12-16T23:01:54Z",
-      "sentiment": "neutral",
-      "confidence": 0.95,
-      "reason": "Philanthropic impact disclosure is ESG-related; no direct financial or operational implications."
+      "created_at": "2026-12-16T23:02:16Z",
+      "sentiment": "bull",
+      "confidence": 0.75,
+      "reason": "Partnership extension demonstrates business growth and client confidence in Corpay's international payments capabilities."
     },
     {
       "id": "146143301",
@@ -270,7 +225,7 @@
       "created_at": "2026-12-16T23:01:50Z",
       "sentiment": "bull",
       "confidence": 0.85,
-      "reason": "Positive outlook on global growth strategy indicates optimistic growth prospects."
+      "reason": "Positive outlook on global growth strategy indicates optimistic future performance prospects."
     },
     {
       "id": "145895887",
@@ -285,7 +240,7 @@
       "created_at": "2026-12-16T20:01:47Z",
       "sentiment": "bull",
       "confidence": 0.95,
-      "reason": "Analyst maintains Buy rating and $542 price target, indicating positive outlook for AMGN."
+      "reason": "Analyst maintains Buy rating and $542 price target, indicating positive outlook"
     },
     {
       "id": "145521892",
@@ -300,7 +255,22 @@
       "created_at": "2026-12-16T14:32:10Z",
       "sentiment": "bull",
       "confidence": 0.95,
-      "reason": "Price target increased by $30 (11.5%), indicating improved outlook for Quest Diagnostics."
+      "reason": "Price target increased by $30 (11.5%), signaling analyst confidence in upside potential."
+    },
+    {
+      "id": "145450306",
+      "headline": "Rothschild & Co Redburn Initiates Corpay at Buy With $586 Price Target",
+      "summary": "Rothschild & Co Redburn has initiated coverage on Corpay, Inc. with a 'Buy' rating and a price target of $586.",
+      "url": "https://www.marketscreener.com/news/rothschild-co-redburn-initiates-corpay-at-buy-with-586-price-target-ce7850dfd18df325",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "CPAY"
+      ],
+      "created_at": "2026-12-16T12:32:24Z",
+      "sentiment": "bull",
+      "confidence": 0.95,
+      "reason": "Buy rating with $586 price target from major analyst initiates positive coverage."
     },
     {
       "id": "145355840",
@@ -315,7 +285,7 @@
       "created_at": "2026-12-16T01:01:45Z",
       "sentiment": "bull",
       "confidence": 0.95,
-      "reason": "Maintained Buy rating and price target signal analyst confidence in Amgen's outlook."
+      "reason": "Maintained Buy rating with $531 price target signals positive outlook on Amgen stock performance."
     },
     {
       "id": "145238779",
@@ -330,7 +300,7 @@
       "created_at": "2026-12-15T23:02:24Z",
       "sentiment": "bear",
       "confidence": 0.65,
-      "reason": "Insider selling can signal lack of confidence in near-term stock performance."
+      "reason": "Insider share sales can signal lack of confidence in near-term stock performance."
     },
     {
       "id": "144919050",
@@ -345,7 +315,7 @@
       "created_at": "2026-12-15T20:01:57Z",
       "sentiment": "bear",
       "confidence": 0.85,
-      "reason": "Teva's biosimilar launches directly compete with Amgen's established revenue-generating products."
+      "reason": "Amgen faces biosimilar competition threatening Prolia and Xgeva revenues."
     },
     {
       "id": "144819295",
@@ -360,7 +330,7 @@
       "created_at": "2026-12-15T19:03:13Z",
       "sentiment": "bull",
       "confidence": 0.85,
-      "reason": "New Bitcoin ETF launch expands investor access and legitimizes crypto trading on major exchange."
+      "reason": "New Bitcoin ETF listing expands market access and legitimizes crypto investment."
     },
     {
       "id": "144819292",
@@ -375,22 +345,22 @@
       "created_at": "2026-12-15T19:03:13Z",
       "sentiment": "bull",
       "confidence": 0.95,
-      "reason": "Price target raised by $20 (5.1%) signals analyst confidence in CBOE's future performance."
+      "reason": "Price target raised by $20, indicating analyst confidence in upside potential"
     },
     {
-      "id": "144817646",
-      "headline": "Hasbro and Scientific Games Celebrate 20-Year Monopoly Lottery Partnership",
-      "summary": "Hasbro and Scientific Games are marking the 20th anniversary of their partnership, which has generated over $20 billion in global sales from Monopoly-themed lottery games.",
-      "url": "https://www.prnewswire.com/news-releases/scientific-games-and-hasbro-celebrate-20-years-of-monopoly-lottery-games-302967265.html",
+      "id": "144817601",
+      "headline": "Comdata Launches AI-Enabled Fuel Management Platform 'Fueling Performance\u2122 by Novil'",
+      "summary": "Comdata, a Corpay company, has introduced an AI-powered platform designed to help fleet operators manage fuel costs by monitoring consumption and driver behavior.",
+      "url": "https://natlawreview.com/press-releases/comdata-launches-fueling-performancetm-novil-give-fleets-control-over-fuel",
       "author": "",
       "source": "fiscal.ai",
       "symbols": [
-        "HAS"
+        "CPAY"
       ],
-      "created_at": "2026-12-15T19:02:59Z",
+      "created_at": "2026-12-15T19:02:26Z",
       "sentiment": "bull",
-      "confidence": 0.95,
-      "reason": "Long-term partnership milestone with $20B in sales demonstrates strong revenue stream and brand durability."
+      "confidence": 0.85,
+      "reason": "New AI-enabled platform launch enhances fleet fuel cost management capabilities and operational efficiency."
     },
     {
       "id": "144817599",
@@ -405,7 +375,7 @@
       "created_at": "2026-12-15T19:02:24Z",
       "sentiment": "bull",
       "confidence": 0.75,
-      "reason": "NetApp's participation in OSAIA demonstrates commitment to secure AI, positioning it favorably in growing market."
+      "reason": "NetApp's membership in growing OSAIA shows strategic AI positioning and industry leadership alignment."
     },
     {
       "id": "144817595",
@@ -420,7 +390,7 @@
       "created_at": "2026-12-15T19:02:20Z",
       "sentiment": "bull",
       "confidence": 0.85,
-      "reason": "Strategic partnership with Apple expands market reach and accessibility for Quest Diagnostics' diagnostic services."
+      "reason": "Strategic partnership with Apple expands market reach and accessibility, driving potential revenue growth."
     },
     {
       "id": "144724964",
@@ -435,22 +405,52 @@
       "created_at": "2026-12-15T18:02:22Z",
       "sentiment": "bull",
       "confidence": 0.95,
-      "reason": "Goldman Sachs raised price target by $10, signaling increased confidence in Allegion's prospects."
+      "reason": "Goldman Sachs raised price target by 4.9%, signaling improved outlook for Allegion."
     },
     {
-      "id": "144677987",
-      "headline": "Hays plc Director Shareholding Disclosure",
-      "summary": "Hays plc reported a transaction involving the acquisition of ordinary shares by an independent non-executive director following a dividend reinvestment.",
-      "url": "https://www.investegate.co.uk/announcement/rns/hays--has/director-pdmr-shareholding/9926784",
+      "id": "144435461",
+      "headline": "BofA Securities Adjusts Quest Diagnostics Price Target to $300",
+      "summary": "BofA Securities has updated its price target for Quest Diagnostics to $300 from $265 while maintaining a Buy rating.",
+      "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-quest-diagnostics-price-target-to-300-from-265-maintains-buy-rating-ce7850dfd98cf021",
       "author": "",
       "source": "fiscal.ai",
       "symbols": [
-        "HAS"
+        "DGX"
       ],
-      "created_at": "2026-12-15T17:32:00Z",
-      "sentiment": "neutral",
+      "created_at": "2026-12-15T14:32:22Z",
+      "sentiment": "bull",
       "confidence": 0.95,
-      "reason": "Routine director share acquisition via dividend reinvestment is administrative disclosure without material implications."
+      "reason": "Price target raised 13% with maintained Buy rating signals analyst confidence in upside potential."
+    },
+    {
+      "id": "143886831",
+      "headline": "Goldman Sachs Adjusts SharkNinja Price Target to $263 From $234",
+      "summary": "Goldman Sachs has revised its price target for SharkNinja, Inc. (NYSE: SN), increasing it from $234 to $263.",
+      "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-sharkninja-price-target-to-263-from-234-ce7850dedb80f525",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "SN"
+      ],
+      "created_at": "2026-12-14T19:02:12Z",
+      "sentiment": "bull",
+      "confidence": 0.95,
+      "reason": "Price target increased by 12.4%, signaling positive analyst outlook on SharkNinja's prospects."
+    },
+    {
+      "id": "143656874",
+      "headline": "Quest Diagnostics Collaborates With Delve Bio to Expand Access to Delve Detect Testing Platform",
+      "summary": "Quest Diagnostics has entered into a collaboration with Delve Bio to increase access to the Delve Detect testing platform.",
+      "url": "https://www.marketscreener.com/news/quest-diagnostics-collaborates-with-delve-bio-further-access-to-delve-detect-testing-platform-ce7850ded88ef423",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "DGX"
+      ],
+      "created_at": "2026-12-14T14:33:24Z",
+      "sentiment": "bull",
+      "confidence": 0.75,
+      "reason": "Strategic collaboration expands Quest's testing platform capabilities and market reach."
     }
   ]
 }
