@@ -1,14 +1,7 @@
 {
-  "timestamp": "2026-12-23T23:22:48Z",
+  "timestamp": "2026-12-24T01:40:41Z",
   "mode": "post_close",
-  "orders_placed": [
-    {
-      "action": "SELL",
-      "symbol": "ALLE",
-      "qty": 9.0,
-      "status": "submitted"
-    }
-  ],
+  "orders_placed": [],
   "orders_skipped": [],
   "errors": [],
   "cash_pct_after": -0.64,
