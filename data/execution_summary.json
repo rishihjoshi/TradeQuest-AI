@@ -1,23 +1,10 @@
 {
-  "timestamp": "2026-12-25T01:32:17Z",
-  "mode": "post_close",
-  "orders_placed": [
-    {
-      "action": "BUY",
-      "symbol": "LNG",
-      "qty": 2.786625,
-      "status": "submitted"
-    },
-    {
-      "action": "BUY",
-      "symbol": "GRMN",
-      "qty": 0.72014,
-      "status": "submitted"
-    }
-  ],
+  "timestamp": "2026-12-25T19:26:32Z",
+  "mode": "market_open",
+  "orders_placed": [],
   "orders_skipped": [],
   "errors": [],
-  "cash_pct_after": 16.73,
+  "cash_pct_after": 16.74,
   "long_only_breach": false,
   "invariant_breaches": [],
   "breach_streak": 0,
