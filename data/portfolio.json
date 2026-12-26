@@ -8,7 +8,7 @@
     "initial_capital": 10000.0,
     "mode": "alpaca",
     "universe": "S&P 500",
-    "last_rebalance": "2026-12-25",
+    "last_rebalance": "2026-12-26",
     "next_rebalance": "2027-01-01",
     "market_regime": "sideways",
     "regime_confidence": 0.63,
@@ -38,7 +38,7 @@
     "realized_pnl": -809.64,
     "unrealized_pnl": 28.8,
     "win_rate": 0.359,
-    "total_trades": 259,
+    "total_trades": 261,
     "attributed_trades": 117,
     "winning_trades": 42,
     "losing_trades": 70,
@@ -46,7 +46,7 @@
     "avg_loss_pct": -4.3,
     "sharpe_ratio": -1.58,
     "max_drawdown_pct": 12.82,
-    "last_updated": "2026-12-25T19:26:32Z"
+    "last_updated": "2026-12-26T01:28:59Z"
   },
   "filter_status": {
     "momentum": {
@@ -79,10 +79,6 @@
     }
   },
   "equity_curve": [
-    {
-      "date": "Sep 2",
-      "value": 10025
-    },
     {
       "date": "Sep 3",
       "value": 10025
@@ -438,658 +434,662 @@
     {
       "date": "Dec 25",
       "value": 9224
+    },
+    {
+      "date": "Dec 26",
+      "value": 9224
     }
   ],
   "spy_curve": [
     {
-      "date": "Sep 2",
-      "value": 10000
-    },
-    {
       "date": "Sep 3",
-      "value": 10105
+      "value": 10000
     },
     {
       "date": "Sep 4",
-      "value": 10066
+      "value": 9961
     },
     {
       "date": "Sep 8",
-      "value": 10010
+      "value": 9907
     },
     {
       "date": "Sep 9",
-      "value": 9964
-    },
-    {
-      "date": "Sep 10",
-      "value": 9904
-    },
-    {
-      "date": "Sep 11",
-      "value": 9989
-    },
-    {
-      "date": "Sep 14",
-      "value": 9944
-    },
-    {
-      "date": "Sep 15",
-      "value": 9898
-    },
-    {
-      "date": "Sep 16",
-      "value": 9855
-    },
-    {
-      "date": "Sep 17",
-      "value": 9967
-    },
-    {
-      "date": "Sep 18",
-      "value": 9979
-    },
-    {
-      "date": "Sep 21",
-      "value": 10134
-    },
-    {
-      "date": "Sep 22",
-      "value": 10133
-    },
-    {
-      "date": "Sep 23",
-      "value": 10060
-    },
-    {
-      "date": "Sep 24",
-      "value": 10051
-    },
-    {
-      "date": "Sep 25",
-      "value": 10106
-    },
-    {
-      "date": "Sep 28",
-      "value": 10031
-    },
-    {
-      "date": "Sep 29",
-      "value": 10012
-    },
-    {
-      "date": "Sep 30",
-      "value": 9992
-    },
-    {
-      "date": "Oct 1",
-      "value": 10010
-    },
-    {
-      "date": "Oct 2",
-      "value": 10084
-    },
-    {
-      "date": "Oct 5",
-      "value": 10152
-    },
-    {
-      "date": "Oct 6",
-      "value": 10207
-    },
-    {
-      "date": "Oct 7",
-      "value": 10183
-    },
-    {
-      "date": "Oct 8",
-      "value": 10140
-    },
-    {
-      "date": "Oct 9",
-      "value": 10201
-    },
-    {
-      "date": "Oct 12",
-      "value": 10194
-    },
-    {
-      "date": "Oct 13",
-      "value": 10193
-    },
-    {
-      "date": "Oct 14",
-      "value": 10083
-    },
-    {
-      "date": "Oct 15",
-      "value": 10112
-    },
-    {
-      "date": "Oct 16",
-      "value": 10000
-    },
-    {
-      "date": "Oct 19",
-      "value": 10042
-    },
-    {
-      "date": "Oct 20",
-      "value": 10076
-    },
-    {
-      "date": "Oct 21",
-      "value": 10129
-    },
-    {
-      "date": "Oct 22",
-      "value": 10009
-    },
-    {
-      "date": "Oct 23",
-      "value": 9957
-    },
-    {
-      "date": "Oct 26",
-      "value": 10028
-    },
-    {
-      "date": "Oct 27",
-      "value": 10084
-    },
-    {
-      "date": "Oct 28",
-      "value": 10119
-    },
-    {
-      "date": "Oct 29",
-      "value": 10080
-    },
-    {
-      "date": "Oct 30",
-      "value": 9901
-    },
-    {
-      "date": "Nov 2",
-      "value": 9854
-    },
-    {
-      "date": "Nov 3",
-      "value": 9883
-    },
-    {
-      "date": "Nov 4",
-      "value": 10046
-    },
-    {
-      "date": "Nov 5",
-      "value": 9603
-    },
-    {
-      "date": "Nov 6",
-      "value": 9633
-    },
-    {
-      "date": "Nov 9",
       "value": 9861
     },
     {
-      "date": "Nov 10",
-      "value": 9825
+      "date": "Sep 10",
+      "value": 9802
     },
     {
-      "date": "Nov 11",
+      "date": "Sep 11",
+      "value": 9885
+    },
+    {
+      "date": "Sep 14",
+      "value": 9841
+    },
+    {
+      "date": "Sep 15",
+      "value": 9796
+    },
+    {
+      "date": "Sep 16",
+      "value": 9753
+    },
+    {
+      "date": "Sep 17",
+      "value": 9863
+    },
+    {
+      "date": "Sep 18",
+      "value": 9876
+    },
+    {
+      "date": "Sep 21",
+      "value": 10029
+    },
+    {
+      "date": "Sep 22",
+      "value": 10028
+    },
+    {
+      "date": "Sep 23",
       "value": 9955
     },
     {
+      "date": "Sep 24",
+      "value": 9947
+    },
+    {
+      "date": "Sep 25",
+      "value": 10001
+    },
+    {
+      "date": "Sep 28",
+      "value": 9927
+    },
+    {
+      "date": "Sep 29",
+      "value": 9909
+    },
+    {
+      "date": "Sep 30",
+      "value": 9888
+    },
+    {
+      "date": "Oct 1",
+      "value": 9906
+    },
+    {
+      "date": "Oct 2",
+      "value": 9979
+    },
+    {
+      "date": "Oct 5",
+      "value": 10046
+    },
+    {
+      "date": "Oct 6",
+      "value": 10102
+    },
+    {
+      "date": "Oct 7",
+      "value": 10077
+    },
+    {
+      "date": "Oct 8",
+      "value": 10035
+    },
+    {
+      "date": "Oct 9",
+      "value": 10095
+    },
+    {
+      "date": "Oct 12",
+      "value": 10089
+    },
+    {
+      "date": "Oct 13",
+      "value": 10088
+    },
+    {
+      "date": "Oct 14",
+      "value": 9979
+    },
+    {
+      "date": "Oct 15",
+      "value": 10007
+    },
+    {
+      "date": "Oct 16",
+      "value": 9896
+    },
+    {
+      "date": "Oct 19",
+      "value": 9938
+    },
+    {
+      "date": "Oct 20",
+      "value": 9971
+    },
+    {
+      "date": "Oct 21",
+      "value": 10024
+    },
+    {
+      "date": "Oct 22",
+      "value": 9905
+    },
+    {
+      "date": "Oct 23",
+      "value": 9854
+    },
+    {
+      "date": "Oct 26",
+      "value": 9924
+    },
+    {
+      "date": "Oct 27",
+      "value": 9979
+    },
+    {
+      "date": "Oct 28",
+      "value": 10014
+    },
+    {
+      "date": "Oct 29",
+      "value": 9975
+    },
+    {
+      "date": "Oct 30",
+      "value": 9799
+    },
+    {
+      "date": "Nov 2",
+      "value": 9752
+    },
+    {
+      "date": "Nov 3",
+      "value": 9781
+    },
+    {
+      "date": "Nov 4",
+      "value": 9942
+    },
+    {
+      "date": "Nov 5",
+      "value": 9504
+    },
+    {
+      "date": "Nov 6",
+      "value": 9534
+    },
+    {
+      "date": "Nov 9",
+      "value": 9759
+    },
+    {
+      "date": "Nov 10",
+      "value": 9723
+    },
+    {
+      "date": "Nov 11",
+      "value": 9852
+    },
+    {
       "date": "Nov 12",
-      "value": 9919
+      "value": 9817
     },
     {
       "date": "Nov 13",
-      "value": 9883
+      "value": 9781
     },
     {
       "date": "Nov 16",
-      "value": 9695
+      "value": 9594
     },
     {
       "date": "Nov 17",
-      "value": 9596
+      "value": 9497
     },
     {
       "date": "Nov 18",
-      "value": 9567
+      "value": 9468
     },
     {
       "date": "Nov 19",
-      "value": 9379
+      "value": 9282
     },
     {
       "date": "Nov 20",
-      "value": 9038
+      "value": 8944
     },
     {
       "date": "Nov 24",
-      "value": 9417
+      "value": 9320
     },
     {
       "date": "Nov 25",
-      "value": 9390
+      "value": 9293
     },
     {
       "date": "Nov 26",
-      "value": 8810
+      "value": 8719
     },
     {
       "date": "Nov 27",
-      "value": 9542
+      "value": 9443
     },
     {
       "date": "Nov 28",
-      "value": 8858
+      "value": 8766
     },
     {
       "date": "Dec 1",
-      "value": 9683
+      "value": 9582
     },
     {
       "date": "Dec 2",
-      "value": 9680
+      "value": 9580
     },
     {
       "date": "Dec 3",
-      "value": 9684
+      "value": 9584
     },
     {
       "date": "Dec 4",
-      "value": 9539
+      "value": 9440
     },
     {
       "date": "Dec 5",
-      "value": 8888
+      "value": 8796
     },
     {
       "date": "Dec 8",
-      "value": 9490
+      "value": 9392
     },
     {
       "date": "Dec 9",
-      "value": 9495
+      "value": 9397
     },
     {
       "date": "Dec 10",
-      "value": 9217
-    },
-    {
-      "date": "Dec 11",
-      "value": 9240
-    },
-    {
-      "date": "Dec 12",
-      "value": 8837
-    },
-    {
-      "date": "Dec 15",
-      "value": 9021
-    },
-    {
-      "date": "Dec 16",
       "value": 9121
     },
     {
+      "date": "Dec 11",
+      "value": 9145
+    },
+    {
+      "date": "Dec 12",
+      "value": 8745
+    },
+    {
+      "date": "Dec 15",
+      "value": 8928
+    },
+    {
+      "date": "Dec 16",
+      "value": 9026
+    },
+    {
       "date": "Dec 17",
-      "value": 9422
+      "value": 9324
     },
     {
       "date": "Dec 18",
-      "value": 9561
+      "value": 9462
     },
     {
       "date": "Dec 19",
-      "value": 8848
+      "value": 8756
     },
     {
       "date": "Dec 21",
-      "value": 9615
+      "value": 9515
     },
     {
       "date": "Dec 22",
-      "value": 9578
+      "value": 9479
     },
     {
       "date": "Dec 23",
-      "value": 9654
+      "value": 9554
     },
     {
       "date": "Dec 24",
-      "value": 9730
+      "value": 9629
+    },
+    {
+      "date": "Dec 26",
+      "value": 8881
     }
   ],
   "benchmark": [
     {
-      "date": "Sep 2",
-      "value": 10000
-    },
-    {
       "date": "Sep 3",
-      "value": 10105
+      "value": 10000
     },
     {
       "date": "Sep 4",
-      "value": 10066
+      "value": 9961
     },
     {
       "date": "Sep 8",
-      "value": 10010
+      "value": 9907
     },
     {
       "date": "Sep 9",
-      "value": 9964
-    },
-    {
-      "date": "Sep 10",
-      "value": 9904
-    },
-    {
-      "date": "Sep 11",
-      "value": 9989
-    },
-    {
-      "date": "Sep 14",
-      "value": 9944
-    },
-    {
-      "date": "Sep 15",
-      "value": 9898
-    },
-    {
-      "date": "Sep 16",
-      "value": 9855
-    },
-    {
-      "date": "Sep 17",
-      "value": 9967
-    },
-    {
-      "date": "Sep 18",
-      "value": 9979
-    },
-    {
-      "date": "Sep 21",
-      "value": 10134
-    },
-    {
-      "date": "Sep 22",
-      "value": 10133
-    },
-    {
-      "date": "Sep 23",
-      "value": 10060
-    },
-    {
-      "date": "Sep 24",
-      "value": 10051
-    },
-    {
-      "date": "Sep 25",
-      "value": 10106
-    },
-    {
-      "date": "Sep 28",
-      "value": 10031
-    },
-    {
-      "date": "Sep 29",
-      "value": 10012
-    },
-    {
-      "date": "Sep 30",
-      "value": 9992
-    },
-    {
-      "date": "Oct 1",
-      "value": 10010
-    },
-    {
-      "date": "Oct 2",
-      "value": 10084
-    },
-    {
-      "date": "Oct 5",
-      "value": 10152
-    },
-    {
-      "date": "Oct 6",
-      "value": 10207
-    },
-    {
-      "date": "Oct 7",
-      "value": 10183
-    },
-    {
-      "date": "Oct 8",
-      "value": 10140
-    },
-    {
-      "date": "Oct 9",
-      "value": 10201
-    },
-    {
-      "date": "Oct 12",
-      "value": 10194
-    },
-    {
-      "date": "Oct 13",
-      "value": 10193
-    },
-    {
-      "date": "Oct 14",
-      "value": 10083
-    },
-    {
-      "date": "Oct 15",
-      "value": 10112
-    },
-    {
-      "date": "Oct 16",
-      "value": 10000
-    },
-    {
-      "date": "Oct 19",
-      "value": 10042
-    },
-    {
-      "date": "Oct 20",
-      "value": 10076
-    },
-    {
-      "date": "Oct 21",
-      "value": 10129
-    },
-    {
-      "date": "Oct 22",
-      "value": 10009
-    },
-    {
-      "date": "Oct 23",
-      "value": 9957
-    },
-    {
-      "date": "Oct 26",
-      "value": 10028
-    },
-    {
-      "date": "Oct 27",
-      "value": 10084
-    },
-    {
-      "date": "Oct 28",
-      "value": 10119
-    },
-    {
-      "date": "Oct 29",
-      "value": 10080
-    },
-    {
-      "date": "Oct 30",
-      "value": 9901
-    },
-    {
-      "date": "Nov 2",
-      "value": 9854
-    },
-    {
-      "date": "Nov 3",
-      "value": 9883
-    },
-    {
-      "date": "Nov 4",
-      "value": 10046
-    },
-    {
-      "date": "Nov 5",
-      "value": 9603
-    },
-    {
-      "date": "Nov 6",
-      "value": 9633
-    },
-    {
-      "date": "Nov 9",
       "value": 9861
     },
     {
-      "date": "Nov 10",
-      "value": 9825
+      "date": "Sep 10",
+      "value": 9802
     },
     {
-      "date": "Nov 11",
+      "date": "Sep 11",
+      "value": 9885
+    },
+    {
+      "date": "Sep 14",
+      "value": 9841
+    },
+    {
+      "date": "Sep 15",
+      "value": 9796
+    },
+    {
+      "date": "Sep 16",
+      "value": 9753
+    },
+    {
+      "date": "Sep 17",
+      "value": 9863
+    },
+    {
+      "date": "Sep 18",
+      "value": 9876
+    },
+    {
+      "date": "Sep 21",
+      "value": 10029
+    },
+    {
+      "date": "Sep 22",
+      "value": 10028
+    },
+    {
+      "date": "Sep 23",
       "value": 9955
     },
     {
+      "date": "Sep 24",
+      "value": 9947
+    },
+    {
+      "date": "Sep 25",
+      "value": 10001
+    },
+    {
+      "date": "Sep 28",
+      "value": 9927
+    },
+    {
+      "date": "Sep 29",
+      "value": 9909
+    },
+    {
+      "date": "Sep 30",
+      "value": 9888
+    },
+    {
+      "date": "Oct 1",
+      "value": 9906
+    },
+    {
+      "date": "Oct 2",
+      "value": 9979
+    },
+    {
+      "date": "Oct 5",
+      "value": 10046
+    },
+    {
+      "date": "Oct 6",
+      "value": 10102
+    },
+    {
+      "date": "Oct 7",
+      "value": 10077
+    },
+    {
+      "date": "Oct 8",
+      "value": 10035
+    },
+    {
+      "date": "Oct 9",
+      "value": 10095
+    },
+    {
+      "date": "Oct 12",
+      "value": 10089
+    },
+    {
+      "date": "Oct 13",
+      "value": 10088
+    },
+    {
+      "date": "Oct 14",
+      "value": 9979
+    },
+    {
+      "date": "Oct 15",
+      "value": 10007
+    },
+    {
+      "date": "Oct 16",
+      "value": 9896
+    },
+    {
+      "date": "Oct 19",
+      "value": 9938
+    },
+    {
+      "date": "Oct 20",
+      "value": 9971
+    },
+    {
+      "date": "Oct 21",
+      "value": 10024
+    },
+    {
+      "date": "Oct 22",
+      "value": 9905
+    },
+    {
+      "date": "Oct 23",
+      "value": 9854
+    },
+    {
+      "date": "Oct 26",
+      "value": 9924
+    },
+    {
+      "date": "Oct 27",
+      "value": 9979
+    },
+    {
+      "date": "Oct 28",
+      "value": 10014
+    },
+    {
+      "date": "Oct 29",
+      "value": 9975
+    },
+    {
+      "date": "Oct 30",
+      "value": 9799
+    },
+    {
+      "date": "Nov 2",
+      "value": 9752
+    },
+    {
+      "date": "Nov 3",
+      "value": 9781
+    },
+    {
+      "date": "Nov 4",
+      "value": 9942
+    },
+    {
+      "date": "Nov 5",
+      "value": 9504
+    },
+    {
+      "date": "Nov 6",
+      "value": 9534
+    },
+    {
+      "date": "Nov 9",
+      "value": 9759
+    },
+    {
+      "date": "Nov 10",
+      "value": 9723
+    },
+    {
+      "date": "Nov 11",
+      "value": 9852
+    },
+    {
       "date": "Nov 12",
-      "value": 9919
+      "value": 9817
     },
     {
       "date": "Nov 13",
-      "value": 9883
+      "value": 9781
     },
     {
       "date": "Nov 16",
-      "value": 9695
+      "value": 9594
     },
     {
       "date": "Nov 17",
-      "value": 9596
+      "value": 9497
     },
     {
       "date": "Nov 18",
-      "value": 9567
+      "value": 9468
     },
     {
       "date": "Nov 19",
-      "value": 9379
+      "value": 9282
     },
     {
       "date": "Nov 20",
-      "value": 9038
+      "value": 8944
     },
     {
       "date": "Nov 24",
-      "value": 9417
+      "value": 9320
     },
     {
       "date": "Nov 25",
-      "value": 9390
+      "value": 9293
     },
     {
       "date": "Nov 26",
-      "value": 8810
+      "value": 8719
     },
     {
       "date": "Nov 27",
-      "value": 9542
+      "value": 9443
     },
     {
       "date": "Nov 28",
-      "value": 8858
+      "value": 8766
     },
     {
       "date": "Dec 1",
-      "value": 9683
+      "value": 9582
     },
     {
       "date": "Dec 2",
-      "value": 9680
+      "value": 9580
     },
     {
       "date": "Dec 3",
-      "value": 9684
+      "value": 9584
     },
     {
       "date": "Dec 4",
-      "value": 9539
+      "value": 9440
     },
     {
       "date": "Dec 5",
-      "value": 8888
+      "value": 8796
     },
     {
       "date": "Dec 8",
-      "value": 9490
+      "value": 9392
     },
     {
       "date": "Dec 9",
-      "value": 9495
+      "value": 9397
     },
     {
       "date": "Dec 10",
-      "value": 9217
-    },
-    {
-      "date": "Dec 11",
-      "value": 9240
-    },
-    {
-      "date": "Dec 12",
-      "value": 8837
-    },
-    {
-      "date": "Dec 15",
-      "value": 9021
-    },
-    {
-      "date": "Dec 16",
       "value": 9121
     },
     {
+      "date": "Dec 11",
+      "value": 9145
+    },
+    {
+      "date": "Dec 12",
+      "value": 8745
+    },
+    {
+      "date": "Dec 15",
+      "value": 8928
+    },
+    {
+      "date": "Dec 16",
+      "value": 9026
+    },
+    {
       "date": "Dec 17",
-      "value": 9422
+      "value": 9324
     },
     {
       "date": "Dec 18",
-      "value": 9561
+      "value": 9462
     },
     {
       "date": "Dec 19",
-      "value": 8848
+      "value": 8756
     },
     {
       "date": "Dec 21",
-      "value": 9615
+      "value": 9515
     },
     {
       "date": "Dec 22",
-      "value": 9578
+      "value": 9479
     },
     {
       "date": "Dec 23",
-      "value": 9654
+      "value": 9554
     },
     {
       "date": "Dec 24",
-      "value": 9730
+      "value": 9629
+    },
+    {
+      "date": "Dec 26",
+      "value": 8881
     }
   ],
   "holdings": [
@@ -1106,7 +1106,7 @@
       "pnl_pct": 1.8,
       "eps_growth": 18.8,
       "revenue_growth": 9.6,
-      "forward_pe": 18.1,
+      "forward_pe": 18.0,
       "volatility_30d": 0.1986,
       "entry_date": "2026-12-17",
       "ma_50d": 183.43,
