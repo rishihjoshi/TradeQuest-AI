@@ -1,26 +1,15 @@
 {
-  "timestamp": "2026-12-26T01:28:59Z",
-  "mode": "post_close",
-  "orders_placed": [
-    {
-      "action": "BUY",
-      "symbol": "LNG",
-      "qty": 2.785251,
-      "status": "submitted"
-    },
-    {
-      "action": "BUY",
-      "symbol": "GRMN",
-      "qty": 0.722274,
-      "status": "submitted"
-    }
-  ],
+  "timestamp": "2026-12-28T23:30:29Z",
+  "mode": "market_open",
+  "orders_placed": [],
   "orders_skipped": [],
   "errors": [],
-  "cash_pct_after": 16.74,
+  "cash_pct_after": -18.49,
   "long_only_breach": false,
-  "invariant_breaches": [],
-  "breach_streak": 0,
+  "invariant_breaches": [
+    "LNG: position $2,625.86 exceeds 2x the 10% cap (28.5% of book)"
+  ],
+  "breach_streak": 1,
   "trading_halted": false,
   "dry_run": false
 }
