@@ -1,15 +1,18 @@
 {
-  "timestamp": "2026-12-29T03:54:28Z",
-  "mode": "post_close",
+  "timestamp": "2026-12-29T20:56:59Z",
+  "mode": "market_open",
   "orders_placed": [],
-  "orders_skipped": [],
-  "errors": [],
-  "cash_pct_after": -18.53,
-  "long_only_breach": false,
-  "invariant_breaches": [
-    "LNG: position $2,617.79 exceeds 2x the 10% cap (28.5% of book)"
+  "orders_skipped": [
+    {
+      "symbol": "CDW",
+      "reason": "blocked by agent approval or risk gate"
+    }
   ],
-  "breach_streak": 3,
-  "trading_halted": true,
+  "errors": [],
+  "cash_pct_after": 8.87,
+  "long_only_breach": false,
+  "invariant_breaches": [],
+  "breach_streak": 0,
+  "trading_halted": false,
   "dry_run": false
 }
