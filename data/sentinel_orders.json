@@ -1,5 +1,12 @@
 {
-  "timestamp": "2026-12-25T23:07:46Z",
-  "sells": [],
-  "count": 0
+  "timestamp": "2026-12-29T02:02:03Z",
+  "sells": [
+    {
+      "symbol": "LNG",
+      "shares": 8,
+      "rule": "concentration",
+      "reason": "Position weight 28.5% exceeds 2\u00d7 MAX_POSITION_PCT (20%). Forced exit \u2014 sentinel Rule 1."
+    }
+  ],
+  "count": 1
 }
