@@ -1,14 +1,7 @@
 {
-  "timestamp": "2026-12-29T02:02:05Z",
+  "timestamp": "2026-12-29T03:54:28Z",
   "mode": "post_close",
-  "orders_placed": [
-    {
-      "action": "SELL",
-      "symbol": "LNG",
-      "qty": 8.0,
-      "status": "submitted"
-    }
-  ],
+  "orders_placed": [],
   "orders_skipped": [],
   "errors": [],
   "cash_pct_after": -18.53,
@@ -16,7 +9,7 @@
   "invariant_breaches": [
     "LNG: position $2,617.79 exceeds 2x the 10% cap (28.5% of book)"
   ],
-  "breach_streak": 2,
-  "trading_halted": false,
+  "breach_streak": 3,
+  "trading_halted": true,
   "dry_run": false
 }
