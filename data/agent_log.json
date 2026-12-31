@@ -1,7 +1,113 @@
 {
-  "last_run": "2026-12-30T20:24:14Z",
-  "last_type": "day_start",
+  "last_run": "2026-12-31T01:51:05Z",
+  "last_type": "day_end",
   "runs": [
+    {
+      "id": "RUN-20261231-0151",
+      "timestamp": "2026-12-31T01:51:05Z",
+      "type": "day_end",
+      "model": "claude-sonnet-4-6",
+      "assessment": "Portfolio is in bear regime (95% confidence) with VIX at 26.1, breadth at 38% (below 40% bear threshold), and negative MA200 trend. The book sits at 81% long exposure vs a 50% equity target for bear regime \u2014 significantly over-exposed. Key structural issues persist: ALLE is a small residue (0.73 shares) below its 50-day MA with momentum_rank=0 and has been flagged Tier 1 SELL across 5+ runs; NTAP has sector=Unknown, null MA, momentum_rank=0 representing a data-integrity problem on a profitable position; DGX is approaching the 20% hard cap at 19.3% weight. GRMN and PSX BUYs from this morning's market-open are pending fill and should not be re-issued.",
+      "regime": "bear",
+      "regime_confidence": 0.95,
+      "flags": [
+        "ALLE: URGENT \u2014 Tier 1 SELL unresolved across 6+ consecutive runs; residue of 0.730642 shares; price $182.42 below 50-day MA $184.50 (Rule A trend break, day 3+); momentum_rank=0 (data gap \u2014 not itself a sell reason but structural Rule A applies); entry 2026-12-17; unrealized PnL +$2.12 (+1.62%) \u2014 position is at a small gain but Rule A (structural) overrides hold gate; re-issuing next_open",
+        "NTAP: sector=Unknown, ma_50d=null, momentum_rank=0 \u2014 data integrity failure; position profitable (+$43.67, +4.75%, entry 2026-12-18); cannot apply Rule A without MA data; WATCH only per Directive 10 (missing data is not a sell signal for a profitable position)",
+        "DGX: weight 19.30% approaching 20% hard cap (Rule C threshold); momentum_rank=10 at boundary of top-30% (rank \u226415 passes hysteresis); above MA $259.60; profitable +$4.05 (+0.23%, entry 2026-12-04); flag for TRIM at next quarterly (January rebalance)",
+        "AMGN: weight 10.53% slightly over 10% position cap; volatility_30d=28.19% elevated; at a loss (-$11.17, -1.13%, entry 2026-10-26); above MA $463.62; momentum_rank=8 within top-30% hysteresis (rank \u226415); no structural sell trigger today",
+        "GRMN: BUY order placed at market open today (0.892273 shares) \u2014 pending fill; momentum_rank=11 at hysteresis boundary (\u226415 passes); above MA $282.83; do NOT re-issue",
+        "PSX: BUY order placed at market open today (1.041075 shares) \u2014 pending fill; not yet in portfolio holdings; do NOT re-issue",
+        "LNG: small residue position (0.358353 shares, weight 1.23%); above MA $305.46; momentum_rank=6; profitable +$1.01; entry 2026-12-28 \u2014 position too small to occupy a full slot but structural rules pass",
+        "PORTFOLIO: Long exposure 81% vs 50% bear-regime target \u2014 significantly over-exposed; cash 19% vs 50% target; rebalancing toward cash target is appropriate at January quarterly rebalance"
+      ],
+      "decisions": [
+        {
+          "action": "SELL",
+          "symbol": "ALLE",
+          "reason": "Rule A structural trigger: price $182.42 below 50-day MA $184.50 for \u22653 consecutive days. Residue of 0.730642 shares. Unrealized PnL +$2.12 (+1.62%), entry 2026-12-17. Rule A is structural and overrides the hold gate \u2014 this is NOT a momentum-decay-only exit. Tier 1 SELL. URGENT \u2014 flagged across 6+ consecutive runs without execution; re-issuing next_open. Sell full 0.730642 shares.",
+          "rule_triggered": "trend_break",
+          "sell_tier": "tier1",
+          "urgency": "next_open"
+        },
+        {
+          "action": "WATCH",
+          "symbol": "NTAP",
+          "reason": "Data integrity failure: sector=Unknown, ma_50d=null, momentum_rank=0. Per Directive 10, missing data is not a sell signal. Position is profitable: unrealized PnL +$43.67 (+4.75%), entry 2026-12-18. Cannot evaluate Rule A without MA data. Cannot evaluate momentum decay without rank. Hold under WATCH until data resolves. Volatility_30d=64.57% is extreme \u2014 flag for January quarterly review.",
+          "rule_triggered": "null",
+          "sell_tier": "null",
+          "urgency": "next_rebalance"
+        },
+        {
+          "action": "HOLD",
+          "symbol": "AMGN",
+          "reason": "Above 50-day MA $463.62 (price $473.06). Momentum_rank=8, within hysteresis bound (\u226415). EPS growth 19.4%, revenue growth 8.5% \u2014 quality filters pass. At a loss: unrealized PnL -$11.17 (-1.13%), entry 2026-10-26. Rule E momentum decay not confirmed \u22655 days at rank>15. No structural rule triggered. Weight 10.53% slightly over 10% cap \u2014 monitor but no trim action today. HOLD.",
+          "rule_triggered": "null",
+          "sell_tier": "null",
+          "urgency": "next_rebalance"
+        },
+        {
+          "action": "HOLD",
+          "symbol": "CBOE",
+          "reason": "Above 50-day MA $357.51 (price $382.36). Momentum_rank=5, top-30% comfortably. Strong quality: EPS growth 43.2%, revenue growth 19.0%. Profitable: unrealized PnL +$26.88 (+2.74%), entry 2026-12-12. All structural rules pass. HOLD.",
+          "rule_triggered": "null",
+          "sell_tier": "null",
+          "urgency": "next_rebalance"
+        },
+        {
+          "action": "HOLD",
+          "symbol": "CPAY",
+          "reason": "Above 50-day MA $442.34 (price $465.71). Momentum_rank=7, within top-30%. Strong quality: EPS growth 44.8%, revenue growth 17.9%. At a small loss: unrealized PnL -$0.95 (-0.10%), entry 2026-12-22. Rule E: rank=7 is within top-30% \u2014 no momentum decay. No structural rule triggered. HOLD.",
+          "rule_triggered": "null",
+          "sell_tier": "null",
+          "urgency": "next_rebalance"
+        },
+        {
+          "action": "HOLD",
+          "symbol": "DGX",
+          "reason": "Above 50-day MA $259.60 (price $273.63). Momentum_rank=10, within hysteresis bound (\u226415). Quality: EPS growth 28.7%, revenue growth 10.0%. Profitable: unrealized PnL +$4.05 (+0.23%), entry 2026-12-04. Rule C: weight 19.30% approaching 20% hard cap \u2014 flag for trim at January quarterly rebalance. No immediate structural sell trigger today. HOLD with Rule C flag.",
+          "rule_triggered": "null",
+          "sell_tier": "null",
+          "urgency": "next_rebalance"
+        },
+        {
+          "action": "HOLD",
+          "symbol": "GRMN",
+          "reason": "Above 50-day MA $282.83 (price $287.82). Momentum_rank=11, within hysteresis bound (\u226415). Quality: EPS growth 34.6%, revenue growth 12.2%. Profitable: unrealized PnL +$6.77 (+1.10%), entry 2026-12-28. BUY order of 0.892273 shares placed at market open today \u2014 pending fill, do not re-issue. No structural rule triggered. HOLD.",
+          "rule_triggered": "null",
+          "sell_tier": "null",
+          "urgency": "next_rebalance"
+        },
+        {
+          "action": "HOLD",
+          "symbol": "LNG",
+          "reason": "Above 50-day MA $305.46 (price $317.09). Momentum_rank=6, top-30% comfortably. Strong quality: EPS growth 18.9%, revenue growth 39.9%. Profitable: unrealized PnL +$1.01 (+0.90%), entry 2026-12-28. Small residue position (0.358353 shares, weight 1.23%) \u2014 below SLOT_MATERIAL_PCT threshold but structural rules pass. HOLD; will be evaluated for top-up at January quarterly.",
+          "rule_triggered": "null",
+          "sell_tier": "null",
+          "urgency": "next_rebalance"
+        },
+        {
+          "action": "HOLD",
+          "symbol": "SN",
+          "reason": "Above 50-day MA $228.85 (price $244.33). Momentum_rank=1, strongest in portfolio. Quality excellent: EPS growth 79.7%, revenue growth 21.2%. At a loss: unrealized PnL -$14.73 (-1.54%), entry 2026-12-12. Rule E: rank=1 \u2014 no momentum decay whatsoever. Volatility_30d=47.54% is elevated but below 90th percentile (risk filter passes). HOLD \u2014 top-ranked name in the book.",
+          "rule_triggered": "null",
+          "sell_tier": "null",
+          "urgency": "next_rebalance"
+        }
+      ],
+      "cash_action": "increase",
+      "cash_rationale": "Bear regime targets 50% cash; current deployable cash is only 19%. Long exposure at 81% is significantly above the 50% equity target. ALLE SELL (small residue, ~$133) adds minimal cash. The primary path to the 50% cash target is the January quarterly rebalance (Jan 1 is next_rebalance per portfolio meta), where the book should be right-sized: DGX trim (Rule C approaching hard cap), NTAP exit if data remains null (structural data-integrity grounds at quarterly), and overall sizing reduction toward 5-6 positions at equal weight to reach ~50% invested. No new BUYs today (December is non-quarterly); maintain existing pending fills for GRMN and PSX from this morning.",
+      "summary": "DAY END 2026-12-31: Issuing Tier 1 SELL on ALLE (Rule A trend break, 6th flag, residue 0.730642 shares); WATCH on NTAP (data integrity, profitable +4.75%); DGX flagged Rule C (19.3% weight approaching 20% cap); all other holdings HOLD; January quarterly rebalance critical to reduce 81% long exposure toward 50% bear-regime target.",
+      "usage": {
+        "input_tokens": 14917,
+        "output_tokens": 2942,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 6683
+      },
+      "sell_tier_summary": {
+        "tier1_execute": 1,
+        "tier2_deferred": 0
+      }
+    },
     {
       "id": "RUN-20261230-2024",
       "timestamp": "2026-12-30T20:24:14Z",
@@ -9602,138 +9708,6 @@
         "output_tokens": 3225,
         "cache_read_tokens": 0,
         "cache_write_tokens": 6683
-      }
-    },
-    {
-      "id": "RUN-20261028-1900",
-      "timestamp": "2026-10-28T19:00:41Z",
-      "type": "day_start",
-      "model": "claude-sonnet-4-6",
-      "assessment": "Portfolio is in bear regime with 91% long exposure against a 50% equity target \u2014 significantly over-exposed. VLO has an active Tier 1 SELL (Rule A, price $386 below MA50 $394.11) issued yesterday but the order was blocked by approval gate; it must be re-issued. NUE continues to show data-integrity failure (sector=Unknown, ma_50d=null, momentum_rank=0) for 4+ consecutive runs but is profitable so cannot be sold on missing data alone. NTAP is over the 10% position cap at 12.54% weight and needs monitoring for Rule C trim at next rebalance.",
-      "regime": "bear",
-      "regime_confidence": 0.95,
-      "flags": [
-        "VLO: Rule A ACTIVE \u2014 price $386.00 below 50-day MA $394.11 (status=below_ma); Tier 1 SELL flagged yesterday was blocked by approval gate \u2014 this is now a persistent unexecuted Tier 1 flag (2nd run unresolved); re-issue next_open; unrealized PnL +$100.71 (entry 2026-08-18) \u2014 profitable but Rule A is a structural exit, not momentum decay",
-        "NUE: Data-integrity breach persists (sector=Unknown, ma_50d=null, momentum_rank=0) \u2014 flagged 4+ consecutive runs; per Directive 10 missing data is NOT a sell signal; position is profitable (+$34.44, 3.63%); HOLD until data resolves or a structural rule fires",
-        "NTAP: Weight 12.54% exceeds MAX_POSITION_PCT 10% (Rule C) \u2014 profitable +$102.35 (8.91%, entry 2026-10-05); flag for trim at next quarterly rebalance (2027-01-01); no immediate action required at day_start",
-        "Energy sector: APA (10.2%) + PSX (5.9%) + VLO (10.6%) + MPC (2.2%) = 28.9% \u2014 approaching 30% sector cap; if VLO SELL executes today, Energy drops to ~18.3%, resolving imminently",
-        "Healthcare sector: AMGN (9.1%) + HUM (10.1%) + LLY (7.5%) + WST (3.5%) = 30.2% \u2014 marginally breaching 30% cap; monitor; WST at momentum_rank 12 (outside top 10) is the marginal name",
-        "EXPD: Residual position 0.822683 shares ($164.24, 1.6% weight) \u2014 anomalous tiny holding, well below SLOT_MATERIAL_PCT threshold; profitable +$1.82; no structural exit rule triggered; flag for cleanup at next quarterly",
-        "WST: momentum_rank 12 (outside top 10, approaching hysteresis threshold of 15); profitable +$25.27 (7.73%, entry 2026-10-09); held 19 days \u2014 above MIN_HOLD_DAYS; WATCH only per Rule E for profitable positions; a partial SELL was executed yesterday reducing size",
-        "MPC: New position (entry 2026-10-27, 1 day held); below MIN_HOLD_DAYS (10); weight only 2.2% \u2014 underfilled slot; above MA50 ($433.99 vs $411.60); no structural issue but very small size",
-        "Portfolio long exposure 91% vs bear regime target of 50% \u2014 significantly over-exposed; cash 9% vs 50% target; regime shift to bear is driving a structural mismatch that should be addressed at next rebalance"
-      ],
-      "decisions": [
-        {
-          "action": "WATCH",
-          "symbol": "VLO",
-          "reason": "[day_start flag-only] Rule A \u2014 price $386.00 below 50-day MA $394.11 (status=below_ma); Tier 1 structural exit; unrealized PnL +$100.71 (+10.55%), entry 2026-08-18; profitable position but Rule A is structural and overrides the hold-winners principle; this is the 2nd consecutive run unresolved \u2014 re-issuing next_open per persistent flag protocol",
-          "rule_triggered": "trend_break",
-          "sell_tier": "null",
-          "urgency": "next_rebalance",
-          "_original_action": "SELL"
-        },
-        {
-          "action": "WATCH",
-          "symbol": "NUE",
-          "reason": "Data-integrity breach persists (sector=Unknown, ma_50d=null, momentum_rank=0) for 4+ consecutive runs; per Directive 10 and strategy \u00a73 missing data is NOT a sell signal; position profitable +$34.44 (+3.63%), entry 2026-10-19; holding until data resolves or a structural rule fires; no action at day_start",
-          "rule_triggered": "null",
-          "sell_tier": "null",
-          "urgency": "next_rebalance"
-        },
-        {
-          "action": "WATCH",
-          "symbol": "WST",
-          "reason": "momentum_rank 12 \u2014 outside top 10 but below hysteresis exit threshold of 15 (EXIT_RANK_MULTIPLE=1.5 \u00d7 TARGET_N=10); profitable +$25.27 (+7.73%), entry 2026-10-09; held 19 days (above MIN_HOLD_DAYS); Rule E: gain position with momentum decay \u2192 WATCH only, not a sell; monitor for rank deterioration toward 15",
-          "rule_triggered": "momentum_decay",
-          "sell_tier": "tier2",
-          "urgency": "next_rebalance"
-        },
-        {
-          "action": "WATCH",
-          "symbol": "NTAP",
-          "reason": "Weight 12.54% exceeds MAX_POSITION_PCT 10% (Rule C flag); profitable +$102.35 (+8.91%), entry 2026-10-05; Rule C calls for TRIM to 15% at next quarterly \u2014 already below 15% so no urgent trim; flag maintained for next rebalance (2027-01-01); day_start flag only",
-          "rule_triggered": "profit_take",
-          "sell_tier": "null",
-          "urgency": "next_rebalance"
-        },
-        {
-          "action": "HOLD",
-          "symbol": "AMGN",
-          "reason": "Rank 7, above MA50 ($450.26 vs $417.85), profitable +$16.15 (+1.82%), entry 2026-10-26; all structural rules pass; no action",
-          "rule_triggered": "null",
-          "sell_tier": "null",
-          "urgency": "next_rebalance"
-        },
-        {
-          "action": "HOLD",
-          "symbol": "APA",
-          "reason": "Rank 10, above MA50 ($50.46 vs $44.86), profitable +$48.94 (+5.08%), entry 2026-10-13; all structural rules pass",
-          "rule_triggered": "null",
-          "sell_tier": "null",
-          "urgency": "next_rebalance"
-        },
-        {
-          "action": "HOLD",
-          "symbol": "EXPD",
-          "reason": "Rank 4, above MA50 ($199.64 vs $190.81), profitable +$1.82 (+1.12%), entry 2026-10-09; residual position 0.822683 shares \u2014 anomalous but no structural exit rule triggered; hold for cleanup at next quarterly",
-          "rule_triggered": "null",
-          "sell_tier": "null",
-          "urgency": "next_rebalance"
-        },
-        {
-          "action": "HOLD",
-          "symbol": "FFIV",
-          "reason": "Rank 5, above MA50 ($447.00 vs $429.09), at a small loss -$12.84 (-1.62%), entry 2026-10-20; held 8 days \u2014 below MIN_HOLD_DAYS (10); no structural rule triggered; rank well within top 30%; hold",
-          "rule_triggered": "null",
-          "sell_tier": "null",
-          "urgency": "next_rebalance"
-        },
-        {
-          "action": "HOLD",
-          "symbol": "HUM",
-          "reason": "Rank 8, above MA50 ($414.85 vs $398.35), at a loss -$17.56 (-1.71%), entry 2026-10-05; held 23 days; rank 8 within top 30%; no structural rule triggered; high volatility (0.4791) noted but below 90th percentile threshold; hold",
-          "rule_triggered": "null",
-          "sell_tier": "null",
-          "urgency": "next_rebalance"
-        },
-        {
-          "action": "HOLD",
-          "symbol": "LLY",
-          "reason": "Rank 6, above MA50 ($1283.49 vs $1188.58), profitable +$10.25 (+1.39%), entry 2026-10-13; all structural rules pass; hold",
-          "rule_triggered": "null",
-          "sell_tier": "null",
-          "urgency": "next_rebalance"
-        },
-        {
-          "action": "HOLD",
-          "symbol": "MPC",
-          "reason": "Rank 2, above MA50 ($433.99 vs $411.60), small loss -$2.61 (-1.15%), entry 2026-10-27; held 1 day \u2014 well below MIN_HOLD_DAYS; BUY order placed at market open yesterday; no structural rule triggered; hold",
-          "rule_triggered": "null",
-          "sell_tier": "null",
-          "urgency": "next_rebalance"
-        },
-        {
-          "action": "HOLD",
-          "symbol": "PSX",
-          "reason": "Rank 3, above MA50 ($271.62 vs $263.60), profitable +$62.75 (+11.92%), entry 2026-08-18; all structural rules pass; Energy sector approaching cap but VLO SELL will resolve imminently",
-          "rule_triggered": "null",
-          "sell_tier": "null",
-          "urgency": "next_rebalance"
-        }
-      ],
-      "cash_action": "increase",
-      "cash_rationale": "Bear regime targets 50% cash but current cash is only 9%; executing VLO Tier 1 SELL will add approximately $1,055 (10.6% of portfolio), bringing cash to ~19.6% \u2014 still well below the 50% bear-regime target; full rebalancing to bear-regime cash levels must wait for next quarterly (2027-01-01) as this is a non-quarterly month and new discretionary sells on profitable positions require quarterly timing; VLO proceeds will partially close the gap",
-      "summary": "Day-start 2026-10-29: re-issuing VLO Tier 1 SELL (Rule A, price $386 vs MA50 $394.11, persistent 2nd run) as the sole actionable flag; NUE data-integrity and NTAP Rule C watched; bear regime cash shortfall (9% vs 50% target) to be partially addressed by VLO proceeds pending next quarterly rebalance",
-      "usage": {
-        "input_tokens": 14134,
-        "output_tokens": 2807,
-        "cache_read_tokens": 0,
-        "cache_write_tokens": 6683
-      },
-      "sell_tier_summary": {
-        "tier1_execute": 0,
-        "tier2_deferred": 1
       }
     }
   ]
