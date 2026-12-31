@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-28T23:27:36Z",
+  "generated_at": "2026-12-31T20:40:05Z",
   "article_count": 30,
   "articles": [
+    {
+      "id": "152273298",
+      "headline": "Leerink Partners Adjusts Price Target on Quest Diagnostics to $305 From $265",
+      "summary": "Leerink Partners has revised its price target for Quest Diagnostics Incorporated, increasing it from $265 to $305.",
+      "url": "https://www.marketscreener.com/news/leerink-partners-adjusts-price-target-on-quest-diagnostics-to-305-from-265-ce7959d8d088f722",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "DGX"
+      ],
+      "created_at": "2026-12-30T19:02:26Z",
+      "sentiment": "bull",
+      "confidence": 0.95,
+      "reason": "Price target raised 15% indicating improved outlook and positive analyst sentiment on Quest Diagnostics."
+    },
+    {
+      "id": "152272813",
+      "headline": "Cboe Global Markets Wins Legal Challenge Against CFTC Over Single-Stock Perpetual Contracts",
+      "summary": "A U.S. District Court judge ruled to suspend the CFTC's approval of single-stock perpetual contracts, marking a victory for Cboe and other traditional financial exchanges.",
+      "url": "https://www.manilatimes.net/2026/12/31/business/foreign-business/us-judge-blocks-kalshi-coinbase-stock-perpetuals/2499212",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "CBOE"
+      ],
+      "created_at": "2026-12-30T19:01:55Z",
+      "sentiment": "bull",
+      "confidence": 0.95,
+      "reason": "Court victory suspends CFTC approval, removing regulatory barrier for Cboe's business expansion."
+    },
     {
       "id": "150903205",
       "headline": "Levi & Korsinsky Announces Investigation into SharkNinja, Inc.",
@@ -15,7 +45,22 @@
       "created_at": "2026-12-24T14:31:55Z",
       "sentiment": "bear",
       "confidence": 0.95,
-      "reason": "Securities law investigation signals potential legal and financial risks for SharkNinja investors."
+      "reason": "Securities law investigation creates legal risk and negative investor perception for SharkNinja."
+    },
+    {
+      "id": "150218303",
+      "headline": "Citi Maintains Buy Rating on Cheniere Energy, Adjusts Price Target",
+      "summary": "Citi has reaffirmed its Buy rating on Cheniere Energy while revising its price target for the company's stock.",
+      "url": "https://www.moomoo.com/stock/LNG-US?chain_id=Name1K9-3FXPhg.1lin3cg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FPBF-US%22%7D",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "LNG"
+      ],
+      "created_at": "2026-12-23T14:32:25Z",
+      "sentiment": "bull",
+      "confidence": 0.85,
+      "reason": "Maintained Buy rating with price target adjustment signals continued analyst confidence in LNG growth prospects."
     },
     {
       "id": "150145436",
@@ -30,7 +75,7 @@
       "created_at": "2026-12-23T12:31:48Z",
       "sentiment": "bear",
       "confidence": 0.85,
-      "reason": "Price target reduced by $25, indicating analyst downgrade of near-term valuation expectations."
+      "reason": "Price target reduced from $290 to $265, representing a ~8.6% downward adjustment."
     },
     {
       "id": "149948336",
@@ -45,7 +90,37 @@
       "created_at": "2026-12-22T23:01:55Z",
       "sentiment": "bear",
       "confidence": 0.95,
-      "reason": "FDA safety investigation into SharkNinja products poses significant regulatory and reputational risks."
+      "reason": "FDA safety investigation into SharkNinja products poses regulatory and reputational risks."
+    },
+    {
+      "id": "149465221",
+      "headline": "Cheniere Energy, Inc. Added to S&P 500 Index",
+      "summary": "Cheniere Energy, Inc. has been added to the S&P 500 index, marking a significant milestone for the company.",
+      "url": "https://www.prnewswire.com/apac/news-releases/cheniere-energy-shares-gain-nearly-3-in-sp-500-debut-nyse-content-update-302973670.html",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "LNG"
+      ],
+      "created_at": "2026-12-22T14:31:46Z",
+      "sentiment": "bull",
+      "confidence": 0.95,
+      "reason": "S&P 500 inclusion is a major milestone indicating institutional recognition and increased liquidity."
+    },
+    {
+      "id": "148846279",
+      "headline": "Cheniere Energy to Ring the Opening Bell at the New York Stock Exchange",
+      "summary": "Cheniere Energy, Inc. is scheduled to ring the opening bell at the New York Stock Exchange on December 21, 2026.",
+      "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "LNG"
+      ],
+      "created_at": "2026-12-21T14:32:07Z",
+      "sentiment": "neutral",
+      "confidence": 0.95,
+      "reason": "Event announcement has no material impact on company operations or financial performance."
     },
     {
       "id": "148845687",
@@ -74,8 +149,8 @@
       ],
       "created_at": "2026-12-21T12:32:54Z",
       "sentiment": "neutral",
-      "confidence": 0.85,
-      "reason": "Executive appointment is routine corporate news without clear positive or negative implications."
+      "confidence": 0.95,
+      "reason": "Executive appointment is routine corporate governance with no material impact on operations or financials."
     },
     {
       "id": "147956963",
@@ -90,7 +165,7 @@
       "created_at": "2026-12-18T21:32:18Z",
       "sentiment": "bull",
       "confidence": 0.95,
-      "reason": "Outperform rating maintained with high price target; strong pipeline and promising weight-loss drug candidate support positive outlook."
+      "reason": "Outperform rating and $520 price target reaffirmed; pipeline strength and MariTide potential highlight growth prospects."
     },
     {
       "id": "147574808",
@@ -105,7 +180,7 @@
       "created_at": "2026-12-18T16:02:08Z",
       "sentiment": "bull",
       "confidence": 0.95,
-      "reason": "Price target increase of $20 with maintained Buy rating signals analyst confidence in Amgen's upside potential."
+      "reason": "Price target increase and maintained Buy rating signal analyst confidence in Amgen's upside potential."
     },
     {
       "id": "147490889",
@@ -123,6 +198,21 @@
       "reason": "Price target raised by $15, indicating analyst confidence in upside potential"
     },
     {
+      "id": "147402889",
+      "headline": "Garmin Insider Sold Shares Worth $1,449,902",
+      "summary": "A Garmin insider has sold company shares valued at approximately $1.45 million, according to a recent SEC filing.",
+      "url": "https://www.marketscreener.com/news/garmin-insider-sold-shares-worth-1-449-902-according-to-a-recent-sec-filing-ce7850ddd18ef421",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "GRMN"
+      ],
+      "created_at": "2026-12-18T11:32:24Z",
+      "sentiment": "neutral",
+      "confidence": 0.95,
+      "reason": "Insider share sales are routine transactions without inherent bullish or bearish implications."
+    },
+    {
       "id": "147215953",
       "headline": "Cboe Global Markets Announces Date for Fourth-Quarter 2026 Earnings Release",
       "summary": "Cboe Global Markets, Inc. has scheduled the release of its financial results for the fourth quarter of 2026.",
@@ -135,7 +225,7 @@
       "created_at": "2026-12-17T23:01:47Z",
       "sentiment": "neutral",
       "confidence": 0.95,
-      "reason": "Announcement is purely administrative scheduling, containing no information about financial performance or business developments."
+      "reason": "Article only announces earnings release date with no financial results or forward guidance disclosed."
     },
     {
       "id": "146823142",
@@ -150,7 +240,7 @@
       "created_at": "2026-12-17T19:02:11Z",
       "sentiment": "bull",
       "confidence": 0.85,
-      "reason": "Partnership enhances patient engagement and data accessibility, strengthening Quest's digital health capabilities."
+      "reason": "Partnership enhances patient engagement and data accessibility, strengthening Quest's competitive position in digital health."
     },
     {
       "id": "146455984",
@@ -165,7 +255,7 @@
       "created_at": "2026-12-17T14:32:06Z",
       "sentiment": "bull",
       "confidence": 0.85,
-      "reason": "Integration with Apple Health expands Quest's digital reach and improves customer accessibility nationwide."
+      "reason": "Integration with Apple Health app expands Quest's digital accessibility and customer reach nationwide."
     },
     {
       "id": "146454824",
@@ -180,7 +270,7 @@
       "created_at": "2026-12-17T14:31:48Z",
       "sentiment": "neutral",
       "confidence": 0.85,
-      "reason": "Product listing announcement with no material impact on fundamentals or earnings."
+      "reason": "Listing new depositary receipts is an operational development with no clear positive or negative financial impact."
     },
     {
       "id": "146454823",
@@ -195,7 +285,52 @@
       "created_at": "2026-12-17T14:31:48Z",
       "sentiment": "bull",
       "confidence": 0.85,
-      "reason": "New product launch expands WisdomTree's ETF offerings in the high-growth AI infrastructure sector."
+      "reason": "New AI infrastructure ETF launch demonstrates WisdomTree's expansion into growing AI sector."
+    },
+    {
+      "id": "146454816",
+      "headline": "Garmin Launches Varia RearVue 820 Smart Tail Light",
+      "summary": "Garmin has introduced the Varia RearVue 820, a new smart tail light featuring enhanced vehicle tracking capabilities and increased brightness.",
+      "url": "https://endurance.biz/category/industry-news/",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "GRMN"
+      ],
+      "created_at": "2026-12-17T14:31:43Z",
+      "sentiment": "bull",
+      "confidence": 0.75,
+      "reason": "New product launch with improved features signals innovation and revenue growth opportunity"
+    },
+    {
+      "id": "146384530",
+      "headline": "Garmin Announces Major Investment in Tainan, Taiwan",
+      "summary": "Garmin is investing 9 billion in Tainan to expand its manufacturing and operational footprint, aiming to generate over 50 billion in annual output and create nearly 3,000 jobs.",
+      "url": "https://news.pchome.com.tw/keyword/%E9%9B%BB%E8%A6%96",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "GRMN"
+      ],
+      "created_at": "2026-12-17T13:02:09Z",
+      "sentiment": "bull",
+      "confidence": 0.95,
+      "reason": "Major capital investment signals growth, significant output expansion and job creation boost long-term revenue potential."
+    },
+    {
+      "id": "146244491",
+      "headline": "Garmin Collaborates with Vuzix on Next-Generation Display Systems",
+      "summary": "Garmin has entered into a collaboration with Vuzix to develop nano-imprinted waveguide display systems utilizing microLED technology.",
+      "url": "https://www.finanzen.net/nachrichten/unternehmen/vuzix?intpagenr=2",
+      "author": "",
+      "source": "fiscal.ai",
+      "symbols": [
+        "GRMN"
+      ],
+      "created_at": "2026-12-17T03:02:53Z",
+      "sentiment": "bull",
+      "confidence": 0.78,
+      "reason": "Strategic collaboration on advanced microLED display tech suggests innovation and revenue growth potential."
     },
     {
       "id": "146144893",
@@ -210,7 +345,7 @@
       "created_at": "2026-12-16T23:02:16Z",
       "sentiment": "bull",
       "confidence": 0.75,
-      "reason": "Partnership extension demonstrates business retention and market confidence in Corpay's international payment services."
+      "reason": "Partnership extension demonstrates business growth and client retention for Corpay's payment services."
     },
     {
       "id": "146143301",
@@ -240,7 +375,7 @@
       "created_at": "2026-12-16T20:01:47Z",
       "sentiment": "bull",
       "confidence": 0.95,
-      "reason": "Analyst maintains Buy rating and $542 price target, indicating positive outlook for AMGN."
+      "reason": "Analyst maintains Buy rating and $542 price target, indicating positive outlook"
     },
     {
       "id": "145521892",
@@ -255,7 +390,7 @@
       "created_at": "2026-12-16T14:32:10Z",
       "sentiment": "bull",
       "confidence": 0.95,
-      "reason": "Price target increased by $30, indicating positive outlook on Quest Diagnostics stock."
+      "reason": "Price target increased by $30, indicating improved outlook and positive analyst sentiment."
     },
     {
       "id": "145450306",
@@ -270,7 +405,7 @@
       "created_at": "2026-12-16T12:32:24Z",
       "sentiment": "bull",
       "confidence": 0.95,
-      "reason": "Buy rating with $586 price target indicates strong positive outlook on Corpay stock"
+      "reason": "Buy rating initiation with $586 price target indicates strong positive outlook for Corpay stock."
     },
     {
       "id": "145355840",
@@ -285,7 +420,7 @@
       "created_at": "2026-12-16T01:01:45Z",
       "sentiment": "bull",
       "confidence": 0.95,
-      "reason": "Maintained Buy rating with $531 price target signals analyst confidence in Amgen's upside potential."
+      "reason": "Analyst maintains Buy rating with $531 price target, showing continued confidence in Amgen's prospects."
     },
     {
       "id": "145238779",
@@ -300,157 +435,22 @@
       "created_at": "2026-12-15T23:02:24Z",
       "sentiment": "bear",
       "confidence": 0.65,
-      "reason": "Insider selling suggests potential concerns about stock valuation or future performance."
+      "reason": "Insider selling can signal lack of confidence in near-term stock performance."
     },
     {
-      "id": "144919050",
-      "headline": "Teva Launches Interchangeable Biosimilars for Amgen's Prolia and Xgeva",
-      "summary": "Teva Pharmaceutical Industries has launched two interchangeable biosimilars, PONLIMSI and DEGEVMA, which compete with Amgen's Prolia and Xgeva products.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421476/0/en/teva-broadens-u-s-access-to-denosumab-with-launch-of-interchangeable-biosimilars-ponlimsi-and-degevma.html",
+      "id": "145180569",
+      "headline": "Garmin Contributes to Kansas State University Aviation Training Center",
+      "summary": "Garmin and the Kao Family Foundation have provided a joint gift to support the development of a new aviation maintenance training center at Kansas State University.",
+      "url": "https://dailyolathe.com/local-news/editions/12-15-2026",
       "author": "",
       "source": "fiscal.ai",
       "symbols": [
-        "AMGN"
+        "GRMN"
       ],
-      "created_at": "2026-12-15T20:01:57Z",
-      "sentiment": "bear",
-      "confidence": 0.85,
-      "reason": "Teva's biosimilar launches compete directly with Amgen's established products, pressuring revenues."
-    },
-    {
-      "id": "144819295",
-      "headline": "21shares Bitcoin ETF Begins Trading on Cboe BZX Exchange",
-      "summary": "The 21shares Bitcoin ETF, formerly known as the ARK 21shares Bitcoin ETF, has commenced trading on the Cboe BZX Exchange under the new ticker symbol TBIT.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421579/0/en/21shares-announces-name-and-ticker-change-for-its-flagship-u-s-spot-bitcoin-etf-to-21shares-bitcoin-etf-tbit.html",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "CBOE"
-      ],
-      "created_at": "2026-12-15T19:03:13Z",
-      "sentiment": "bull",
-      "confidence": 0.85,
-      "reason": "New Bitcoin ETF launch expands investor access to Bitcoin with broader exchange listing."
-    },
-    {
-      "id": "144819292",
-      "headline": "Deutsche Bank Adjusts Price Target on Cboe Global Markets",
-      "summary": "Deutsche Bank has updated its price target for Cboe Global Markets, Inc., raising it to $415 from $395.",
-      "url": "https://www.marketscreener.com/news/deutsche-bank-adjusts-price-target-on-cboe-global-markets-to-415-from-395-ce7850dfdb89f421",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "CBOE"
-      ],
-      "created_at": "2026-12-15T19:03:13Z",
-      "sentiment": "bull",
-      "confidence": 0.95,
-      "reason": "Price target raised by $20, indicating improved outlook for Cboe Global Markets."
-    },
-    {
-      "id": "144817601",
-      "headline": "Comdata Launches AI-Enabled Fuel Management Platform 'Fueling Performance\u2122 by Novil'",
-      "summary": "Comdata, a Corpay company, has introduced an AI-powered platform designed to help fleet operators manage fuel costs by monitoring consumption and driver behavior.",
-      "url": "https://natlawreview.com/press-releases/comdata-launches-fueling-performancetm-novil-give-fleets-control-over-fuel",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "CPAY"
-      ],
-      "created_at": "2026-12-15T19:02:26Z",
-      "sentiment": "bull",
-      "confidence": 0.85,
-      "reason": "New AI-enabled product launch addresses cost management, signaling innovation and revenue growth potential."
-    },
-    {
-      "id": "144817599",
-      "headline": "NetApp Joins Open Secure AI Alliance (OSAIA) as Membership Surpasses 300 Organizations",
-      "summary": "NetApp, Inc. is identified as a member of the Open Secure AI Alliance (OSAIA), which announced on December 15, 2026, that its membership has grown to over 300 organizations.",
-      "url": "https://www.prnewswire.com/news-releases/open-secure-ai-alliance-reaches-300-members-to-advance-open-ai-security-302967441.html",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "NTAP"
-      ],
-      "created_at": "2026-12-15T19:02:24Z",
+      "created_at": "2026-12-15T22:31:50Z",
       "sentiment": "bull",
       "confidence": 0.75,
-      "reason": "NetApp's membership in growing OSAIA signals strategic positioning in secure AI market."
-    },
-    {
-      "id": "144817595",
-      "headline": "Quest Diagnostics Launches Laboratory Test Panel in Apple Health App",
-      "summary": "Quest Diagnostics has made its tailored laboratory test panel, featuring over 50 biomarkers, available for purchase directly through the Apple Health app in the United States.",
-      "url": "https://www.prnewswire.com/news-releases/quest-diagnostics-labs-now-available-in-the-apple-health-app-nationwide-302967057.html",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "DGX"
-      ],
-      "created_at": "2026-12-15T19:02:20Z",
-      "sentiment": "bull",
-      "confidence": 0.85,
-      "reason": "Strategic partnership with Apple expands market reach and accessibility for Quest Diagnostics' laboratory services."
-    },
-    {
-      "id": "144724964",
-      "headline": "Goldman Sachs Adjusts Price Target on Allegion plc",
-      "summary": "Goldman Sachs has revised its price target for Allegion plc, increasing it from $206 to $216.",
-      "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-allegion-public-to-216-from-206-ce7850dfdb88f42c",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "ALLE"
-      ],
-      "created_at": "2026-12-15T18:02:22Z",
-      "sentiment": "bull",
-      "confidence": 0.95,
-      "reason": "Price target increased by $10, signaling improved analyst outlook for Allegion stock."
-    },
-    {
-      "id": "144435461",
-      "headline": "BofA Securities Adjusts Quest Diagnostics Price Target to $300",
-      "summary": "BofA Securities has updated its price target for Quest Diagnostics to $300 from $265 while maintaining a Buy rating.",
-      "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-quest-diagnostics-price-target-to-300-from-265-maintains-buy-rating-ce7850dfd98cf021",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "DGX"
-      ],
-      "created_at": "2026-12-15T14:32:22Z",
-      "sentiment": "bull",
-      "confidence": 0.95,
-      "reason": "Price target raised 13% with maintained Buy rating signals analyst confidence in DGX growth"
-    },
-    {
-      "id": "143886831",
-      "headline": "Goldman Sachs Adjusts SharkNinja Price Target to $263 From $234",
-      "summary": "Goldman Sachs has revised its price target for SharkNinja, Inc. (NYSE: SN), increasing it from $234 to $263.",
-      "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-sharkninja-price-target-to-263-from-234-ce7850dedb80f525",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "SN"
-      ],
-      "created_at": "2026-12-14T19:02:12Z",
-      "sentiment": "bull",
-      "confidence": 0.95,
-      "reason": "Price target increase of 12.4% signals positive outlook and improved growth prospects."
-    },
-    {
-      "id": "143656874",
-      "headline": "Quest Diagnostics Collaborates With Delve Bio to Expand Access to Delve Detect Testing Platform",
-      "summary": "Quest Diagnostics has entered into a collaboration with Delve Bio to increase access to the Delve Detect testing platform.",
-      "url": "https://www.marketscreener.com/news/quest-diagnostics-collaborates-with-delve-bio-further-access-to-delve-detect-testing-platform-ce7850ded88ef423",
-      "author": "",
-      "source": "fiscal.ai",
-      "symbols": [
-        "DGX"
-      ],
-      "created_at": "2026-12-14T14:33:24Z",
-      "sentiment": "bull",
-      "confidence": 0.75,
-      "reason": "Strategic collaboration expands Quest's testing platform capabilities and market reach."
+      "reason": "Corporate philanthropy enhances brand reputation and supports aviation industry ecosystem development."
     }
   ]
 }
