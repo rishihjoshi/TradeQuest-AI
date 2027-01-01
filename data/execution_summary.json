@@ -1,15 +1,26 @@
 {
-  "timestamp": "2026-12-31T20:40:20Z",
-  "mode": "market_open",
+  "timestamp": "2027-01-01T01:59:54Z",
+  "mode": "post_close",
   "orders_placed": [
     {
+      "action": "SELL",
+      "symbol": "ALLE",
+      "qty": 0.730642,
+      "status": "submitted"
+    },
+    {
       "action": "BUY",
-      "symbol": "PSX",
-      "qty": 2.308305,
+      "symbol": "VLO",
+      "qty": 0.440015,
       "status": "submitted"
     }
   ],
-  "orders_skipped": [],
+  "orders_skipped": [
+    {
+      "symbol": "NTAP",
+      "reason": "blocked by agent approval or risk gate"
+    }
+  ],
   "errors": [],
   "cash_pct_after": 6.81,
   "long_only_breach": false,

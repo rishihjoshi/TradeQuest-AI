@@ -8,12 +8,12 @@
     "initial_capital": 10000.0,
     "mode": "alpaca",
     "universe": "S&P 500",
-    "last_rebalance": "2026-12-31",
-    "next_rebalance": "2027-01-01",
+    "last_rebalance": "2027-01-01",
+    "next_rebalance": "2027-04-01",
     "market_regime": "bear",
-    "regime_confidence": 0.65,
+    "regime_confidence": 0.95,
     "regime_indicators": {
-      "vix": 25.7,
+      "vix": 26.0,
       "ma200_trend": "negative",
       "breadth_pct": 0.38,
       "description": "Downtrend or elevated vol (~26). Reducing to 50% equity."
@@ -23,7 +23,7 @@
   },
   "summary": {
     "initial_capital": 10000.0,
-    "portfolio_value": 9190.51,
+    "portfolio_value": 9183.65,
     "cash": 625.75,
     "cash_pct": 6.81,
     "deployable_cash": 625.75,
@@ -32,21 +32,21 @@
     "long_exposure_pct": 93.19,
     "net_exposure_pct": 93.19,
     "long_only_breach": false,
-    "invested": 8564.76,
-    "total_pnl": -813.62,
-    "total_pnl_pct": -8.14,
+    "invested": 8557.9,
+    "total_pnl": -820.5,
+    "total_pnl_pct": -8.21,
     "realized_pnl": -805.89,
-    "unrealized_pnl": -7.73,
+    "unrealized_pnl": -14.61,
     "win_rate": 0.361,
-    "total_trades": 266,
+    "total_trades": 268,
     "attributed_trades": 119,
     "winning_trades": 43,
     "losing_trades": 71,
     "avg_win_pct": 4.6,
     "avg_loss_pct": -4.2,
-    "sharpe_ratio": -1.89,
+    "sharpe_ratio": -1.75,
     "max_drawdown_pct": 12.82,
-    "last_updated": "2026-12-31T20:40:20Z"
+    "last_updated": "2027-01-01T01:59:54Z"
   },
   "filter_status": {
     "momentum": {
@@ -79,10 +79,6 @@
     }
   },
   "equity_curve": [
-    {
-      "date": "Sep 9",
-      "value": 10141
-    },
     {
       "date": "Sep 10",
       "value": 10060
@@ -438,650 +434,638 @@
     {
       "date": "Dec 31",
       "value": 9191
+    },
+    {
+      "date": "Jan 1",
+      "value": 9184
     }
   ],
   "spy_curve": [
     {
-      "date": "Sep 9",
+      "date": "Sep 10",
       "value": 10000
     },
     {
-      "date": "Sep 10",
-      "value": 9940
-    },
-    {
       "date": "Sep 11",
-      "value": 10025
+      "value": 10085
     },
     {
       "date": "Sep 14",
-      "value": 9980
+      "value": 10040
     },
     {
       "date": "Sep 15",
-      "value": 9934
+      "value": 9994
     },
     {
       "date": "Sep 16",
-      "value": 9890
+      "value": 9950
     },
     {
       "date": "Sep 17",
-      "value": 10003
+      "value": 10063
     },
     {
       "date": "Sep 18",
-      "value": 10015
+      "value": 10076
     },
     {
       "date": "Sep 21",
-      "value": 10171
+      "value": 10232
     },
     {
       "date": "Sep 22",
-      "value": 10169
-    },
-    {
-      "date": "Sep 23",
-      "value": 10096
-    },
-    {
-      "date": "Sep 24",
-      "value": 10088
-    },
-    {
-      "date": "Sep 25",
-      "value": 10143
-    },
-    {
-      "date": "Sep 28",
-      "value": 10067
-    },
-    {
-      "date": "Sep 29",
-      "value": 10049
-    },
-    {
-      "date": "Sep 30",
-      "value": 10028
-    },
-    {
-      "date": "Oct 1",
-      "value": 10046
-    },
-    {
-      "date": "Oct 2",
-      "value": 10120
-    },
-    {
-      "date": "Oct 5",
-      "value": 10188
-    },
-    {
-      "date": "Oct 6",
-      "value": 10244
-    },
-    {
-      "date": "Oct 7",
-      "value": 10220
-    },
-    {
-      "date": "Oct 8",
-      "value": 10176
-    },
-    {
-      "date": "Oct 9",
-      "value": 10237
-    },
-    {
-      "date": "Oct 12",
       "value": 10231
     },
     {
+      "date": "Sep 23",
+      "value": 10157
+    },
+    {
+      "date": "Sep 24",
+      "value": 10149
+    },
+    {
+      "date": "Sep 25",
+      "value": 10204
+    },
+    {
+      "date": "Sep 28",
+      "value": 10128
+    },
+    {
+      "date": "Sep 29",
+      "value": 10109
+    },
+    {
+      "date": "Sep 30",
+      "value": 10088
+    },
+    {
+      "date": "Oct 1",
+      "value": 10106
+    },
+    {
+      "date": "Oct 2",
+      "value": 10181
+    },
+    {
+      "date": "Oct 5",
+      "value": 10250
+    },
+    {
+      "date": "Oct 6",
+      "value": 10306
+    },
+    {
+      "date": "Oct 7",
+      "value": 10281
+    },
+    {
+      "date": "Oct 8",
+      "value": 10238
+    },
+    {
+      "date": "Oct 9",
+      "value": 10299
+    },
+    {
+      "date": "Oct 12",
+      "value": 10293
+    },
+    {
       "date": "Oct 13",
-      "value": 10230
+      "value": 10292
     },
     {
       "date": "Oct 14",
-      "value": 10120
+      "value": 10181
     },
     {
       "date": "Oct 15",
-      "value": 10148
+      "value": 10209
     },
     {
       "date": "Oct 16",
-      "value": 10036
+      "value": 10097
     },
     {
       "date": "Oct 19",
-      "value": 10078
+      "value": 10139
     },
     {
       "date": "Oct 20",
-      "value": 10112
+      "value": 10173
     },
     {
       "date": "Oct 21",
-      "value": 10165
+      "value": 10227
     },
     {
       "date": "Oct 22",
-      "value": 10045
+      "value": 10106
     },
     {
       "date": "Oct 23",
-      "value": 9993
+      "value": 10053
     },
     {
       "date": "Oct 26",
-      "value": 10064
+      "value": 10125
     },
     {
       "date": "Oct 27",
-      "value": 10120
+      "value": 10181
     },
     {
       "date": "Oct 28",
-      "value": 10155
+      "value": 10216
     },
     {
       "date": "Oct 29",
-      "value": 10116
+      "value": 10177
     },
     {
       "date": "Oct 30",
-      "value": 9937
+      "value": 9997
     },
     {
       "date": "Nov 2",
-      "value": 9889
+      "value": 9949
     },
     {
       "date": "Nov 3",
-      "value": 9919
+      "value": 9979
     },
     {
       "date": "Nov 4",
-      "value": 10083
+      "value": 10144
     },
     {
       "date": "Nov 5",
-      "value": 9638
+      "value": 9696
     },
     {
       "date": "Nov 6",
-      "value": 9668
+      "value": 9727
     },
     {
       "date": "Nov 9",
-      "value": 9897
+      "value": 9957
     },
     {
       "date": "Nov 10",
-      "value": 9861
+      "value": 9920
     },
     {
       "date": "Nov 11",
-      "value": 9991
+      "value": 10051
     },
     {
       "date": "Nov 12",
-      "value": 9955
+      "value": 10015
     },
     {
       "date": "Nov 13",
-      "value": 9919
+      "value": 9979
     },
     {
       "date": "Nov 16",
-      "value": 9730
+      "value": 9788
     },
     {
       "date": "Nov 17",
-      "value": 9631
-    },
-    {
-      "date": "Nov 18",
-      "value": 9601
-    },
-    {
-      "date": "Nov 19",
-      "value": 9413
-    },
-    {
-      "date": "Nov 20",
-      "value": 9070
-    },
-    {
-      "date": "Nov 24",
-      "value": 9451
-    },
-    {
-      "date": "Nov 25",
-      "value": 9424
-    },
-    {
-      "date": "Nov 27",
-      "value": 9577
-    },
-    {
-      "date": "Dec 1",
-      "value": 9718
-    },
-    {
-      "date": "Dec 2",
-      "value": 9715
-    },
-    {
-      "date": "Dec 3",
-      "value": 9720
-    },
-    {
-      "date": "Dec 4",
-      "value": 9574
-    },
-    {
-      "date": "Dec 5",
-      "value": 8920
-    },
-    {
-      "date": "Dec 8",
-      "value": 9525
-    },
-    {
-      "date": "Dec 9",
-      "value": 9530
-    },
-    {
-      "date": "Dec 10",
-      "value": 9250
-    },
-    {
-      "date": "Dec 11",
-      "value": 9274
-    },
-    {
-      "date": "Dec 12",
-      "value": 8869
-    },
-    {
-      "date": "Dec 15",
-      "value": 9054
-    },
-    {
-      "date": "Dec 16",
-      "value": 9154
-    },
-    {
-      "date": "Dec 17",
-      "value": 9456
-    },
-    {
-      "date": "Dec 18",
-      "value": 9596
-    },
-    {
-      "date": "Dec 19",
-      "value": 8880
-    },
-    {
-      "date": "Dec 21",
-      "value": 9650
-    },
-    {
-      "date": "Dec 22",
-      "value": 9613
-    },
-    {
-      "date": "Dec 23",
       "value": 9689
     },
     {
+      "date": "Nov 18",
+      "value": 9659
+    },
+    {
+      "date": "Nov 19",
+      "value": 9470
+    },
+    {
+      "date": "Nov 20",
+      "value": 9125
+    },
+    {
+      "date": "Nov 24",
+      "value": 9508
+    },
+    {
+      "date": "Nov 25",
+      "value": 9481
+    },
+    {
+      "date": "Nov 27",
+      "value": 9634
+    },
+    {
+      "date": "Dec 1",
+      "value": 9776
+    },
+    {
+      "date": "Dec 2",
+      "value": 9774
+    },
+    {
+      "date": "Dec 3",
+      "value": 9778
+    },
+    {
+      "date": "Dec 4",
+      "value": 9631
+    },
+    {
+      "date": "Dec 5",
+      "value": 8974
+    },
+    {
+      "date": "Dec 8",
+      "value": 9582
+    },
+    {
+      "date": "Dec 9",
+      "value": 9587
+    },
+    {
+      "date": "Dec 10",
+      "value": 9306
+    },
+    {
+      "date": "Dec 11",
+      "value": 9330
+    },
+    {
+      "date": "Dec 12",
+      "value": 8922
+    },
+    {
+      "date": "Dec 15",
+      "value": 9109
+    },
+    {
+      "date": "Dec 16",
+      "value": 9209
+    },
+    {
+      "date": "Dec 17",
+      "value": 9513
+    },
+    {
+      "date": "Dec 18",
+      "value": 9654
+    },
+    {
+      "date": "Dec 19",
+      "value": 8933
+    },
+    {
+      "date": "Dec 21",
+      "value": 9708
+    },
+    {
+      "date": "Dec 22",
+      "value": 9671
+    },
+    {
+      "date": "Dec 23",
+      "value": 9747
+    },
+    {
       "date": "Dec 24",
-      "value": 9765
+      "value": 9824
     },
     {
       "date": "Dec 26",
-      "value": 9007
+      "value": 9061
     },
     {
       "date": "Dec 28",
-      "value": 9743
+      "value": 9802
     },
     {
       "date": "Dec 29",
-      "value": 9713
+      "value": 9771
     },
     {
       "date": "Dec 30",
-      "value": 9625
-    },
-    {
-      "date": "Dec 31",
-      "value": 9541
+      "value": 9683
     }
   ],
   "benchmark": [
     {
-      "date": "Sep 9",
+      "date": "Sep 10",
       "value": 10000
     },
     {
-      "date": "Sep 10",
-      "value": 9940
-    },
-    {
       "date": "Sep 11",
-      "value": 10025
+      "value": 10085
     },
     {
       "date": "Sep 14",
-      "value": 9980
+      "value": 10040
     },
     {
       "date": "Sep 15",
-      "value": 9934
+      "value": 9994
     },
     {
       "date": "Sep 16",
-      "value": 9890
+      "value": 9950
     },
     {
       "date": "Sep 17",
-      "value": 10003
+      "value": 10063
     },
     {
       "date": "Sep 18",
-      "value": 10015
+      "value": 10076
     },
     {
       "date": "Sep 21",
-      "value": 10171
+      "value": 10232
     },
     {
       "date": "Sep 22",
-      "value": 10169
-    },
-    {
-      "date": "Sep 23",
-      "value": 10096
-    },
-    {
-      "date": "Sep 24",
-      "value": 10088
-    },
-    {
-      "date": "Sep 25",
-      "value": 10143
-    },
-    {
-      "date": "Sep 28",
-      "value": 10067
-    },
-    {
-      "date": "Sep 29",
-      "value": 10049
-    },
-    {
-      "date": "Sep 30",
-      "value": 10028
-    },
-    {
-      "date": "Oct 1",
-      "value": 10046
-    },
-    {
-      "date": "Oct 2",
-      "value": 10120
-    },
-    {
-      "date": "Oct 5",
-      "value": 10188
-    },
-    {
-      "date": "Oct 6",
-      "value": 10244
-    },
-    {
-      "date": "Oct 7",
-      "value": 10220
-    },
-    {
-      "date": "Oct 8",
-      "value": 10176
-    },
-    {
-      "date": "Oct 9",
-      "value": 10237
-    },
-    {
-      "date": "Oct 12",
       "value": 10231
     },
     {
+      "date": "Sep 23",
+      "value": 10157
+    },
+    {
+      "date": "Sep 24",
+      "value": 10149
+    },
+    {
+      "date": "Sep 25",
+      "value": 10204
+    },
+    {
+      "date": "Sep 28",
+      "value": 10128
+    },
+    {
+      "date": "Sep 29",
+      "value": 10109
+    },
+    {
+      "date": "Sep 30",
+      "value": 10088
+    },
+    {
+      "date": "Oct 1",
+      "value": 10106
+    },
+    {
+      "date": "Oct 2",
+      "value": 10181
+    },
+    {
+      "date": "Oct 5",
+      "value": 10250
+    },
+    {
+      "date": "Oct 6",
+      "value": 10306
+    },
+    {
+      "date": "Oct 7",
+      "value": 10281
+    },
+    {
+      "date": "Oct 8",
+      "value": 10238
+    },
+    {
+      "date": "Oct 9",
+      "value": 10299
+    },
+    {
+      "date": "Oct 12",
+      "value": 10293
+    },
+    {
       "date": "Oct 13",
-      "value": 10230
+      "value": 10292
     },
     {
       "date": "Oct 14",
-      "value": 10120
+      "value": 10181
     },
     {
       "date": "Oct 15",
-      "value": 10148
+      "value": 10209
     },
     {
       "date": "Oct 16",
-      "value": 10036
+      "value": 10097
     },
     {
       "date": "Oct 19",
-      "value": 10078
+      "value": 10139
     },
     {
       "date": "Oct 20",
-      "value": 10112
+      "value": 10173
     },
     {
       "date": "Oct 21",
-      "value": 10165
+      "value": 10227
     },
     {
       "date": "Oct 22",
-      "value": 10045
+      "value": 10106
     },
     {
       "date": "Oct 23",
-      "value": 9993
+      "value": 10053
     },
     {
       "date": "Oct 26",
-      "value": 10064
+      "value": 10125
     },
     {
       "date": "Oct 27",
-      "value": 10120
+      "value": 10181
     },
     {
       "date": "Oct 28",
-      "value": 10155
+      "value": 10216
     },
     {
       "date": "Oct 29",
-      "value": 10116
+      "value": 10177
     },
     {
       "date": "Oct 30",
-      "value": 9937
+      "value": 9997
     },
     {
       "date": "Nov 2",
-      "value": 9889
+      "value": 9949
     },
     {
       "date": "Nov 3",
-      "value": 9919
+      "value": 9979
     },
     {
       "date": "Nov 4",
-      "value": 10083
+      "value": 10144
     },
     {
       "date": "Nov 5",
-      "value": 9638
+      "value": 9696
     },
     {
       "date": "Nov 6",
-      "value": 9668
+      "value": 9727
     },
     {
       "date": "Nov 9",
-      "value": 9897
+      "value": 9957
     },
     {
       "date": "Nov 10",
-      "value": 9861
+      "value": 9920
     },
     {
       "date": "Nov 11",
-      "value": 9991
+      "value": 10051
     },
     {
       "date": "Nov 12",
-      "value": 9955
+      "value": 10015
     },
     {
       "date": "Nov 13",
-      "value": 9919
+      "value": 9979
     },
     {
       "date": "Nov 16",
-      "value": 9730
+      "value": 9788
     },
     {
       "date": "Nov 17",
-      "value": 9631
-    },
-    {
-      "date": "Nov 18",
-      "value": 9601
-    },
-    {
-      "date": "Nov 19",
-      "value": 9413
-    },
-    {
-      "date": "Nov 20",
-      "value": 9070
-    },
-    {
-      "date": "Nov 24",
-      "value": 9451
-    },
-    {
-      "date": "Nov 25",
-      "value": 9424
-    },
-    {
-      "date": "Nov 27",
-      "value": 9577
-    },
-    {
-      "date": "Dec 1",
-      "value": 9718
-    },
-    {
-      "date": "Dec 2",
-      "value": 9715
-    },
-    {
-      "date": "Dec 3",
-      "value": 9720
-    },
-    {
-      "date": "Dec 4",
-      "value": 9574
-    },
-    {
-      "date": "Dec 5",
-      "value": 8920
-    },
-    {
-      "date": "Dec 8",
-      "value": 9525
-    },
-    {
-      "date": "Dec 9",
-      "value": 9530
-    },
-    {
-      "date": "Dec 10",
-      "value": 9250
-    },
-    {
-      "date": "Dec 11",
-      "value": 9274
-    },
-    {
-      "date": "Dec 12",
-      "value": 8869
-    },
-    {
-      "date": "Dec 15",
-      "value": 9054
-    },
-    {
-      "date": "Dec 16",
-      "value": 9154
-    },
-    {
-      "date": "Dec 17",
-      "value": 9456
-    },
-    {
-      "date": "Dec 18",
-      "value": 9596
-    },
-    {
-      "date": "Dec 19",
-      "value": 8880
-    },
-    {
-      "date": "Dec 21",
-      "value": 9650
-    },
-    {
-      "date": "Dec 22",
-      "value": 9613
-    },
-    {
-      "date": "Dec 23",
       "value": 9689
     },
     {
+      "date": "Nov 18",
+      "value": 9659
+    },
+    {
+      "date": "Nov 19",
+      "value": 9470
+    },
+    {
+      "date": "Nov 20",
+      "value": 9125
+    },
+    {
+      "date": "Nov 24",
+      "value": 9508
+    },
+    {
+      "date": "Nov 25",
+      "value": 9481
+    },
+    {
+      "date": "Nov 27",
+      "value": 9634
+    },
+    {
+      "date": "Dec 1",
+      "value": 9776
+    },
+    {
+      "date": "Dec 2",
+      "value": 9774
+    },
+    {
+      "date": "Dec 3",
+      "value": 9778
+    },
+    {
+      "date": "Dec 4",
+      "value": 9631
+    },
+    {
+      "date": "Dec 5",
+      "value": 8974
+    },
+    {
+      "date": "Dec 8",
+      "value": 9582
+    },
+    {
+      "date": "Dec 9",
+      "value": 9587
+    },
+    {
+      "date": "Dec 10",
+      "value": 9306
+    },
+    {
+      "date": "Dec 11",
+      "value": 9330
+    },
+    {
+      "date": "Dec 12",
+      "value": 8922
+    },
+    {
+      "date": "Dec 15",
+      "value": 9109
+    },
+    {
+      "date": "Dec 16",
+      "value": 9209
+    },
+    {
+      "date": "Dec 17",
+      "value": 9513
+    },
+    {
+      "date": "Dec 18",
+      "value": 9654
+    },
+    {
+      "date": "Dec 19",
+      "value": 8933
+    },
+    {
+      "date": "Dec 21",
+      "value": 9708
+    },
+    {
+      "date": "Dec 22",
+      "value": 9671
+    },
+    {
+      "date": "Dec 23",
+      "value": 9747
+    },
+    {
       "date": "Dec 24",
-      "value": 9765
+      "value": 9824
     },
     {
       "date": "Dec 26",
-      "value": 9007
+      "value": 9061
     },
     {
       "date": "Dec 28",
-      "value": 9743
+      "value": 9802
     },
     {
       "date": "Dec 29",
-      "value": 9713
+      "value": 9771
     },
     {
       "date": "Dec 30",
-      "value": 9625
-    },
-    {
-      "date": "Dec 31",
-      "value": 9541
+      "value": 9683
     }
   ],
   "holdings": [
@@ -1091,15 +1075,15 @@
       "sector": "Industrials",
       "shares": 0.730642,
       "avg_cost": 179.52,
-      "current_price": 179.68,
-      "market_value": 131.28,
+      "current_price": 180.2,
+      "market_value": 131.66,
       "weight": 0.0143,
-      "pnl": 0.12,
-      "pnl_pct": 0.09,
+      "pnl": 0.5,
+      "pnl_pct": 0.38,
       "eps_growth": 18.8,
       "revenue_growth": 9.6,
-      "forward_pe": 17.7,
-      "volatility_30d": 0.1924,
+      "forward_pe": 17.8,
+      "volatility_30d": 0.1909,
       "entry_date": "2026-12-17",
       "ma_50d": 185.04,
       "status": "below_ma",
@@ -1113,15 +1097,15 @@
       "sector": "Healthcare",
       "shares": 2.059539,
       "avg_cost": 478.48,
-      "current_price": 470.07,
-      "market_value": 968.13,
-      "weight": 0.1053,
-      "pnl": -17.32,
-      "pnl_pct": -1.76,
+      "current_price": 469.11,
+      "market_value": 966.15,
+      "weight": 0.1052,
+      "pnl": -19.3,
+      "pnl_pct": -1.96,
       "eps_growth": 19.4,
       "revenue_growth": 8.5,
       "forward_pe": 18.7,
-      "volatility_30d": 0.2774,
+      "volatility_30d": 0.2813,
       "entry_date": "2026-10-26",
       "ma_50d": 464.58,
       "status": "above_ma",
@@ -1135,15 +1119,15 @@
       "sector": "Financial Services",
       "shares": 2.636855,
       "avg_cost": 372.16,
-      "current_price": 384.68,
-      "market_value": 1014.35,
-      "weight": 0.1104,
-      "pnl": 33.0,
-      "pnl_pct": 3.36,
+      "current_price": 384.87,
+      "market_value": 1014.85,
+      "weight": 0.1105,
+      "pnl": 33.5,
+      "pnl_pct": 3.41,
       "eps_growth": 43.2,
       "revenue_growth": 19.0,
-      "forward_pe": 24.5,
-      "volatility_30d": 0.2546,
+      "forward_pe": 24.6,
+      "volatility_30d": 0.2586,
       "entry_date": "2026-12-12",
       "ma_50d": 359.03,
       "status": "above_ma",
@@ -1157,15 +1141,15 @@
       "sector": "Technology",
       "shares": 2.045768,
       "avg_cost": 466.17,
-      "current_price": 461.46,
-      "market_value": 944.04,
-      "weight": 0.1027,
-      "pnl": -9.64,
-      "pnl_pct": -1.01,
+      "current_price": 461.87,
+      "market_value": 944.88,
+      "weight": 0.1029,
+      "pnl": -8.8,
+      "pnl_pct": -0.92,
       "eps_growth": 44.8,
       "revenue_growth": 17.9,
       "forward_pe": 14.5,
-      "volatility_30d": 0.2956,
+      "volatility_30d": 0.2993,
       "entry_date": "2026-12-22",
       "ma_50d": 443.61,
       "status": "above_ma",
@@ -1179,15 +1163,15 @@
       "sector": "Healthcare",
       "shares": 6.527031,
       "avg_cost": 273.01,
-      "current_price": 272.53,
-      "market_value": 1778.81,
-      "weight": 0.1935,
-      "pnl": -3.13,
-      "pnl_pct": -0.18,
+      "current_price": 273.58,
+      "market_value": 1785.67,
+      "weight": 0.1944,
+      "pnl": 3.72,
+      "pnl_pct": 0.21,
       "eps_growth": 28.7,
       "revenue_growth": 10.0,
-      "forward_pe": 22.7,
-      "volatility_30d": 0.1633,
+      "forward_pe": 22.8,
+      "volatility_30d": 0.1648,
       "entry_date": "2026-12-04",
       "ma_50d": 260.38,
       "status": "above_ma",
@@ -1201,15 +1185,15 @@
       "sector": "Technology",
       "shares": 3.055075,
       "avg_cost": 285.37,
-      "current_price": 285.97,
-      "market_value": 873.66,
-      "weight": 0.0951,
-      "pnl": 1.84,
-      "pnl_pct": 0.21,
+      "current_price": 285.51,
+      "market_value": 872.25,
+      "weight": 0.095,
+      "pnl": 0.44,
+      "pnl_pct": 0.05,
       "eps_growth": 34.6,
       "revenue_growth": 12.2,
       "forward_pe": 24.9,
-      "volatility_30d": 0.2417,
+      "volatility_30d": 0.2448,
       "entry_date": "2026-12-28",
       "ma_50d": 282.86,
       "status": "above_ma",
@@ -1223,15 +1207,15 @@
       "sector": "Energy",
       "shares": 0.358353,
       "avg_cost": 314.27,
-      "current_price": 312.44,
-      "market_value": 111.96,
+      "current_price": 311.78,
+      "market_value": 111.73,
       "weight": 0.0122,
-      "pnl": -0.66,
-      "pnl_pct": -0.58,
+      "pnl": -0.89,
+      "pnl_pct": -0.79,
       "eps_growth": 18.9,
       "revenue_growth": 39.9,
       "forward_pe": 13.6,
-      "volatility_30d": 0.2573,
+      "volatility_30d": 0.2559,
       "entry_date": "2026-12-28",
       "ma_50d": 306.09,
       "status": "above_ma",
@@ -1245,15 +1229,15 @@
       "sector": "Unknown",
       "shares": 4.66534,
       "avg_cost": 197.25,
-      "current_price": 202.2,
-      "market_value": 943.33,
+      "current_price": 202.05,
+      "market_value": 942.63,
       "weight": 0.1026,
-      "pnl": 23.1,
-      "pnl_pct": 2.51,
+      "pnl": 22.4,
+      "pnl_pct": 2.43,
       "eps_growth": null,
       "revenue_growth": null,
       "forward_pe": null,
-      "volatility_30d": 0.6331,
+      "volatility_30d": 0.6399,
       "entry_date": "2026-12-18",
       "ma_50d": null,
       "status": "unknown_ma",
@@ -1267,15 +1251,15 @@
       "sector": "Energy",
       "shares": 3.34938,
       "avg_cost": 261.57,
-      "current_price": 260.67,
-      "market_value": 873.08,
-      "weight": 0.095,
-      "pnl": -3.03,
-      "pnl_pct": -0.35,
+      "current_price": 260.28,
+      "market_value": 871.78,
+      "weight": 0.0949,
+      "pnl": -4.34,
+      "pnl_pct": -0.5,
       "eps_growth": 4299.0,
       "revenue_growth": 46.4,
       "forward_pe": 9.2,
-      "volatility_30d": 0.2851,
+      "volatility_30d": 0.2901,
       "entry_date": "2026-12-31",
       "ma_50d": 255.45,
       "status": "above_ma",
@@ -1289,15 +1273,15 @@
       "sector": "Consumer Cyclical",
       "shares": 3.861183,
       "avg_cost": 248.15,
-      "current_price": 239.85,
-      "market_value": 926.12,
-      "weight": 0.1008,
-      "pnl": -32.01,
-      "pnl_pct": -3.34,
+      "current_price": 237.31,
+      "market_value": 916.3,
+      "weight": 0.0998,
+      "pnl": -41.84,
+      "pnl_pct": -4.37,
       "eps_growth": 79.7,
       "revenue_growth": 21.2,
       "forward_pe": 30.3,
-      "volatility_30d": 0.4707,
+      "volatility_30d": 0.4745,
       "entry_date": "2026-12-12",
       "ma_50d": 229.96,
       "status": "above_ma",
