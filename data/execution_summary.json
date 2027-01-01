@@ -1,28 +1,22 @@
 {
-  "timestamp": "2027-01-01T01:59:54Z",
-  "mode": "post_close",
+  "timestamp": "2027-01-01T20:59:37Z",
+  "mode": "market_open",
   "orders_placed": [
     {
       "action": "SELL",
-      "symbol": "ALLE",
-      "qty": 0.730642,
-      "status": "submitted"
-    },
-    {
-      "action": "BUY",
-      "symbol": "VLO",
-      "qty": 0.440015,
+      "symbol": "NTAP",
+      "qty": 4.66534,
       "status": "submitted"
     }
   ],
   "orders_skipped": [
     {
-      "symbol": "NTAP",
+      "symbol": "ALLE",
       "reason": "blocked by agent approval or risk gate"
     }
   ],
   "errors": [],
-  "cash_pct_after": 6.81,
+  "cash_pct_after": 6.8,
   "long_only_breach": false,
   "invariant_breaches": [],
   "breach_streak": 0,
