@@ -1,15 +1,19 @@
 {
-  "timestamp": "2027-01-01T20:59:37Z",
-  "mode": "market_open",
+  "timestamp": "2027-01-02T02:07:41Z",
+  "mode": "post_close",
   "orders_placed": [
     {
-      "action": "SELL",
-      "symbol": "NTAP",
-      "qty": 4.66534,
+      "action": "BUY",
+      "symbol": "VLO",
+      "qty": 0.438249,
       "status": "submitted"
     }
   ],
   "orders_skipped": [
+    {
+      "symbol": "NTAP",
+      "reason": "blocked by agent approval or risk gate"
+    },
     {
       "symbol": "ALLE",
       "reason": "blocked by agent approval or risk gate"
